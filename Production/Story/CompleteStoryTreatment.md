@@ -17,19 +17,19 @@
 
 ## The story
 
-A beautiful winter afternoon slowly unfolds in West Bengal. Inside a peaceful hospital, a young Bengali nurse is finally finishing her shift. She is 24 years old, approximately 5 feet 3 inches tall, with a fair complexion carrying a subtle warm light-brown undertone, a soft oval face, expressive dark-brown eyes, a delicate nose and a gentle smile. She wears large, rounded, transparent-frame eyeglasses. Her long, thick, naturally black hair falls gracefully around her shoulders, with the front section softly swept back. She wears beautiful bangles on both wrists throughout the entire story. During nursing duty she also wears a small, understated ladies' wristwatch. **During duty and after leaving the hospital, she wears no bindi, no earrings and no necklace; these are reserved for her New Year's Eve balcony look.**
+A beautiful winter afternoon slowly unfolds in West Bengal. As evening deepens into New Year's Eve night, the air stays pleasantly cool at around 16°C—typical of a mild Bengal winter, not freezing cold. The atmosphere is clear and crisp, with a soft, occasional breeze. Inside a peaceful hospital, a young Bengali nurse is finally finishing her shift. She is 24 years old, approximately 5 feet 3 inches tall, with a fair complexion carrying a subtle warm light-brown undertone, a soft oval face, expressive dark-brown eyes, a delicate nose and a gentle smile. She wears large, rounded, transparent-frame eyeglasses. Her long, thick, naturally black hair falls gracefully around her shoulders, with the front section softly swept back. She wears beautiful bangles on both wrists throughout the entire story. During nursing duty she also wears a small, understated ladies' wristwatch. **During duty and after leaving the hospital, she wears no bindi, no earrings and no necklace; these are reserved for her New Year's Eve balcony look.**
 
 She is wearing a beautiful traditional Bengali white saree with an elegant red patterned border and a matching red blouse beneath her white nursing apron. She looks a little tired after a long day of caring for others, but there is a quiet peace in her expression.
 
 Standing near a hospital window, she takes a final look at the corridor. She gently unties her nursing apron, carefully removes it and folds it. Her saree settles naturally as she adjusts its pallu. She carries the folded apron into the staff room. As she reaches the room, she removes her small ladies' wristwatch and carefully puts it away in her handbag. Her bangles remain on both wrists. She does not put on earrings, a necklace or a bindi after her shift; she keeps her look simple as she collects her handbag and smartphone, adjusts her glasses and walks slowly towards the hospital exit.
 
-Outside, the afternoon is approaching its end. The sky is filled with magnificent shades of crimson, burnt orange, soft pink and golden yellow. The setting sun rests close to the horizon, casting long, beautiful shadows across the surroundings. A gentle breeze moves through the trees.
+Outside, the winter afternoon is approaching its end. The air is pleasantly cool, with the temperature moving towards roughly 16°C as evening arrives. The sky is filled with magnificent shades of crimson, burnt orange, soft pink and golden yellow. The setting sun rests close to the horizon, casting long, beautiful shadows across the surroundings. A light winter breeze moves gently through the trees, carrying the quiet, crisp feeling of a West Bengal evening.
 
 She stops walking.
 
 For a few moments, she simply watches the sky. Her eyes reflect the warm colours of the sunset. She smiles softly, takes out her smartphone and opens its camera. She carefully frames the horizon and captures a photograph. She takes another moment to admire the photograph on her screen, pleased that she has preserved a little piece of this beautiful evening.
 
-As the sun slowly disappears, she makes her way home through the familiar streets. The evening lights begin to glow, and the atmosphere gradually becomes quieter.
+As the sun slowly disappears, she makes her way home through the familiar streets. The evening lights begin to glow, and the atmosphere gradually becomes quieter. The temperature settles around 16°C: cool and comfortable, with no harsh cold.
 
 She reaches her modest, cozy home, opens the door and steps inside. She places her handbag and belongings in their usual places. After freshening up, she changes into comfortable home clothing. Her long black hair falls naturally over her shoulders, and she removes her glasses for a moment while washing her face before putting them back on. She keeps her bangles on both wrists; the duty watch stays put away, and she is still without earrings, necklace or bindi.
 
@@ -43,7 +43,7 @@ She lies down comfortably, resting her head on the pillow. Her long hair spreads
 
 Time passes quietly.
 
-The evening turns into a deep, beautiful night. Outside, a magnificent full moon rises above the rooftops. Its silver light spreads across the quiet surroundings. A few clouds drift slowly across the deep-blue sky.
+The evening turns into a deep, beautiful night. Outside, a magnificent full moon rises above the rooftops. Its silver light spreads across the quiet surroundings. The winter-night air remains clear and cool at around 16°C. A few clouds drift slowly across the deep-blue sky.
 
 Moonlight enters her bedroom through the window, softly illuminating her face.
 
@@ -61,7 +61,7 @@ A little later, she takes a quiet moment to get herself ready for the balcony. I
 
 Then she slowly walks towards her balcony.
 
-The balcony is a little world of its own. A comfortable, cozy sofa rests beside a small wooden table. A beautiful warm night lamp casts a gentle golden glow across the space. A few green plants decorate the balcony, their leaves moving slightly in the cool night breeze. A sketchbook, drawing pencils and a Bengali book titled *পথের পাঁচালী* rest on the table.
+The balcony is a little world of its own. A comfortable, cozy sofa rests beside a small wooden table. A beautiful warm night lamp casts a gentle golden glow across the space. A few green plants decorate the balcony, their leaves and fine stems moving gently in the cool 16°C winter-night breeze. The air feels crisp and fresh, but not bitterly cold. A sketchbook, drawing pencils and a Bengali book titled *পথের পাঁচালী* rest on the table.
 
 Beyond the balcony, the sky stretches endlessly. The full moon shines brightly, surrounded by a few delicate stars. The distant city lights appear like tiny glowing dots.
 
@@ -75,7 +75,7 @@ She pauses, looks up at the actual moon, then looks down at her drawing again.
 
 A small smile appears.
 
-She continues drawing, completely absorbed in her imagination. Occasionally, a strand of hair moves across her cheek, and she gently moves it aside. The warm lamp illuminates her hands and sketchbook, while the cool moonlight falls softly across her face and saree.
+She continues drawing, completely absorbed in her imagination. Occasionally, a strand of hair moves across her cheek, and she gently moves it aside. The warm lamp gives her a little pool of comfort against the mild 16°C winter air, while cool moonlight falls softly across her face and saree. A light breeze barely stirs the pallu and nearby leaves.
 
 The camera captures the little details: her pencil moving across the paper, her transparent glasses reflecting the moonlight, the pages of *পথের পাঁচালী*, the gentle movement of the plants and the beautiful contrast between the warm lamp and the cool night sky.
 
@@ -95,7 +95,7 @@ She looks at the time again.
 
 The last minute of the year has arrived.
 
-She leans back into the sofa, holding her phone loosely in one hand. Her eyes move from the screen to the full moon above her balcony. A gentle breeze passes through her hair. The night remains peaceful.
+She leans back into the sofa, holding her phone loosely in one hand. Her eyes move from the screen to the full moon above her balcony. A soft, cool winter breeze passes through her hair and moves the edge of her saree pallu just slightly. The night remains peaceful.
 
 The seconds slowly pass.
 
@@ -172,7 +172,7 @@ This section translates the canonical story into a practical animation direction
 | Winter sunset | amber `#F2A45B`, burnt orange `#C9654D`, rose `#D98591`, crimson `#9F4056`, pale gold `#F5D39A` | A lyrical transition from duty into personal time. |
 | Home evening | warm ivory `#F2DFC2`, honey amber `#D9A66B`, walnut `#62483A`, muted olive `#7D8667` | Modest, intimate, comforting; keep skin tones natural. |
 | Sleep / moonlit bedroom | midnight blue `#17263D`, moon silver `#C8D7E8`, muted lavender `#8993B2`, warm bedside amber `#D6A66B` | Quiet passage of time; cool moonlight and warm practical light coexist. |
-| Balcony night | deep indigo `#17233D`, moon silver `#D6E2F0`, lamp gold `#E7B96F`, plant green `#536D55`, saree white `#EDE9E1`, border red `#A52F3B` | A protected personal sanctuary; warm foreground against expansive cool night. |
+| Balcony winter night (around 16°C) | deep indigo `#17233D`, moon silver `#D6E2F0`, lamp gold `#E7B96F`, plant green `#536D55`, light-maroon silk `#93475F`, soft warm metal | Clear crisp winter air, restrained cool ambience, warm lamp comfort and gentle leaf/pallu movement; no snow, frost, heavy fog, visible breath clouds or extreme-cold cues. | A protected personal sanctuary; warm foreground against expansive cool night. |
 | New Year fireworks | soft gold `#F4C66A`, blush pink `#F2A0B4`, rose-white `#FFE0D9`, deep sky `#111D35` | Celebration should illuminate, not overwhelm, Sabnam's quiet reaction. |
 
 **Colour rules:** use a restrained palette with broad value grouping; preserve readable white saree folds against the background; keep the red border consistent in hue and pattern; avoid clipping the sunset and fireworks to flat white; skin remains softly warm in every lighting condition. Night shadows retain blue detail rather than becoming black.
@@ -248,7 +248,8 @@ This section translates the canonical story into a practical animation direction
 - Sofa: stable position and orientation throughout.
 - Wooden table: within her natural seated reach; phone, sketchbook, pencils and book have consistent positions.
 - Warm lamp: visible practical, placed so it illuminates the drawing without hiding the book.
-- Plants: fixed pots/locations; only leaves and small stems move in the breeze.
+- Weather continuity: West Bengal mild winter, approximately 16°C from evening through midnight. Keep the air clear and crisp, with only a gentle breeze; avoid snow, frost, heavy fog, visible breath clouds or extreme-cold staging.
+- Plants: fixed pots/locations; only leaves and small stems move subtly in the mild winter breeze. The saree pallu responds with restrained, lightweight motion.
 - Book title must read exactly *পথের পাঁচালী*; keep Bengali letterforms correct and do not substitute invented cover text.
 - Sketchbook drawing progresses consistently: blank page → moon outline → shaded moon and small stars → unfinished final drawing at midnight.
 
