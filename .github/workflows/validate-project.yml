@@ -1,0 +1,29 @@
+name: Validate animation project
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate film specification and required assets
+        run: python Tools/validate_timeline.py
+      - name: Install Godot 4
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y godot4
+      - name: Import and parse Godot project
+        run: godot4 --headless --editor --path Animation/GodotProject --quit
