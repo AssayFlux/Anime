@@ -1,7 +1,7 @@
 {
   "character_id": "AF_CHARACTER_001",
-  "manifest_version": "1.0.0",
-  "status": "text_specification_committed_visual_references_pending",
+  "manifest_version": "1.1.0",
+  "status": "visual_reference_received_model_approval_pending",
   "canonical_documents": [
     "CharacterBible.md",
     "CharacterIdentity.json",
@@ -12,21 +12,47 @@
     "CharacterAnimationLibrary.md",
     "CharacterConsistencyRules.md"
   ],
+  "primary_visual_reference": {
+    "type": "user_supplied_illustrated_anime_character_sheet",
+    "path": "Production/CharacterDesign/References/file_000000002edc9211b4126dd4381d0375.png",
+    "status": "received_and_inspected",
+    "contains": [
+      "front_full_body_view",
+      "side_full_body_view",
+      "rear_full_body_view",
+      "multiple_facial_expressions",
+      "hair_variations",
+      "white_saree_red_border_and_red_blouse"
+    ],
+    "limitations": [
+      "transparent rounded glasses are absent from several panels",
+      "headphones appear in one expression panel and are not a canonical accessory"
+    ],
+    "precedence_note": "The latest written permanent identity prompt overrides inconsistencies in individual panels. Transparent rounded glasses remain mandatory."
+  },
   "reference_assets": {
+    "uploaded_reference_sheet": {
+      "path": "Production/CharacterDesign/References/file_000000002edc9211b4126dd4381d0375.png",
+      "status": "received"
+    },
+    "editable_first_pass_concept": {
+      "path": "Production/CharacterDesign/References/AF_CHARACTER_001_Concept.svg",
+      "status": "draft_needs_refinement_against_uploaded_reference"
+    },
     "front_portrait": { "path": null, "status": "not_created" },
     "three_quarter_portrait": { "path": null, "status": "not_created" },
     "side_profile": { "path": null, "status": "not_created" },
-    "full_body_sheet": { "path": null, "status": "not_created" },
-    "expression_sheet": { "path": null, "status": "not_created" },
-    "hair_reference": { "path": null, "status": "not_created" },
+    "full_body_sheet": { "path": null, "status": "source_sheet_available_master_turnaround_pending" },
+    "expression_sheet": { "path": null, "status": "source_examples_available_clean_consistent_sheet_pending" },
+    "hair_reference": { "path": null, "status": "source_examples_available_detail_sheet_pending" },
     "glasses_reference": { "path": null, "status": "not_created" },
-    "saree_reference": { "path": null, "status": "not_created" },
+    "saree_reference": { "path": null, "status": "source_examples_available_detail_sheet_pending" },
     "rigging_reference": { "path": null, "status": "not_created" }
   },
   "source_photo": {
     "provided_to_current_workspace": false,
     "path": null,
-    "approval_status": "awaiting_photo_and_visual_review"
+    "note": "The uploaded asset is an illustrated anime reference sheet, not a real photograph."
   },
   "approval": {
     "model_sheet_approved": false,
@@ -34,5 +60,5 @@
     "proportions_approved": false,
     "user_approval_recorded": false
   },
-  "continuity_policy": "All shots and assets must use AF_CHARACTER_001 and follow CharacterConsistencyRules.md. No visual asset is approved solely because the text specification exists."
+  "continuity_policy": "All shots and assets must use AF_CHARACTER_001 and follow CharacterConsistencyRules.md. The uploaded illustration is the current visual guide; the latest written prompt controls mandatory identity features. No visual asset is approved solely because a reference file exists."
 }
