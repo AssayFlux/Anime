@@ -7,7 +7,7 @@ Every storyboard panel, prompt, frame and animation scene must resolve Sabnam, c
 ## Authority order
 
 1. Latest user-written permanent character specification.
-2. User-supplied illustrated reference: `References/Sabnam-Character-Sheet.png`.
+2. User-supplied illustrated reference: `References/Sabnam-Model-Sheet.png`.
 3. Approved production model sheet derived from the written specification and reference.
 4. Scene-specific pose, lighting and costume instructions.
 5. Individual animated frames.
