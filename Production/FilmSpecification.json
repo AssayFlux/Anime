@@ -2,7 +2,7 @@
   "project_title": "The Queen of Her Own Quiet Little World",
   "protagonist": {
     "display_name": "Sabnam",
-    "character_id": "AF_CHARACTER_001"
+    "character_id": "SABNAM"
   },
   "runtime_seconds": 150,
   "runtime_timecode": "00:02:30",
@@ -24,12 +24,15 @@
     "automation": "Python",
     "video_tool": "FFmpeg"
   },
+  "story_document": "Production/Story/CompleteStoryTreatment.md",
   "story_beats": [
     "Sabnam finishes her nursing shift on December 31, 2026.",
-    "She returns home and rests.",
-    "She wakes to the moonlight.",
+    "In the hospital opening, she wears her white Bengali saree with red patterned border and matching red blouse beneath her nurse apron.",
+    "She removes the apron, carries it in one hand, and enters the staff room to collect her thick cotton whitish-cream/off-white tote bag.",
+    "She leaves work and returns home.",
+    "She rests and later wakes to the moonlight.",
     "She draws on her balcony.",
-    "The New Year countdown and fireworks arrive.",
+    "The New Year countdown and fireworks welcome 2027.",
     "The film closes with THE QUEEN OF HER OWN QUIET LITTLE WORLD / HAPPY NEW YEAR 2027."
   ],
   "timeline_constraints": "Scene frame ranges must be contiguous, non-overlapping, and total exactly 9000 frames.",
