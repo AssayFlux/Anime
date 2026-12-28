@@ -1,231 +1,154 @@
-# Animation Production Pipeline Plan
+# Browser-Only HTML, CSS and JavaScript Animation Plan
 
-## 1. Locked film targets
+## 1. Locked film specification
 
-- Film: **The Queen of Her Own Quiet Little World**
-- Lead character: **Sabnam**
-- Runtime: **210 seconds**
-- Frame rate: **60 FPS**
-- Resolution: **1920 × 1080**
-- Total output: **12,600 frames**, numbered 0–12,599
-- Structure: **one continuous story**. The 20 timed coverage beats in the story treatment are timing and camera-planning units, not separate scenes.
-- Canonical narrative, character identity, wardrobe rules, camera treatment and colour script remain governed by the existing production documents. This plan does not rewrite story events.
-- Weather lock: West Bengal mild winter, approximately 16°C from evening through midnight; clear crisp air and a gentle breeze only. Keep the balcony cozy through its warm lamp, with subtle plant and saree-pallu movement; no snow, frost, heavy fog or extreme-cold effects.
+- **Film:** The Queen of Her Own Quiet Little World
+- **Lead:** Sabnam
+- **Runtime:** 5 minutes (300 seconds)
+- **Shot structure:** 50 shots × 6 seconds
+- **Frame rate target:** 60 fps
+- **Total frame target:** 18,000 frames
+- **Canvas target:** 1920 × 1080, 16:9
+- **Setting:** West Bengal, India; 31 December 2026 to 1 January 2027
+- **Production stack:** HTML, CSS, vanilla JavaScript and browser-native APIs only.
 
-## 2. Recommended toolchain
+The canonical story, character bible, proportions, palette, wardrobe specifications and reference image remain authoritative. The technical implementation must not rewrite story beats.
 
-### Artwork and hand-drawn animation — Krita
+## 2. Retired approaches
 
-Use Krita for:
-- Sabnam's approved model, expression and pose drawings.
-- Saree, blouse, apron, earrings, bindi, glasses and prop artwork.
-- Painted hospital, staff room, street, home, bedroom and balcony backgrounds.
-- Hand-drawn accents and selected frame-by-frame actions where rigging would look mechanical.
+The production no longer uses Godot, Krita, Python scripts, Colab notebooks, FFmpeg, hosted render workflows, external AI video services or a server-side render pipeline. These are not required dependencies and must not be reintroduced. The browser is the studio, animation runtime and recording environment.
 
-Keep source .kra files layered and editable. Export clean transparent PNG layers or numbered image sequences for the animation project. Keep character parts and props on separate layers wherever practical.
+## 3. Visual design and asset construction
 
-### Animation, camera and compositing — Godot 4
+### 3.1 Sabnam model
 
-Godot is the central editable animation project. Use:
-- Node2D and reusable scenes for characters, props and environments.
-- AnimationPlayer / animation libraries for key poses, timing and reusable motion.
-- Camera2D for pans, pushes, tracking simulation and framing.
-- Layered parallax for depth in painted environments.
-- Canvas lighting, carefully controlled overlays and compositing for the established lighting design.
-- A frame-driven timeline controller so every rendered frame can be reproduced at an exact frame number.
+Create a single approved reusable model with stable face geometry and layered parts:
+- head and face silhouette, ears, neck and skin shading;
+- eye whites, irises, pupils, eyelids, brows and mouth;
+- front hair, crown, side locks and rear hair mass;
+- translucent glasses with fixed frame geometry;
+- torso, shoulders, upper/lower arms, hands and fingers;
+- saree body, pleats, border, blouse, pallu and apron as costume-specific layers;
+- permanent bangles on both wrists.
 
-Build Sabnam as a reusable 2D character assembly, not a flattened image. Keep face, eyes, glasses, hair, torso, arms, hands and outfit components separable where the approved artwork permits. Use hand-drawn replacement poses for expressive close-ups and complex hand interactions.
+The face, eye spacing, glasses scale, hairline, hairstyle, skin tone and body proportions must never drift between shots. Build a small set of reusable hand poses for phone, book, pencil, utensils, apron and handbag contact.
 
-Godot's command-line Movie Maker can render project output and supports fixed-FPS operation. For reliable chunk rendering, implement a project render script that seeks to an exact frame, evaluates animation at that frame time, and writes numbered PNG frames. Do not rely on real-time playback speed to determine frame accuracy.
+### 3.2 Costume state machine
 
-### Sound and music — LMMS + Audacity
+Use explicit scene states rather than guessing wardrobe from background colour.
 
-- Compose an original instrumental score in LMMS.
-- Edit, layer, clean and mix the score and recorded/generated ambience in Audacity.
-- Keep the editable project, cue sheet and exported WAV masters in the repository.
-- Use only original recordings, original compositions or assets with clearly documented licences. Do not use an unlicensed commercial song or a recognisable copyrighted melody.
-
-### Final video — FFmpeg
-
-Use FFmpeg to:
-- Assemble ordered image sequences at exactly 60 FPS.
-- Mix the final stereo soundtrack.
-- Encode a high-quality review master and a delivery MP4.
-- Verify duration, frame count, resolution, frame rate, audio stream and playback integrity.
-
-## 3. Sound direction: subtle, sweet and intimate
-
-The soundtrack should feel gentle, warm, human and quietly hopeful. It must never turn the film into a dramatic trailer or overpower the small everyday actions.
-
-### Music palette
-
-- A soft felt-piano motif as the emotional centre.
-- Very light warm sustained strings or an airy pad, used sparingly.
-- Occasional delicate bell-like or celesta notes, never sugary or loud.
-- No vocals, heavy percussion, big orchestral hits or aggressive bass.
-- A simple original four-note motif can recur in subtly changed harmony as Sabnam moves from work to home and finally to her balcony.
-
-### Music and ambience cue plan
-
-| Story passage | Sound treatment |
+| State | Costume and accessories |
 |---|---|
-| Hospital afternoon | Music begins very quietly. Soft hospital room tone, distant corridor movement and restrained fabric sounds. |
-| Apron removal and staff room | Keep the score sparse. Let the apron fold, the small ladies' watch being removed and put into her handbag, and small fabric/bangle movements remain audible. No post-duty earring, necklace or bindi dressing happens here. |
-| Hospital exit and sunset | Introduce a gentle piano phrase and faint outdoor air/birds. Let the sunset breathe. |
-| Journey home and meal | Warm, unobtrusive room tone; quiet footsteps, keys/door, kitchen and table foley. Keep each sound natural and low. |
-| Rest and sleep | Music thins into a soft sustained texture; room tone becomes calm. Avoid an abrupt musical stop. |
-| Moonlit awakening and water | A few isolated piano notes, quiet night ambience and restrained water/glass sounds. |
-| Saree and balcony | Bring back the main motif with a little more warmth. Include subtle night air and distant city ambience. |
-| Drawing and countdown | Keep the music intimate; pencil-on-paper and phone handling are delicate foreground details. |
-| Midnight email notification | Immediately after the clock changes to 12:00 AM, show a new email from **founder@assayflux.com**, subject **“Happy New Year, Sabnam!”**. The body reads: “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.” Add one delicate, warm two-note email chime—short, soft and clearly audible, never a loud generic alert. Let the music dip slightly so the notification feels intimate. Keep phone handling foley subtle. |
-| Midnight and fireworks | A small, tender harmonic lift. Fireworks should sound distant and soft, with no harsh explosions. The email arrives immediately after midnight; allow a brief musical breath while Sabnam reads it, then let the gentle motif bloom as she smiles and watches the fireworks. Resolve gently under the title and final reflective line. |
+| Duty | White saree with red patterned border, matching red blouse, white nursing apron, small ladies' watch, glasses and bangles |
+| Staff room / leaving | Apron folded; watch placed in handbag; duty saree remains until she changes at home; bangles remain |
+| Home | Modest comfortable clothes, glasses except during washing/sleep, bangles; no added jewellery |
+| Washing | Glasses placed safely aside only for face-washing; bangles remain |
+| Rest / sleep | Home clothes; glasses placed safely beside bed; bangles remain |
+| Awakening | She sits up and immediately puts glasses on |
+| Getting ready | Light-maroon silk saree, distinct matching blouse, jhumkas, thin chain with small heart locket, small red bindi, glasses and bangles |
+| Balcony | The complete balcony look remains unchanged through the moon, drawing, countdown, email and fireworks shots |
 
-The score should be continuous in emotional flow, with gentle transitions rather than hard scene-like music cuts. Mix the music below meaningful foley and ambience. Keep headroom; avoid clipping and excessive loudness. Deliver a 48 kHz, 24-bit stereo WAV master alongside the final video.
+The small ladies' watch is a duty prop only. Jhumkas, heart locket and bindi appear only during the dedicated balcony preparation passage. Bangles are present in every scene.
 
-## 4. Repository structure to build
+### 3.3 Environments and props
 
-The current repository is a production-documentation repository. Add the implementation structure gradually, keeping the existing story and character documents as the source of truth.
+Build reusable, layered 2D environments for the hospital ward/corridor, staff room, West Bengal street at sunset, home interior, washbasin, kitchen, dining area, bedroom, dressing mirror and balcony. The balcony contains the small sofa, plants, warm lamp, side table, sketchbook, pencils, phone and Bengali book *পথের পাঁচালী*.
 
-    /
-    ├── .github/
-    │   └── workflows/
-    │       ├── validate-project.yml
-    │       ├── render-preview.yml
-    │       └── render-final.yml
-    ├── Production/
-    │   ├── AnimationPipelinePlan.md
-    │   ├── FilmSpecification.md
-    │   ├── FilmSpecification.json
-    │   ├── Story/
-    │   └── CharacterDesign/
-    ├── Animation/
-    │   ├── GodotProject/
-    │   │   ├── project.godot
-    │   │   ├── scenes/
-    │   │   ├── scripts/
-    │   │   ├── animation/
-    │   │   ├── backgrounds/
-    │   │   ├── characters/
-    │   │   ├── props/
-    │   │   └── render/
-    │   └── KritaSource/
-    │       ├── Sabnam/
-    │       ├── Environments/
-    │       └── Props/
-    ├── Audio/
-    │   ├── MusicProject/
-    │   ├── Ambience/
-    │   ├── Foley/
-    │   ├── Cues/
-    │   └── Masters/
-    ├── Tools/
-    │   ├── validate_timeline.py
-    │   ├── render_chunk.gd
-    │   ├── assemble_video.py
-    │   └── verify_master.py
-    └── Exports/
-        ├── Preview/
-        └── Final/
+Use foreground, midground and background layers. Move them at different camera rates for subtle parallax. Reuse the same prop drawings and proportions whenever an item returns.
 
-Generated frames, caches and large intermediate renders should normally be workflow artifacts or local build outputs, not committed to Git. Use Git LFS selectively for large editable source assets if ordinary Git storage becomes unsuitable. Keep all third-party asset licences recorded.
+### 3.4 Acting and animation
 
-## 5. GitHub Actions automation
+Use pose-to-pose animation with deterministic interpolation:
+- breathing and subtle shoulder movement;
+- natural blink cycles and small eye-direction changes;
+- gentle head turns and restrained facial expression changes;
+- hand-to-object contact with readable finger poses;
+- hair and saree-pallu movement driven by a soft breeze;
+- subtle bangle highlights and cloth folds;
+- careful page turns, pencil strokes, phone interaction and email reading;
+- restrained smile progression and fireworks reflections in the glasses.
 
-### A. validate-project.yml — every pull request and push
+No rubbery face morphing, uncontrolled particle clutter, random blinking, floating props or sudden costume changes. Use easing curves and hold key poses long enough for the audience to read the emotion.
 
-Checks should include:
-1. JSON syntax and film-specification values.
-2. Exactly 210 seconds, 60 FPS, 1920×1080 and 12,600 frames.
-3. Story/character continuity files exist.
-4. No missing referenced source assets.
-5. Godot project imports and opens in headless validation mode.
-6. GDScript and Python tool checks pass.
-7. Audio cue metadata and asset licence manifest are valid.
+### 3.5 Cinematography and colour
 
-This is the fast quality gate. It should not render the complete film.
+Use composed wides to establish location, medium shots for actions and close-ups for hands, eyes, bangles, watch, pencil and email. Prefer slow pans and gentle push-ins over constant camera movement. The hospital and home use soft warm practical light; the evening street transitions through sunset amber into cool blue; the balcony uses moonlit cool tones with a warm lamp in the foreground. The moon is a true half-illuminated moon in every relevant shot.
 
-### B. render-preview.yml — manual dispatch and selected changes
+Weather remains a clear, mild West Bengal winter night around 16°C: gentle breeze only, no snow, frost, rain, heavy fog or visible breath clouds.
 
-- Accept a frame range or a named preview range.
-- Render a small review proxy at the intended aspect ratio and frame rate.
-- Upload the preview video and logs as workflow artifacts.
-- Use this for checking character proportions, glasses, saree continuity, lighting, camera movement, timing and sound synchronisation before approving a sequence.
+## 4. Browser architecture
 
-### C. render-final.yml — manual release workflow
+Use a no-build, no-framework web app.
 
-- Require an explicit manual dispatch and a validated commit.
-- Render deterministic frame chunks, initially 600 frames (10 seconds) per chunk.
-- Use a bounded matrix concurrency rather than launching every chunk at once.
-- Verify every chunk's first/last frame and expected frame count.
-- Assemble chunks in numerical order; mix the approved WAV master.
-- Run final technical verification and upload the master as a workflow artifact or publish it as a release asset.
+| File/module | Responsibility |
+|---|---|
+| `index.html` | Stage, controls, timeline, shot selector and status |
+| `style.css` | Studio UI, responsive layout and presentation |
+| `film.js` | Current entry point; timeline and renderer integration |
+| `timeline.js` | 50 shot definitions, frame ranges and scene transitions |
+| `character.js` | Stable Sabnam model, layered rig and pose transforms |
+| `expressions.js` | Reusable eyes, brows, mouth and expression transitions |
+| `wardrobe.js` | Explicit costume/accessory state and continuity checks |
+| `backgrounds.js` | Reusable environment layers and palette |
+| `props.js` | Handbag, apron, watch, glasses, food, phone, books, plants and balcony objects |
+| `camera.js` | Shot framing, pans, push-ins and parallax |
+| `audio.js` | Web Audio API score, ambience and synchronized foley |
+| `export.js` | Clip recording, file naming and export capability checks |
 
-A full render may be too slow or storage-intensive for a standard hosted runner. GitHub-hosted jobs have a maximum execution duration, and standard runners are CPU/memory constrained. Use Actions for validation, previews and manageable render chunks. For the final 1080p render, prefer a suitably provisioned self-hosted workstation runner if available; otherwise benchmark a short hosted-runner chunk before committing to the full render. Do not assume a GPU is available on a standard hosted runner.
+These modules are plain JavaScript files loaded by the page. Keep source artwork in browser-friendly SVG/PNG assets when required; the runtime, scene logic and rendering orchestration remain HTML/CSS/JS. Canvas 2D is the primary compositor; SVG and DOM layers may be used where they improve crisp linework or text.
 
-### Workflow safety and reproducibility
+### Deterministic timeline
 
-- Pin third-party Actions to reviewed version tags or commit SHAs.
-- Grant the minimum required GITHUB_TOKEN permissions.
-- Do not store credentials in source files.
-- Cache only dependencies, not authoritative render outputs.
-- Name artifacts with the commit SHA and frame range.
-- Preserve render logs and a manifest containing the engine version, project revision, frame range and output checksum.
+- Each shot is exactly 360 frames.
+- Shot 1 starts at frame 0; shot 50 ends at frame 17,999.
+- Use integer frame numbers as the source of truth. Do not let accumulated timer drift decide shot boundaries.
+- At 60 fps, one frame is 1/60 second; each six-second shot has exactly 360 frames.
+- Every render/preview call should be reproducible from the same shot ID and frame number.
 
-## 6. Production stages and approval gates
+## 5. Sound design in the browser
 
-### Stage 1 — Technical foundation
-Create the Godot project, frame-driven timeline, render test and folder structure. Prove a 60 FPS 1080p test render and exact frame seeking before creating the full animation.
+Use Web Audio API oscillators, envelopes, filters and gain nodes for an original subtle score prototype. Original recorded/licensed sound files may be loaded as local assets. No Python score generator, external DAW pipeline or FFmpeg mixing stage is part of the browser-only workflow.
 
-**Gate:** A short test sequence renders repeatably at the exact requested frame numbers.
+Sound palette: soft piano-like motif, warm sustained texture, delicate strings/pad, quiet hospital ambience, footsteps, fabric, bangles, utensils, water, pencil on paper, winter air, distant city ambience, one gentle two-note email chime and distant soft fireworks. No vocals, heavy drums, trailer hits or borrowed melodies. Keep the music below important foley.
 
-### Stage 2 — Character and environment assets
-Prepare Sabnam's approved reusable character assembly, expressions, outfit variants and essential props. Build layered environments from the existing colour and lighting treatment.
+The email appears immediately after the midnight transition:
+- From: `founder@assayflux.com`
+- Subject: `Happy New Year, Sabnam!`
+- Body: “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
 
-**Gate:** Sabnam remains on-model; glasses and hair stay consistent; bangles appear on both wrists throughout; the ladies' watch appears during duty and is removed on reaching the staff room; no jhumkas, necklace or bindi appear until the dedicated balcony getting-ready passage; the balcony outfit is light-maroon silk with intricate design and a distinct blouse.
+## 6. Browser export and format honesty
 
-### Stage 3 — Animatic and camera blocking
-Build the entire 210-second timeline with temporary artwork. Implement the 20 existing timed coverage beats as continuous camera/timing coverage, not separate scenes. Verify every action fits the established timing.
+Use `HTMLCanvasElement.captureStream(60)` with `MediaRecorder` where supported. Check `MediaRecorder.isTypeSupported()` before choosing a MIME type. WebM is the dependable browser recording target. Some browsers/platforms may support MP4 recording, but this is not universal.
 
-**Gate:** The complete film plays from frame 0 to 12,599 with no timing gaps or story changes.
+Do not claim that JavaScript can always encode H.264 MP4 natively. If the browser only supports WebM, label the file WebM. The export UI must show the actual MIME type, frame-rate request and recording status. Keep the browser tab active during real-time recording; MediaRecorder capture may not sustain real-time 60 fps on every device. Verify the actual output before describing it as 60 fps.
 
-### Stage 4 — Animation and lighting
-Replace placeholders with final artwork. Animate character actions, expressions, hands, hair, fabric and props. Add parallax, camera movement, lighting and compositing in controlled passes.
+Export each clip with deterministic names `clip1` through `clip50`. A future all-clips export should respect browser download limits and allow sequential per-clip export. Never claim the full film was rendered until all 50 clips are saved and verified.
 
-**Gate:** Review each passage for character consistency, believable contact, readable staging and continuity.
+## 7. Implementation stages
 
-### Stage 5 — Sound production
-Create the original gentle score, ambience and foley. Add one subtle, original two-note email notification at the midnight email beat. Align musical transitions and effects to the established actions and midnight transition.
+1. **Browser foundation:** correct five-minute timeline, preview stage, frame clock, scene selection and responsive controls.
+2. **Model lock:** create the detailed reusable Sabnam model, reference proportions, facial features, glasses and hair. Approve before building all scenes.
+3. **Wardrobe and prop lock:** implement costume states, permanent bangles, duty watch/apron transitions and balcony accessories.
+4. **Environment art:** create the reusable hospital, street, home, bedroom and balcony layers with the established palette and lighting.
+5. **Shot-specific acting:** animate the exact 50 story beats with gestures, expressions, object interaction, camera framing and transitions.
+6. **Sound:** add subtle original score, ambience, foley and the exact midnight notification using browser audio APIs.
+7. **Review and export:** review every shot for identity, wardrobe, moon phase, time continuity, readable email and title cards; export and inspect each clip.
 
-**Gate:** Review the full film with sound at normal listening volume; music remains subtle and every important small sound remains clear.
+## 8. Acceptance checklist
 
-### Stage 6 — Final render and delivery
-Render validated chunks, assemble them, mix the audio and run automated verification. Keep the editable project and source assets alongside the delivery master.
+- [ ] Exactly 50 shots, 6 seconds each, 300 seconds total.
+- [ ] 18,000-frame timeline at target 60 fps.
+- [ ] Same Sabnam face, proportions, glasses and hair in every shot.
+- [ ] Bangles visible on both wrists in all 50 shots.
+- [ ] Watch and apron only during duty; watch goes into handbag in staff room.
+- [ ] Glasses removed only for washing and sleep; restored immediately afterwards.
+- [ ] Balcony outfit and jewellery appear only in the getting-ready passage.
+- [ ] Clear West Bengal winter around 16°C; no snow/frost/rain/heavy fog.
+- [ ] Half moon, not full moon, in balcony sky and drawing.
+- [ ] Exact midnight date transition, fireworks, email sender/subject/body and final title.
+- [ ] Sound remains subtle and original.
+- [ ] Exported files use honest, browser-supported format labels and are reviewed individually.
 
-**Gate:** Confirm exactly 12,600 frames at 60 FPS, 1920×1080, 210 seconds, complete stereo audio and no missing/corrupt frames.
+## 9. Delivery
 
-## 7. Final deliverables
-
-1. Editable Godot animation project.
-2. Editable Krita source artwork.
-3. Original music project and final WAV soundtrack.
-4. Ambience/foley cue sheet and licensed-asset manifest.
-5. Reproducible render and validation scripts.
-6. GitHub Actions workflows and render logs.
-7. Final 1920×1080, 60 FPS MP4 master.
-8. Optional high-quality image-sequence archive for preservation.
-
-## 8. Immediate next implementation step
-
-Build only the technical foundation first: repository folders, a minimal Godot project, an exact-frame render test, and the first GitHub Actions validation workflow. Do not begin bulk animation production until the frame-accurate test succeeds.
-
----
-
-## Technical references
-
-- [Krita animation manual](https://docs.krita.org/en/user_manual/animation.html)
-- [Krita audio for animation](https://docs.krita.org/en/reference_manual/audio_for_animation.html)
-- [Godot command-line documentation](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html)
-- [Godot creating movies](https://docs.godotengine.org/en/stable/tutorials/animation/creating_movies.html)
-- [GitHub Actions limits](https://docs.github.com/en/actions/reference/limits)
-- [GitHub-hosted runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)
-- [FFmpeg documentation](https://www.ffmpeg.org/ffmpeg.html)
+The deliverable is the browser-based production studio and its 50 reviewed clip files. Keep the source story, character reference and design documents in the repository. The project is not complete merely because the timeline plays: final model artwork, environments, acting, sound and verified exports must all be present.
