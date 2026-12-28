@@ -1,21 +1,24 @@
 import { readFile, writeFile } from 'node:fs/promises';
 const pool = JSON.parse(await readFile('Production/AssetPool/asset-pool.json','utf8'));
-const runtime = {
-  ...pool,
-  getShotAssets(sceneKey) {
-    const entry = pool.shot_asset_map[sceneKey];
-    if (!entry) throw new Error('No canonical asset mapping for scene: '+sceneKey);
-    const find = (items,id) => items.find(item => item.id === id) || null;
+const source = `/* Generated from Production/AssetPool/asset-pool.json. Do not hand-edit. */
+window.SABNAM_ASSET_POOL = Object.assign(${JSON.stringify(pool)}, {
+  getShotAssets: function(sceneKey, shotIndex) {
+    const entry = this.shot_asset_map[sceneKey];
+    if (!entry) throw new Error('No canonical asset mapping for scene: ' + sceneKey);
+    const find = (items,id) => (items || []).find(item => item.id === id) || null;
+    const costumeId = sceneKey === 'mirror' && Number.isInteger(shotIndex) && shotIndex < 34
+      ? 'CST-HOME-001' : entry.costume;
     return {
       ...entry,
-      character: find(pool.characters, 'CHR-SABNAM-001'),
-      costumeAsset: find(pool.costumes, entry.costume),
-      environmentAsset: find(pool.environments, entry.environment),
-      propAssets: entry.props.map(id => find(pool.props,id) || find(pool.effects,id)).filter(Boolean),
-      references: entry.reference_ids.map(id => pool.references.find(ref => ref.id === id)).filter(Boolean)
+      costume: costumeId,
+      character: find(this.characters, this.policy.canonical_character_id),
+      costumeAsset: find(this.costumes, costumeId),
+      environmentAsset: find(this.environments, entry.environment),
+      propAssets: entry.props.map(id => find(this.props,id) || find(this.effects,id)).filter(Boolean),
+      references: entry.reference_ids.map(id => find(this.references,id)).filter(Boolean)
     };
   }
-};
-const source = '/* Generated from Production/AssetPool/asset-pool.json. Do not hand-edit. */\nwindow.SABNAM_ASSET_POOL = '+JSON.stringify(runtime)+';\n';
+});
+`;
 await writeFile('Animation/HybridWeb/asset-pool.js',source);
-console.log('Generated runtime pool from canonical JSON.');
+console.log('Generated browser registry from canonical pool ('+pool.characters.length+' character, '+pool.costumes.length+' costume states, '+pool.props.length+' props).');
