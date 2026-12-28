@@ -12,6 +12,18 @@
 | 01:37–01:52 | Thin the arrangement as Sabnam rests; let the texture breathe. |
 | 01:52–02:07 | A few delicate notes and quiet night ambience. |
 | 02:07–02:22 | Main motif returns with warmth for the balcony and moon drawing. |
-| 02:22–02:30 | Slight harmonic lift, never a grand fanfare; resolve softly under the title and final line. |
+| At 12:00 AM, immediately after the clock changes | One original, delicate two-note email chime. Briefly dip the music so the notification is audible; keep it warm and personal, not a loud phone alert. |
+| 02:22–02:30 | Slight harmonic lift, never a grand fanfare. Leave a tender musical breath while Sabnam reads the email, then resolve softly under the fireworks, title and final line. |
 
 The automated score generator is a first original temp-score bed, not a final performed piano recording. Replace or refine it in an editable DAW project during sound finishing. Keep all music and effects licensed or original.
+
+
+## Midnight email continuity
+
+At the instant the phone changes to **12:00 AM — 1 JANUARY 2027**, show a new email from **founder@assayflux.com**. Use one soft two-note notification chime, then keep the music slightly lower while Sabnam reads:
+
+**Subject:** Happy New Year, Sabnam!
+
+> Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.
+
+The email must be readable on screen and the sender/subject/body must match the canonical story and film specification exactly. Do not add a second notification or a spoken voiceover.
