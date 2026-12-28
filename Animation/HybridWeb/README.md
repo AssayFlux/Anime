@@ -63,7 +63,7 @@ The target is a premium, hand-crafted 2D anime look—not a slideshow and not un
 
 Use `canvas.captureStream(60)` and browser-native `MediaRecorder` to record the complete five-minute timeline as one continuous video. WebM is the dependable browser output. MP4 is selected only if the active browser explicitly supports the requested MP4 MIME type. Never relabel WebM as MP4.
 
-Recording is real-time: keep the tab active and the computer awake for the full five minutes. Browser load can affect capture cadence, so inspect the resulting file's duration, dimensions, frame rate and playback before calling it final. The current export is a video-only browser recording until the Web Audio mix is connected to the recorded MediaStream.
+Recording is real-time: keep the tab active and the computer awake for the full five minutes. Browser load can affect capture cadence, so inspect the resulting file's duration, dimensions, frame rate and playback before calling it final. The current export captures the canvas video track only. The Web Audio soundtrack plan is documented but is not yet mixed into the recorded MediaStream. The current geometric canvas artwork is an animatic placeholder, not the final anime film. The repository workflow automates this same single-file browser export and publishes a player after a successful run.
 
 ## Quality status
 
