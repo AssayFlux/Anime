@@ -37,3 +37,8 @@ The previous paths `file_000000002edc9211b4126dd4381d0375.png` and `Sabnam_Conce
 ## Visual audit
 
 See [VISUAL_REFERENCE_AUDIT.md](VISUAL_REFERENCE_AUDIT.md) for the image-by-image inspection status. See [Production/AssetPool/ASSET_POOL.md](../../AssetPool/ASSET_POOL.md) for stable reusable asset IDs and mandatory reference-first rules.
+
+
+## Mandatory use in production
+
+This folder is the visual source library for the canonical [Sabnam character & things pool](../../AssetPool/ASSET_POOL.md). Before every new or revised character, costume, prop, environment or effect design, open the relevant source image(s), compare them with the written continuity rules, and record the reference IDs used in `Production/AssetPool/asset-pool.json`. The build preflight verifies that all six files exist and that pending reviews remain marked pending; it cannot replace visual inspection.
