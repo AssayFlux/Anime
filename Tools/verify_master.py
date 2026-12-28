@@ -15,8 +15,8 @@ audio = next((s for s in data["streams"] if s["codec_type"] == "audio"), None)
 checks = {
     "1920x1080": video is not None and video.get("width") == 1920 and video.get("height") == 1080,
     "60 fps": video is not None and video.get("r_frame_rate") == "60/1",
-    "9000 decoded frames": video is not None and int(video.get("nb_read_frames", -1)) == 9000,
-    "150-second duration": abs(float(data["format"].get("duration", 0)) - 150.0) < 0.05,
+    "12600 decoded frames": video is not None and int(video.get("nb_read_frames", -1)) == 12600,
+    "210-second duration": abs(float(data["format"].get("duration", 0)) - 210.0) < 0.05,
     "stereo audio": audio is not None and int(audio.get("channels", 0)) == 2,
 }
 failed = False
