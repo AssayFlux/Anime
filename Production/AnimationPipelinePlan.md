@@ -1,154 +1,125 @@
-# Browser-Only HTML, CSS and JavaScript Animation Plan
+# Browser-Only Production Plan — One Continuous Five-Minute Film
 
-## 1. Locked film specification
+## 1. Locked master specification
 
-- **Film:** The Queen of Her Own Quiet Little World
-- **Lead:** Sabnam
-- **Runtime:** 5 minutes (300 seconds)
-- **Shot structure:** 50 shots × 6 seconds
-- **Frame rate target:** 60 fps
-- **Total frame target:** 18,000 frames
-- **Canvas target:** 1920 × 1080, 16:9
-- **Setting:** West Bengal, India; 31 December 2026 to 1 January 2027
-- **Production stack:** HTML, CSS, vanilla JavaScript and browser-native APIs only.
+- Film: **The Queen of Her Own Quiet Little World**
+- Lead: **Sabnam**
+- Runtime: **300 seconds / 05:00**
+- Frame rate target: **60 fps**
+- Total frames: **18,000**, indexed 0–17,999
+- Canvas: **1920 × 1080**, 16:9
+- Structure: **one continuous narrative, one master timeline, one final video**
+- Internal editorial structure: 50 six-second shot beats. These are camera/animation cues only—not separate scenes, clips or deliverables.
+- Technology: HTML, CSS, vanilla JavaScript, Canvas 2D/SVG, Web Audio API and browser-native MediaRecorder.
 
-The canonical story, character bible, proportions, palette, wardrobe specifications and reference image remain authoritative. The technical implementation must not rewrite story beats.
+## 2. Single source of truth
 
-## 2. Retired approaches
+The canonical narrative and exact 50-beat time map live in `Production/Story/CompleteStoryTreatment.md`. The machine-readable lock is `Production/FilmSpecification.json`. Character identity and continuity are governed by `CharacterBible.md`, `CharacterConsistencyRules.md` and `CharacterOutfitSpecifications.md`.
 
-The production no longer uses Godot, Krita, Python scripts, Colab notebooks, FFmpeg, hosted render workflows, external AI video services or a server-side render pipeline. These are not required dependencies and must not be reintroduced. The browser is the studio, animation runtime and recording environment.
+If any older file says 3:30, 210 seconds, 12,600 frames, full moon, nine scenes, or separate clip exports, it is superseded by the five-minute single-film specification.
 
-## 3. Visual design and asset construction
+## 3. Retired production methods
 
-### 3.1 Sabnam model
+Do not reintroduce Godot, Krita, Python rendering, Colab, FFmpeg, external AI-video services or server-side render workflows. The browser is the animation studio, playback runtime and recording environment.
 
-Create a single approved reusable model with stable face geometry and layered parts:
-- head and face silhouette, ears, neck and skin shading;
-- eye whites, irises, pupils, eyelids, brows and mouth;
+## 4. Visual design and assets
+
+### Sabnam master model
+Create one reusable layered 2D model:
+- face/head, ears, neck and stable skin shading;
+- eyes, irises, pupils, eyelids, brows and mouth;
 - front hair, crown, side locks and rear hair mass;
-- translucent glasses with fixed frame geometry;
-- torso, shoulders, upper/lower arms, hands and fingers;
-- saree body, pleats, border, blouse, pallu and apron as costume-specific layers;
+- rounded translucent glasses;
+- torso, shoulders, upper/lower arms, hands and reusable hand poses;
+- saree, blouse, apron, pallu and accessory layers;
 - permanent bangles on both wrists.
 
-The face, eye spacing, glasses scale, hairline, hairstyle, skin tone and body proportions must never drift between shots. Build a small set of reusable hand poses for phone, book, pencil, utensils, apron and handbag contact.
+Do not redraw or regenerate a new identity for every shot. All animation beats reuse the same approved model and stable facial geometry.
 
-### 3.2 Costume state machine
+### Costume state machine
+- Duty: white Bengali saree/red patterned border, matching red blouse, white apron, small ladies' watch, glasses, bangles; no bindi/earrings/necklace.
+- Staff room: apron folded; watch placed into handbag; bangles remain.
+- Home/rest: comfortable clothes; glasses except during face-washing and sleep; bangles remain; no balcony jewellery.
+- Washing: glasses placed aside only for washing and restored immediately afterwards.
+- Sleep: glasses safely beside bed; bangles remain.
+- Awakening: she sits up and immediately puts glasses back on.
+- Balcony preparation: light-maroon silk saree with intricate design and distinct blouse; jhumkas, heart-locket chain and small red bindi are introduced here.
+- Balcony through ending: this look remains unchanged.
 
-Use explicit scene states rather than guessing wardrobe from background colour.
+### Environments and props
+Build reusable layered 2D settings: hospital ward/corridor, staff room, West Bengal street/sunset, home, washbasin, kitchen/dining, bedroom, mirror/dressing area and balcony. Balcony props are sofa, plants, warm lamp, table, sketchbook, pencils, phone and *পথের পাঁচালী*.
 
-| State | Costume and accessories |
-|---|---|
-| Duty | White saree with red patterned border, matching red blouse, white nursing apron, small ladies' watch, glasses and bangles |
-| Staff room / leaving | Apron folded; watch placed in handbag; duty saree remains until she changes at home; bangles remain |
-| Home | Modest comfortable clothes, glasses except during washing/sleep, bangles; no added jewellery |
-| Washing | Glasses placed safely aside only for face-washing; bangles remain |
-| Rest / sleep | Home clothes; glasses placed safely beside bed; bangles remain |
-| Awakening | She sits up and immediately puts glasses on |
-| Getting ready | Light-maroon silk saree, distinct matching blouse, jhumkas, thin chain with small heart locket, small red bindi, glasses and bangles |
-| Balcony | The complete balcony look remains unchanged through the moon, drawing, countdown, email and fireworks shots |
+### Animation and cinematography
+Use pose-to-pose motion, natural blinks, breathing, eye direction, restrained expressions, readable hand/object contact, hair and saree-pallu secondary motion, page/pencil movement, gentle camera pushes/pans and subtle parallax. Maintain consistent screen direction and motivated cuts. No rubbery face morphs, floating props or random costume changes.
 
-The small ladies' watch is a duty prop only. Jhumkas, heart locket and bindi appear only during the dedicated balcony preparation passage. Bangles are present in every scene.
+### Moon and weather
+The balcony sequence is a clear West Bengal winter night around 16°C, with a gentle breeze. The moon is **half illuminated**, not full, in every balcony, sky, drawing and fireworks view. No snow, frost, rain, heavy fog or visible breath clouds.
 
-### 3.3 Environments and props
+## 5. Browser architecture
 
-Build reusable, layered 2D environments for the hospital ward/corridor, staff room, West Bengal street at sunset, home interior, washbasin, kitchen, dining area, bedroom, dressing mirror and balcony. The balcony contains the small sofa, plants, warm lamp, side table, sketchbook, pencils, phone and Bengali book *পথের পাঁচালী*.
-
-Use foreground, midground and background layers. Move them at different camera rates for subtle parallax. Reuse the same prop drawings and proportions whenever an item returns.
-
-### 3.4 Acting and animation
-
-Use pose-to-pose animation with deterministic interpolation:
-- breathing and subtle shoulder movement;
-- natural blink cycles and small eye-direction changes;
-- gentle head turns and restrained facial expression changes;
-- hand-to-object contact with readable finger poses;
-- hair and saree-pallu movement driven by a soft breeze;
-- subtle bangle highlights and cloth folds;
-- careful page turns, pencil strokes, phone interaction and email reading;
-- restrained smile progression and fireworks reflections in the glasses.
-
-No rubbery face morphing, uncontrolled particle clutter, random blinking, floating props or sudden costume changes. Use easing curves and hold key poses long enough for the audience to read the emotion.
-
-### 3.5 Cinematography and colour
-
-Use composed wides to establish location, medium shots for actions and close-ups for hands, eyes, bangles, watch, pencil and email. Prefer slow pans and gentle push-ins over constant camera movement. The hospital and home use soft warm practical light; the evening street transitions through sunset amber into cool blue; the balcony uses moonlit cool tones with a warm lamp in the foreground. The moon is a true half-illuminated moon in every relevant shot.
-
-Weather remains a clear, mild West Bengal winter night around 16°C: gentle breeze only, no snow, frost, rain, heavy fog or visible breath clouds.
-
-## 4. Browser architecture
-
-Use a no-build, no-framework web app.
+No build system or framework is required.
 
 | File/module | Responsibility |
 |---|---|
-| `index.html` | Stage, controls, timeline, shot selector and status |
-| `style.css` | Studio UI, responsive layout and presentation |
-| `film.js` | Current entry point; timeline and renderer integration |
-| `timeline.js` | 50 shot definitions, frame ranges and scene transitions |
-| `character.js` | Stable Sabnam model, layered rig and pose transforms |
-| `expressions.js` | Reusable eyes, brows, mouth and expression transitions |
-| `wardrobe.js` | Explicit costume/accessory state and continuity checks |
-| `backgrounds.js` | Reusable environment layers and palette |
-| `props.js` | Handbag, apron, watch, glasses, food, phone, books, plants and balcony objects |
-| `camera.js` | Shot framing, pans, push-ins and parallax |
-| `audio.js` | Web Audio API score, ambience and synchronized foley |
-| `export.js` | Clip recording, file naming and export capability checks |
+| `index.html` | Film stage, controls and internal timeline |
+| `style.css` | Studio UI and responsive layout |
+| `film.js` | Timeline, frame clock, renderer, playback and single master export |
+| `character.js` | Reusable Sabnam model and pose transforms |
+| `expressions.js` | Eyes, brows, mouth and expression transitions |
+| `wardrobe.js` | Explicit costume/accessory states |
+| `backgrounds.js` | Reusable environments and parallax layers |
+| `props.js` | Phone, handbag, watch, apron, meal, book and balcony objects |
+| `camera.js` | Framing, pans, push-ins and transitions |
+| `audio.js` | Web Audio score, ambience and synchronized foley |
+| `export.js` | One continuous browser recording |
 
-These modules are plain JavaScript files loaded by the page. Keep source artwork in browser-friendly SVG/PNG assets when required; the runtime, scene logic and rendering orchestration remain HTML/CSS/JS. Canvas 2D is the primary compositor; SVG and DOM layers may be used where they improve crisp linework or text.
+All modules remain plain JavaScript. Canvas 2D is the primary compositor; SVG/DOM layers may be used for detailed linework, typography and reusable art.
 
-### Deterministic timeline
+## 6. Timeline and continuity
 
-- Each shot is exactly 360 frames.
-- Shot 1 starts at frame 0; shot 50 ends at frame 17,999.
-- Use integer frame numbers as the source of truth. Do not let accumulated timer drift decide shot boundaries.
-- At 60 fps, one frame is 1/60 second; each six-second shot has exactly 360 frames.
-- Every render/preview call should be reproducible from the same shot ID and frame number.
+- Each internal beat is 360 frames.
+- 50 beats = 18,000 frames = exactly five minutes.
+- The master playhead is a global frame number, never a separate clip-local export clock.
+- Clicking an internal beat seeks within the same master timeline.
+- Playback starts from the current playhead; Restart returns to frame 0.
+- Midnight occurs at 04:36 / frame 15,960. The phone changes to 12:00 AM, then the email notification follows immediately.
+- Final title and quote resolve in the final six seconds.
+- The export action records the complete 18,000-frame timeline into one file. No clip1…clip50 files are produced.
 
-## 5. Sound design in the browser
+## 7. Browser audio
 
-Use Web Audio API oscillators, envelopes, filters and gain nodes for an original subtle score prototype. Original recorded/licensed sound files may be loaded as local assets. No Python score generator, external DAW pipeline or FFmpeg mixing stage is part of the browser-only workflow.
+Use Web Audio API envelopes, oscillators, filters and gain nodes for an original subtle score prototype. Load only original or licensed local ambience/foley. The music palette is felt-piano-like notes, warm sustained textures and delicate strings. Add quiet hospital, footsteps, fabric, bangles, utensils, water, pencil, night breeze, city ambience, one soft two-note email chime and distant fireworks. No vocals, heavy drums, trailer hits or borrowed melodies.
 
-Sound palette: soft piano-like motif, warm sustained texture, delicate strings/pad, quiet hospital ambience, footsteps, fabric, bangles, utensils, water, pencil on paper, winter air, distant city ambience, one gentle two-note email chime and distant soft fireworks. No vocals, heavy drums, trailer hits or borrowed melodies. Keep the music below important foley.
+Browser autoplay restrictions mean audio starts after the user presses Play or Export. For recording, connect the Web Audio destination to a MediaStream audio track and combine it with the canvas video track; verify the recorded audio is present and synchronized.
 
-The email appears immediately after the midnight transition:
-- From: `founder@assayflux.com`
-- Subject: `Happy New Year, Sabnam!`
-- Body: “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
+## 8. One master export
 
-## 6. Browser export and format honesty
+Use `HTMLCanvasElement.captureStream(60)` and `MediaRecorder` to record one continuous five-minute video. WebM is the dependable browser output. Use MP4 only when the active browser explicitly supports the requested MIME type. Never silently relabel a file.
 
-Use `HTMLCanvasElement.captureStream(60)` with `MediaRecorder` where supported. Check `MediaRecorder.isTypeSupported()` before choosing a MIME type. WebM is the dependable browser recording target. Some browsers/platforms may support MP4 recording, but this is not universal.
+Recording is real-time; keep the browser tab active and the device awake for five minutes. Browser load can affect actual cadence. Verify duration, resolution, frame rate, audio track and playback. Do not claim a verified 60 fps master without inspecting the actual recording.
 
-Do not claim that JavaScript can always encode H.264 MP4 natively. If the browser only supports WebM, label the file WebM. The export UI must show the actual MIME type, frame-rate request and recording status. Keep the browser tab active during real-time recording; MediaRecorder capture may not sustain real-time 60 fps on every device. Verify the actual output before describing it as 60 fps.
+## 9. Build and approval stages
 
-Export each clip with deterministic names `clip1` through `clip50`. A future all-clips export should respect browser download limits and allow sequential per-clip export. Never claim the full film was rendered until all 50 clips are saved and verified.
+1. **Timeline foundation:** prove one deterministic 18,000-frame playhead, seeking and complete playback.
+2. **Character lock:** create Sabnam's reusable model from the reference and written identity specification; obtain approval.
+3. **Wardrobe/props:** implement duty, home/rest and balcony states; check watch/apron, glasses and jewellery transitions.
+4. **Environment art:** build reusable hospital, street, home, bedroom and balcony layers.
+5. **Shot acting:** animate all 50 internal beats inside the same master timeline.
+6. **Camera and compositing:** implement motivated cuts, camera movement, parallax and controlled lighting.
+7. **Sound:** synchronize original score, ambience, foley and the exact email chime.
+8. **Review/export:** watch the full film, check continuity and record one master video.
 
-## 7. Implementation stages
+## 10. Acceptance checklist
 
-1. **Browser foundation:** correct five-minute timeline, preview stage, frame clock, scene selection and responsive controls.
-2. **Model lock:** create the detailed reusable Sabnam model, reference proportions, facial features, glasses and hair. Approve before building all scenes.
-3. **Wardrobe and prop lock:** implement costume states, permanent bangles, duty watch/apron transitions and balcony accessories.
-4. **Environment art:** create the reusable hospital, street, home, bedroom and balcony layers with the established palette and lighting.
-5. **Shot-specific acting:** animate the exact 50 story beats with gestures, expressions, object interaction, camera framing and transitions.
-6. **Sound:** add subtle original score, ambience, foley and the exact midnight notification using browser audio APIs.
-7. **Review and export:** review every shot for identity, wardrobe, moon phase, time continuity, readable email and title cards; export and inspect each clip.
-
-## 8. Acceptance checklist
-
-- [ ] Exactly 50 shots, 6 seconds each, 300 seconds total.
-- [ ] 18,000-frame timeline at target 60 fps.
-- [ ] Same Sabnam face, proportions, glasses and hair in every shot.
-- [ ] Bangles visible on both wrists in all 50 shots.
-- [ ] Watch and apron only during duty; watch goes into handbag in staff room.
-- [ ] Glasses removed only for washing and sleep; restored immediately afterwards.
-- [ ] Balcony outfit and jewellery appear only in the getting-ready passage.
-- [ ] Clear West Bengal winter around 16°C; no snow/frost/rain/heavy fog.
-- [ ] Half moon, not full moon, in balcony sky and drawing.
-- [ ] Exact midnight date transition, fireworks, email sender/subject/body and final title.
-- [ ] Sound remains subtle and original.
-- [ ] Exported files use honest, browser-supported format labels and are reviewed individually.
-
-## 9. Delivery
-
-The deliverable is the browser-based production studio and its 50 reviewed clip files. Keep the source story, character reference and design documents in the repository. The project is not complete merely because the timeline plays: final model artwork, environments, acting, sound and verified exports must all be present.
+- [ ] One continuous 05:00 master film.
+- [ ] Exactly 18,000 frames at target 60 fps.
+- [ ] 50 internal shot beats; no separate clip outputs.
+- [ ] Same Sabnam face, glasses, hair and proportions.
+- [ ] Both bangles visible throughout.
+- [ ] Watch and apron removed/stowed correctly after duty.
+- [ ] Glasses restored immediately after washing and after sitting up.
+- [ ] Balcony jewellery introduced only during getting-ready.
+- [ ] Half moon, mild 16°C West Bengal winter and correct balcony props.
+- [ ] Exact midnight transition, email and fireworks.
+- [ ] Final title and quote.
+- [ ] One actual browser-recorded master file, with format and technical properties honestly verified.
