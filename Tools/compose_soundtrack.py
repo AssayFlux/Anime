@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate an original, gentle 150-second instrumental bed (no samples or borrowed melody).
+"""Generate an original, gentle 210-second instrumental bed (no samples or borrowed melody).
 
 The sound is intentionally simple and editable: soft decaying harmonic piano-like notes,
 a quiet warm chord pad, and a restrained high-frequency shimmer. Requires numpy.
@@ -10,7 +10,7 @@ import numpy as np
 import wave
 
 RATE = 48000
-DURATION = 150.0
+DURATION = 210.0
 CHORDS = [
     [261.63, 329.63, 392.00, 493.88],  # Cmaj7
     [220.00, 261.63, 329.63, 392.00],  # Am7
@@ -27,7 +27,7 @@ def main() -> None:
     mix = np.zeros(total, dtype=np.float64)
     # Slow, quiet sustained chord bed; change harmony every eight seconds.
     t = np.arange(total, dtype=np.float64) / RATE
-    for bar, chord in enumerate(CHORDS * 5):
+    for bar, chord in enumerate(CHORDS * 7):
         start = bar * 8.0
         if start >= DURATION:
             break
@@ -54,7 +54,7 @@ def main() -> None:
         degree = ARP[event % len(ARP)]
         hz = chord[degree]
         # A gentle melodic contour enters the last 8 seconds, never a fanfare.
-        if start >= 142.0:
+        if start >= 198.0:
             hz *= 2.0 if event % 3 == 0 else 1.0
         i0 = int(start * RATE)
         i1 = min(total, i0 + int(note_len * RATE))
