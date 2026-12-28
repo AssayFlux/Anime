@@ -6,15 +6,15 @@
 
 | Film time | Direction |
 |---|---|
-| 00:00–00:30 | Very restrained hospital opening; keep room tone, apron/fabric foley and the small watch/bangle handling audible. |
-| 00:30–01:02 | Gentle piano phrase opens through the winter sunset, photograph and journey home; light outdoor ambience. |
-| 01:02–01:36 | Warm domestic harmony; let arrival, freshening, meal preparation and the unhurried dinner breathe. |
-| 01:36–01:56 | Thin the arrangement as Sabnam tidies, settles with headphones and falls asleep; use a gradual warm-to-moonlit transition. |
-| 01:56–02:18 | Delicate notes and quiet night ambience for awakening, water and hair; bring warmth into the dedicated balcony dressing sequence. |
-| 02:18–02:48 | Main motif returns gently for the balcony reveal, settling into the sofa and moon drawing. |
-| 02:48–03:12 | Keep the music intimate as she notices New Year's Eve and checks the 11:59 PM phone display; allow anticipation to build without a dramatic rise. |
-| 03:12–03:22 | Final countdown; gently suspend the harmony as the display changes to midnight. |
-| 03:22–03:30 | Immediately after midnight, one original, delicate two-note email chime. Briefly dip the music while Sabnam reads, then let a tender lift support her smile, fireworks, title and final line. |
+| 00:00–00:28 | Very restrained hospital opening; keep room tone, apron/fabric foley and the small watch/bangle handling audible. |
+| 00:28–00:57 | Gentle piano phrase opens through the winter sunset, photograph and journey home; light outdoor ambience. |
+| 00:57–01:29 | Warm domestic harmony; let arrival, freshening, meal preparation and the unhurried dinner breathe. |
+| 01:29–01:49 | Thin the arrangement as Sabnam tidies, settles with headphones and falls asleep; use a gradual warm-to-moonlit transition. |
+| 01:49–02:08 | Delicate notes and quiet night ambience for awakening, water and hair; bring warmth into the dedicated balcony dressing sequence. |
+| 02:08–02:48 | Main motif returns gently for the balcony reveal, settling into the sofa and moon drawing. |
+| 02:48–03:08 | Keep the music intimate as she notices New Year's Eve and checks the 11:59 PM phone display; allow anticipation to build without a dramatic rise. |
+| 03:08–03:13 | Final countdown; gently suspend the harmony as the display changes to midnight. |
+| 03:13–03:30 | Immediately after midnight, one original, delicate two-note email chime. Briefly dip the music while Sabnam reads, then let a tender lift support her smile, fireworks, title and final line. |
 
 The automated score generator is a first original temp-score bed, not a final performed piano recording. Replace or refine it in an editable DAW project during sound finishing. Keep all music and effects licensed or original.
 
