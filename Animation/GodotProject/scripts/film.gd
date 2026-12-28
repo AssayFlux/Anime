@@ -85,7 +85,7 @@ func _draw() -> void:
     # Approved face, glasses, hair and costume artwork will replace these shapes.
     var x := 930.0 + sin(film_time * 0.45) * 24.0
     var y := 760.0 + sin(film_time * 1.1) * 3.0
-    _draw_blocking_character(Vector2(x, y), night, film_time)
+    _draw_sabnam_character(Vector2(x, y), film_time)
 
     # Midnight: an incoming email from the founder appears immediately after 12:00 AM.
     if film_time >= 146.0:
@@ -160,34 +160,197 @@ func _draw_balcony() -> void:
     draw_rect(Rect2(280, 690, 390, 150), Color("#7d6555"))
     draw_rect(Rect2(310, 650, 340, 85), Color("#9b7b65"))
 
-func _draw_blocking_character(pos: Vector2, night: bool, t: float) -> void:
-    var body := Color("#f1eee6")
-    var border := Color("#9e3038")
+func _draw_sabnam_character(pos: Vector2, t: float) -> void:
+    # draw_ellipse is a local helper for soft anime-style facial and contact shading.
+    # Illustrated, layered 2D character pass. All proportions remain consistent
+    # across the continuous film; costume and adornments follow the story timeline.
+    var duty := t < 14.0
+    var homewear := t >= 59.0 and t < 119.0
+    var adorned := t >= 22.0
+    var seated := t >= 127.0
     var cx := pos.x
-    var head_y := pos.y - 410.0
-    # Hair silhouette and head; no facial identity is implied by this placeholder.
-    draw_circle(Vector2(cx, head_y - 8), 78, Color("#171717"))
-    draw_circle(Vector2(cx, head_y + 5), 62, Color("#e5c4ad"))
-    # Glasses are included as a continuity placeholder in every visible blockout pose.
-    draw_circle(Vector2(cx - 24, head_y + 4), 19, Color(0.75, 0.88, 0.91, 0.14))
-    draw_circle(Vector2(cx + 24, head_y + 4), 19, Color(0.75, 0.88, 0.91, 0.14))
-    draw_arc(Vector2(cx - 24, head_y + 4), 19, 0, TAU, 32, Color("#d9e6e8"), 3)
-    draw_arc(Vector2(cx + 24, head_y + 4), 19, 0, TAU, 32, Color("#d9e6e8"), 3)
-    draw_line(Vector2(cx - 5, head_y + 4), Vector2(cx + 5, head_y + 4), Color("#d9e6e8"), 3)
-    # Simple torso and saree massing. Apron only during duty, before staff-room exit.
+    var bob := sin(t * 2.1) * (1.8 if t < 59.0 else 0.7)
+    var head_y := pos.y - 425.0 + bob
+    var skin := Color("#efcbb5")
+    var skin_shadow := Color("#d9a991")
+    var hair := Color("#17151a")
+    var hair_light := Color("#33242a")
+    var red := Color("#a52f3d")
+    var red_light := Color("#c75a60")
+    var cloth := Color("#fffaf0") if not homewear else Color("#d9c6d4")
+    var cloth_shadow := Color("#ded9d0") if not homewear else Color("#b9a5b7")
+
+    # Long, thick hair behind the shoulders, with individual flowing locks.
+    draw_colored_polygon(PackedVector2Array([
+        Vector2(cx - 78, head_y - 45), Vector2(cx + 78, head_y - 45),
+        Vector2(cx + 104, head_y + 110), Vector2(cx + 94, pos.y + 35),
+        Vector2(cx + 58, pos.y + 62), Vector2(cx - 74, pos.y + 42),
+        Vector2(cx - 102, head_y + 130)
+    ]), hair)
+    for strand in range(7):
+        var sx := cx - 78.0 + strand * 25.0
+        draw_bezier_curve(Vector2(sx, head_y + 24), Vector2(sx - 18, head_y + 150),
+            Vector2(sx + 16, pos.y - 60), Vector2(sx + 4, pos.y + 25),
+            hair_light if strand % 2 == 0 else Color("#211c22"), 2.4, 20)
+
+    # Neck and torso silhouette.
+    draw_colored_polygon(PackedVector2Array([
+        Vector2(cx - 28, head_y + 92), Vector2(cx + 28, head_y + 92),
+        Vector2(cx + 38, head_y + 142), Vector2(cx - 38, head_y + 142)
+    ]), skin)
+    var shoulder := 82.0
+    var waist := 67.0
     var torso := PackedVector2Array([
-        Vector2(cx - 76, head_y + 70), Vector2(cx + 76, head_y + 70),
-        Vector2(cx + 110, pos.y + 5), Vector2(cx - 110, pos.y + 5)
+        Vector2(cx - shoulder, head_y + 132), Vector2(cx + shoulder, head_y + 132),
+        Vector2(cx + waist, pos.y - 95), Vector2(cx - waist, pos.y - 95)
     ])
-    draw_colored_polygon(torso, body)
-    draw_line(Vector2(cx - 100, pos.y - 30), Vector2(cx + 100, pos.y - 30), border, 13)
-    if t < 14.0:
-        draw_rect(Rect2(cx - 66, head_y + 105, 132, 220), Color("#ffffff"))
-        draw_rect(Rect2(cx - 66, head_y + 105, 132, 12), Color("#9e3038"))
-    # Accessories appear only after duty: staff-room preparation is complete at 22s.
-    if t >= 22.0:
-        draw_circle(Vector2(cx + 92, head_y + 65), 6, Color("#a52f3b"))
-        draw_arc(Vector2(cx + 85, head_y + 105), 13, 0, TAU, 24, Color("#e4bd69"), 4)
+    draw_colored_polygon(torso, cloth)
+    draw_colored_polygon(PackedVector2Array([
+        Vector2(cx - shoulder, head_y + 132), Vector2(cx - 22, head_y + 146),
+        Vector2(cx - 12, pos.y - 95), Vector2(cx - waist, pos.y - 95)
+    ]), cloth_shadow)
+    # Blouse sleeves and curved neckline.
+    draw_colored_polygon(PackedVector2Array([
+        Vector2(cx - 80, head_y + 136), Vector2(cx - 112, head_y + 166),
+        Vector2(cx - 96, head_y + 226), Vector2(cx - 62, head_y + 212)
+    ]), red if not homewear else Color("#8c657f"))
+    draw_colored_polygon(PackedVector2Array([
+        Vector2(cx + 80, head_y + 136), Vector2(cx + 112, head_y + 166),
+        Vector2(cx + 96, head_y + 226), Vector2(cx + 62, head_y + 212)
+    ]), red if not homewear else Color("#8c657f"))
+    draw_arc(Vector2(cx, head_y + 139), 43, 0.12, PI - 0.12, 32, red, 4)
+
+    # Saree drape and pleats; home clothes use a softer tunic silhouette.
+    if not homewear:
+        draw_colored_polygon(PackedVector2Array([
+            Vector2(cx + 48, head_y + 142), Vector2(cx + 105, head_y + 180),
+            Vector2(cx + 72, pos.y - 85), Vector2(cx - 5, pos.y - 88),
+            Vector2(cx + 18, head_y + 206)
+        ]), Color("#fffdf7"))
+        draw_bezier_curve(Vector2(cx + 93, head_y + 174), Vector2(cx + 150, head_y + 230),
+            Vector2(cx + 102, pos.y - 210), Vector2(cx + 42, pos.y - 112), red, 10, 24)
+        draw_bezier_curve(Vector2(cx + 86, head_y + 182), Vector2(cx + 134, head_y + 250),
+            Vector2(cx + 95, pos.y - 180), Vector2(cx + 30, pos.y - 105), red_light, 3, 24)
+        for pleat in range(6):
+            var px := cx - 46.0 + pleat * 18.0
+            draw_line(Vector2(px, head_y + 225), Vector2(px - 8 + pleat * 2, pos.y - 98),
+                Color("#c9c2b8"), 2)
+        draw_line(Vector2(cx - 67, pos.y - 92), Vector2(cx + 69, pos.y - 92), red, 8)
+        for motif in range(9):
+            var mx := cx - 58.0 + motif * 14.0
+            draw_circle(Vector2(mx, pos.y - 92), 2.2, Color("#e8c17b"))
+    else:
+        draw_colored_polygon(PackedVector2Array([
+            Vector2(cx - 70, head_y + 205), Vector2(cx + 70, head_y + 205),
+            Vector2(cx + 74, pos.y - 92), Vector2(cx - 74, pos.y - 92)
+        ]), cloth)
+        draw_line(Vector2(cx - 66, pos.y - 100), Vector2(cx + 66, pos.y - 100), cloth_shadow, 4)
+
+    # Apron is worn only during the nursing shift.
+    if duty:
+        draw_colored_polygon(PackedVector2Array([
+            Vector2(cx - 53, head_y + 178), Vector2(cx + 53, head_y + 178),
+            Vector2(cx + 64, pos.y - 105), Vector2(cx - 64, pos.y - 105)
+        ]), Color("#fffefa"))
+        draw_line(Vector2(cx - 48, head_y + 185), Vector2(cx - 64, pos.y - 112), Color("#d8d9d7"), 3)
+        draw_line(Vector2(cx + 48, head_y + 185), Vector2(cx + 64, pos.y - 112), Color("#d8d9d7"), 3)
+        draw_rect(Rect2(cx - 24, head_y + 238, 48, 46), Color("#f2f1ed"))
+        draw_line(Vector2(cx - 20, head_y + 250), Vector2(cx + 20, head_y + 250), Color("#d5d5d0"), 2)
+
+    # Arms are posed by the action passage, not left as a static mannequin.
+    var arm_wave := sin(t * 1.4) * 8.0
+    var left_hand := Vector2(cx - 112, head_y + 300)
+    var right_hand := Vector2(cx + 112, head_y + 300)
+    if t >= 7.0 and t < 22.0:
+        left_hand = Vector2(cx - 100, head_y + 210)
+        right_hand = Vector2(cx + 96, head_y + 235)
+    elif t >= 37.0 and t < 52.0:
+        right_hand = Vector2(cx + 142, head_y + 120)
+    elif t >= 74.0 and t < 89.0:
+        right_hand = Vector2(cx + 125, head_y + 235)
+    elif t >= 134.0:
+        right_hand = Vector2(cx + 125, head_y + 240)
+        left_hand = Vector2(cx - 112, head_y + 265)
+    draw_line(Vector2(cx - 82, head_y + 154), left_hand, skin, 25)
+    draw_line(Vector2(cx - 82, head_y + 154), left_hand, skin_shadow, 2)
+    draw_line(Vector2(cx + 82, head_y + 154), right_hand, skin, 25)
+    draw_circle(left_hand, 14, skin)
+    draw_circle(right_hand, 14, skin)
+    for finger in range(3):
+        draw_line(left_hand + Vector2(-7 + finger * 5, 4), left_hand + Vector2(-9 + finger * 5, 18), skin_shadow, 2)
+        draw_line(right_hand + Vector2(-7 + finger * 5, 4), right_hand + Vector2(-9 + finger * 5, 18), skin_shadow, 2)
+
+    # Face: softly oval, warm shading, expressive dark eyes and subtle blush.
+    draw_colored_polygon(PackedVector2Array([
+        Vector2(cx - 69, head_y + 2), Vector2(cx - 62, head_y - 52),
+        Vector2(cx - 28, head_y - 79), Vector2(cx + 30, head_y - 77),
+        Vector2(cx + 65, head_y - 45), Vector2(cx + 69, head_y + 13),
+        Vector2(cx + 42, head_y + 78), Vector2(cx, head_y + 102),
+        Vector2(cx - 43, head_y + 77), Vector2(cx - 67, head_y + 30)
+    ]), skin)
+    draw_ellipse(Vector2(cx - 43, head_y + 42), Vector2(12, 6), Color("#e7a9a0"))
+    draw_ellipse(Vector2(cx + 43, head_y + 42), Vector2(12, 6), Color("#e7a9a0"))
+    # Fringe and crown volume.
+    draw_colored_polygon(PackedVector2Array([
+        Vector2(cx - 78, head_y + 8), Vector2(cx - 84, head_y - 62),
+        Vector2(cx - 42, head_y - 105), Vector2(cx + 28, head_y - 104),
+        Vector2(cx + 82, head_y - 57), Vector2(cx + 70, head_y + 2),
+        Vector2(cx + 40, head_y - 36), Vector2(cx + 4, head_y - 48),
+        Vector2(cx - 34, head_y - 30), Vector2(cx - 58, head_y + 18)
+    ]), hair)
+    draw_bezier_curve(Vector2(cx - 58, head_y - 28), Vector2(cx - 18, head_y - 70),
+        Vector2(cx + 12, head_y - 76), Vector2(cx + 54, head_y - 32), hair_light, 3, 20)
+
+    # Eyes and brows, kept visible behind large translucent round glasses.
+    var blink := absf(sin(t * 0.73)) > 0.992
+    for side in [-1, 1]:
+        var ex := cx + side * 29.0
+        draw_line(Vector2(ex - 15, head_y + 2), Vector2(ex + 13, head_y - 2), hair, 4)
+        if not blink:
+            draw_ellipse(Vector2(ex, head_y + 19), Vector2(8, 12), Color("#3b2927"))
+            draw_circle(Vector2(ex - 2, head_y + 14), 3.2, Color("#fffaf1"))
+        else:
+            draw_line(Vector2(ex - 10, head_y + 18), Vector2(ex + 10, head_y + 18), hair, 3)
+        draw_arc(Vector2(ex, head_y + 18), 23, 0, TAU, 40, Color("#c6d7d8"), 3)
+    draw_line(Vector2(cx - 6, head_y + 18), Vector2(cx + 6, head_y + 18), Color("#c6d7d8"), 3)
+    draw_line(Vector2(cx, head_y + 31), Vector2(cx - 4, head_y + 45), skin_shadow, 2)
+    draw_bezier_curve(Vector2(cx - 12, head_y + 62), Vector2(cx - 4, head_y + 68),
+        Vector2(cx + 5, head_y + 68), Vector2(cx + 13, head_y + 61), Color("#9d5d59"), 2, 12)
+    # Hair locks frame the cheeks.
+    draw_bezier_curve(Vector2(cx - 71, head_y - 2), Vector2(cx - 85, head_y + 60),
+        Vector2(cx - 72, head_y + 118), Vector2(cx - 55, head_y + 145), hair, 13, 20)
+    draw_bezier_curve(Vector2(cx + 71, head_y - 2), Vector2(cx + 86, head_y + 60),
+        Vector2(cx + 73, head_y + 118), Vector2(cx + 55, head_y + 145), hair, 13, 20)
+
+    if adorned:
+        draw_circle(Vector2(cx, head_y - 3), 5.5, red)
+        for side in [-1, 1]:
+            var ear := Vector2(cx + side * 69, head_y + 48)
+            draw_circle(ear, 5, skin_shadow)
+            draw_line(ear, ear + Vector2(side * 2, 22), Color("#d6ad62"), 3)
+            draw_circle(ear + Vector2(side * 2, 27), 5, Color("#e7c77f"))
+            draw_circle(ear + Vector2(side * 2, 27), 2, Color("#fff0c5"))
+
+    # Lower drape and visible red-bordered pleated hem.
+    draw_colored_polygon(PackedVector2Array([
+        Vector2(cx - 70, pos.y - 112), Vector2(cx + 70, pos.y - 112),
+        Vector2(cx + 96, pos.y + 28), Vector2(cx - 92, pos.y + 28)
+    ]), cloth)
+    for pleat in range(7):
+        var px := cx - 62.0 + pleat * 20.0
+        draw_line(Vector2(px, pos.y - 96), Vector2(px - 7 + pleat * 2, pos.y + 18), cloth_shadow, 2)
+    if not homewear:
+        draw_line(Vector2(cx - 91, pos.y + 20), Vector2(cx + 95, pos.y + 20), red, 9)
+        draw_line(Vector2(cx - 90, pos.y + 27), Vector2(cx + 95, pos.y + 27), Color("#e4bd77"), 2)
+    # Soft contact shadow anchors the figure to the environment.
+    draw_ellipse(Vector2(cx, pos.y + 38), Vector2(120, 13), Color(0.05, 0.04, 0.06, 0.18))
+
+func draw_ellipse(center: Vector2, radii: Vector2, color: Color) -> void:
+    var points := PackedVector2Array()
+    for i in range(40):
+        var angle := TAU * float(i) / 40.0
+        points.append(center + Vector2(cos(angle) * radii.x, sin(angle) * radii.y))
+    draw_colored_polygon(points, color)
 
 func _render_cli_range() -> void:
     var start_frame := 0
