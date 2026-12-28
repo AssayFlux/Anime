@@ -1,7 +1,7 @@
 {
   "character_id": "SABNAM",
   "manifest_version": "1.2.0",
-  "status": "reference_files_present_visual_catalogue_pending_model_approval_pending",
+  "status": "partial_visual_audit_complete_three_of_six_images_pending",
   "canonical_documents": [
     "CharacterBible.md",
     "CharacterIdentity.json",
@@ -15,20 +15,35 @@
   "primary_visual_reference": {
     "type": "user_supplied_illustrated_character_reference_sheet",
     "path": "Production/CharacterDesign/References/Sabnam-Character-Sheet.png",
-    "status": "file_present_visual_contents_not_yet_fully_audited",
+    "status": "visually_inspected_character_sheet_some_panels_omit_required_glasses",
     "precedence_note": "Use this file as the named character-sheet reference; verify its actual panels before making claims about its contents. The latest written permanent character specification controls mandatory identity features."
   },
   "reference_assets": {
     "character_sheet_file": {
       "path": "Production/CharacterDesign/References/Sabnam-Character-Sheet.png",
-      "status": "present_visual_contents_pending_review"
+      "status": "visually_inspected_front_side_rear_expression_hair_and_duty_costume"
     },
     "additional_reference_images": [
-      "Production/CharacterDesign/References/Images.jpg",
-      "Production/CharacterDesign/References/Images-2.jpg",
-      "Production/CharacterDesign/References/Images-3.jpg",
-      "Production/CharacterDesign/References/Images-3.png",
-      "Production/CharacterDesign/References/Images-4.png"
+      {
+        "path": "Production/CharacterDesign/References/Images-2.jpg",
+        "status": "visually_inspected_hospital_corridor"
+      },
+      {
+        "path": "Production/CharacterDesign/References/Images-3.jpg",
+        "status": "visually_inspected_balcony_night_full_moon_conflicts_with_story_half_moon"
+      },
+      {
+        "path": "Production/CharacterDesign/References/Images.jpg",
+        "status": "pending_visual_inspection"
+      },
+      {
+        "path": "Production/CharacterDesign/References/Images-3.png",
+        "status": "pending_visual_inspection"
+      },
+      {
+        "path": "Production/CharacterDesign/References/Images-4.png",
+        "status": "pending_visual_inspection"
+      }
     ],
     "front_portrait": {
       "path": null,
@@ -78,7 +93,9 @@
     "proportions_approved": false,
     "user_approval_recorded": false
   },
-  "continuity_policy": "All shots and assets must use Sabnam and follow CharacterConsistencyRules.md. The six image files in References are supplied visual references; their individual contents must be visually audited before assigning descriptive roles or renaming. The latest written prompt controls mandatory identity features. No visual asset is approved solely because a file exists.",
+  "continuity_policy": "All shots and assets must use Sabnam and follow CharacterConsistencyRules.md. The six image files in References are supplied visual references; their individual contents must be visually audited before assigning descriptive roles or renaming. The latest written prompt controls mandatory identity features. No visual asset is approved solely because a file exists. Three of six image files have now been visually inspected. The character sheet and two environment references are recorded in the visual audit; three images remain pending. Always consult the asset pool before creating or rendering any recurring asset.",
   "display_name": "Sabnam",
-  "character_display_name": "Sabnam"
+  "character_display_name": "Sabnam",
+  "asset_pool": "Production/AssetPool/asset-pool.json",
+  "visual_audit": "References/VISUAL_REFERENCE_AUDIT.md"
 }
