@@ -1,4 +1,4 @@
-# Sabnam — AF_CHARACTER_001 — Outfit Specifications
+# Sabnam — Sabnam — Outfit Specifications
 
 ## Canonical film outfit
 
