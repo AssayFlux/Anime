@@ -18,7 +18,9 @@
   },
   "story_structure": "single_continuous_story",
   "scene_count": null,
-  "time_of_day": "afternoon",
+  "setting": "West Bengal, India",
+  "story_period": "Winter afternoon on December 31, 2026 through midnight into January 1, 2027",
+  "story_document": "Production/Story/CompleteStoryTreatment.md",
   "animation_pipeline": {
     "editable_2d_animation": true,
     "engine": "Godot 4",
@@ -26,35 +28,33 @@
     "automation": "Python",
     "video_tool": "FFmpeg"
   },
-  "story_document": "Production/Story/CompleteStoryTreatment.md",
-  "confirmed_story_beats": [
-    "The story takes place in the afternoon.",
-    "Sabnam finishes her nursing duty at the hospital.",
-    "During duty, she wears a white Bengali saree with a red patterned border and matching red blouse beneath her nurse apron.",
-    "She wears no earrings and no bindi during nursing duty.",
-    "After duty, she removes the apron and carries it separately.",
-    "In the staff room before leaving, she collects her thick cotton whitish-cream/off-white tote bag and puts on her earrings and small red bindi.",
-    "She keeps the same saree and blouse on.",
-    "The film follows one continuous narrative, not a nine-scene structure."
-  ],
-  "continuity_constraints": [
-    "Maintain afternoon lighting and setting; do not show late night, midnight, moonlight, or night skies.",
-    "The apron is worn over the saree and is a separate prop.",
-    "The tote bag and apron must remain distinct props.",
-    "Preserve Sabnam's approved character identity."
-  ],
-  "unresolved_story_elements": [
-    "Exact journey home and subsequent afternoon actions.",
-    "Whether Sabnam rests, draws, or does another activity at home.",
-    "Whether she changes into home clothing.",
-    "The ending, dialogue, narration, sound, and music.",
-    "Whether the previously proposed New Year countdown, fireworks, and Happy New Year 2027 title belong in this afternoon version."
-  ],
-  "timeline_constraints": "One continuous 9000-frame timeline, frame indices 0 through 8999 inclusive.",
-  "superseded_specification": {
-    "runtime_seconds": 120,
-    "frame_rate_fps": 24,
-    "total_frames": 2880,
-    "status": "obsolete"
-  }
+  "continuity": {
+    "hospital_outfit": "White Bengali saree with red patterned border, matching red blouse, and white nursing apron; small red bindi and traditional earrings as described in canonical story.",
+    "apron_action": "Untie, remove, fold; saree remains on.",
+    "departure_props": [
+      "handbag",
+      "smartphone"
+    ],
+    "sunset_action": "Photograph the sunset with smartphone.",
+    "home": "Freshen up, change to comfortable home clothing, remove glasses briefly while washing face and put them back on, prepare and eat a simple meal, drink water, tidy table.",
+    "sleep": "Listen to a gentle song through headphones and fall asleep.",
+    "waking": "Wake to full moon, drink water, tie hair with simple clip, change back into Bengali saree with earrings and bindi.",
+    "balcony_props": [
+      "cozy sofa",
+      "small wooden table",
+      "warm night lamp",
+      "green plants",
+      "sketchbook",
+      "drawing pencils",
+      "পথের পাঁচালী"
+    ],
+    "climax": "11:59 PM December 31, 2026 countdown; 12:00 AM January 1, 2027; golden and soft pink fireworks.",
+    "ending": [
+      "THE QUEEN OF HER OWN QUIET LITTLE WORLD",
+      "HAPPY NEW YEAR 2027",
+      "Some people don't need to conquer the world to be extraordinary. They only need to make their little corner of it beautiful."
+    ]
+  },
+  "supersession_rule": "This canonical main story supersedes all previous story treatments. One continuous narrative; no nine-scene structure.",
+  "timeline_constraints": "Exactly 9000 frames, 0 through 8999 inclusive."
 }
