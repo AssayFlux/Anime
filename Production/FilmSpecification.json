@@ -16,7 +16,9 @@
     "width": 1920,
     "height": 1080
   },
-  "scene_count": 9,
+  "story_structure": "single_continuous_story",
+  "scene_count": null,
+  "time_of_day": "afternoon",
   "animation_pipeline": {
     "editable_2d_animation": true,
     "engine": "Godot 4",
@@ -25,17 +27,30 @@
     "video_tool": "FFmpeg"
   },
   "story_document": "Production/Story/CompleteStoryTreatment.md",
-  "story_beats": [
-    "Sabnam finishes her nursing shift on December 31, 2026.",
-    "In the hospital opening, she wears her white Bengali saree with red patterned border and matching red blouse beneath her nurse apron.",
-    "She removes the apron, carries it in one hand, and enters the staff room to collect her thick cotton whitish-cream/off-white tote bag.",
-    "She leaves work and returns home.",
-    "She rests and later wakes to the moonlight.",
-    "She draws on her balcony.",
-    "The New Year countdown and fireworks welcome 2027.",
-    "The film closes with THE QUEEN OF HER OWN QUIET LITTLE WORLD / HAPPY NEW YEAR 2027."
+  "confirmed_story_beats": [
+    "The story takes place in the afternoon.",
+    "Sabnam finishes her nursing duty at the hospital.",
+    "During duty, she wears a white Bengali saree with a red patterned border and matching red blouse beneath her nurse apron.",
+    "She wears no earrings and no bindi during nursing duty.",
+    "After duty, she removes the apron and carries it separately.",
+    "In the staff room before leaving, she collects her thick cotton whitish-cream/off-white tote bag and puts on her earrings and small red bindi.",
+    "She keeps the same saree and blouse on.",
+    "The film follows one continuous narrative, not a nine-scene structure."
   ],
-  "timeline_constraints": "Scene frame ranges must be contiguous, non-overlapping, and total exactly 9000 frames.",
+  "continuity_constraints": [
+    "Maintain afternoon lighting and setting; do not show late night, midnight, moonlight, or night skies.",
+    "The apron is worn over the saree and is a separate prop.",
+    "The tote bag and apron must remain distinct props.",
+    "Preserve Sabnam's approved character identity."
+  ],
+  "unresolved_story_elements": [
+    "Exact journey home and subsequent afternoon actions.",
+    "Whether Sabnam rests, draws, or does another activity at home.",
+    "Whether she changes into home clothing.",
+    "The ending, dialogue, narration, sound, and music.",
+    "Whether the previously proposed New Year countdown, fireworks, and Happy New Year 2027 title belong in this afternoon version."
+  ],
+  "timeline_constraints": "One continuous 9000-frame timeline, frame indices 0 through 8999 inclusive.",
   "superseded_specification": {
     "runtime_seconds": 120,
     "frame_rate_fps": 24,
