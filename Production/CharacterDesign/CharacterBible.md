@@ -1,6 +1,7 @@
-# AF_CHARACTER_001 — Character Bible
+# Sabnam — AF_CHARACTER_001 — Character Bible
 
 **Status:** Permanent identity specification; visual reference received; final model approval pending  
+**Character name:** Sabnam  
 **Character:** Original Japanese 2D anime interpretation of a 24-year-old Bengali woman from West Bengal, India  
 **Approximate height:** 160 cm  
 **Primary visual guide:** `References/file_000000002edc9211b4126dd4381d0375.png` (user-supplied illustrated anime character sheet)  
