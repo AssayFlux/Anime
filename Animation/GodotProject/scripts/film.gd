@@ -1,34 +1,34 @@
 extends Node2D
-## Continuous 150-second animatic/blockout. Replace geometric stand-ins with approved
+## Continuous 210-second animatic/blockout. Replace geometric stand-ins with approved
 ## Krita artwork and rigged character layers during the asset-production stage.
 
 const FPS := 60
-const TOTAL_FRAMES := 9000
+const TOTAL_FRAMES := 12600
 const WIDTH := 1920
 const HEIGHT := 1080
-const DURATION := 150.0
+const DURATION := 210.0
 
 const BEATS := [
-    {"start": 0.0, "end": 7.0, "name": "Hospital corridor"},
-    {"start": 7.0, "end": 14.0, "name": "Apron removal"},
-    {"start": 14.0, "end": 22.0, "name": "Staff room"},
-    {"start": 22.0, "end": 29.0, "name": "Hospital exit"},
-    {"start": 29.0, "end": 37.0, "name": "Sunset exterior"},
-    {"start": 37.0, "end": 44.0, "name": "Sunset portrait"},
-    {"start": 44.0, "end": 52.0, "name": "Phone photograph"},
-    {"start": 52.0, "end": 59.0, "name": "Journey home"},
-    {"start": 59.0, "end": 67.0, "name": "Home entrance"},
-    {"start": 67.0, "end": 74.0, "name": "Freshening up"},
-    {"start": 74.0, "end": 82.0, "name": "Preparing a meal"},
-    {"start": 82.0, "end": 89.0, "name": "Quiet meal"},
-    {"start": 89.0, "end": 97.0, "name": "Rest"},
-    {"start": 97.0, "end": 104.0, "name": "Falling asleep"},
-    {"start": 104.0, "end": 112.0, "name": "Moonlit awakening"},
-    {"start": 112.0, "end": 119.0, "name": "Water and hair"},
-    {"start": 119.0, "end": 127.0, "name": "Saree and adornment"},
-    {"start": 127.0, "end": 134.0, "name": "Balcony"},
-    {"start": 134.0, "end": 142.0, "name": "Moon drawing"},
-    {"start": 142.0, "end": 150.0, "name": "New Year"}
+    {"start": 0.0, "end": 12.0, "name": "Hospital corridor"},
+    {"start": 12.0, "end": 22.0, "name": "Apron and staff room"},
+    {"start": 22.0, "end": 30.0, "name": "Hospital exit"},
+    {"start": 30.0, "end": 42.0, "name": "Winter sunset"},
+    {"start": 42.0, "end": 52.0, "name": "Sunset photograph"},
+    {"start": 52.0, "end": 62.0, "name": "Journey home"},
+    {"start": 62.0, "end": 72.0, "name": "Home arrival"},
+    {"start": 72.0, "end": 82.0, "name": "Freshening up"},
+    {"start": 82.0, "end": 96.0, "name": "Preparing and eating"},
+    {"start": 96.0, "end": 106.0, "name": "Bedtime"},
+    {"start": 106.0, "end": 116.0, "name": "Sleep and time passing"},
+    {"start": 116.0, "end": 128.0, "name": "Moonlit awakening"},
+    {"start": 128.0, "end": 138.0, "name": "Water and hair"},
+    {"start": 138.0, "end": 156.0, "name": "Balcony preparation"},
+    {"start": 156.0, "end": 168.0, "name": "Balcony reveal"},
+    {"start": 168.0, "end": 180.0, "name": "Settle and observe moon"},
+    {"start": 180.0, "end": 192.0, "name": "Drawing the moon"},
+    {"start": 192.0, "end": 198.0, "name": "Remember New Year"},
+    {"start": 198.0, "end": 202.0, "name": "Final countdown"},
+    {"start": 202.0, "end": 210.0, "name": "Midnight email and fireworks"}
 ]
 
 var film_time := 0.0
@@ -58,9 +58,9 @@ func set_frame(frame_number: int) -> void:
 func _draw() -> void:
     var beat_index := _beat_at(film_time)
     var p := float(beat_index) / float(BEATS.size() - 1)
-    var hospital := film_time < 29.0
-    var sunset := film_time >= 29.0 and film_time < 59.0
-    var home := film_time >= 59.0 and film_time < 104.0
+    var hospital := film_time < 30.0
+    var sunset := film_time >= 30.0 and film_time < 62.0
+    var home := film_time >= 62.0 and film_time < 116.0
     var night := film_time >= 104.0
     var bg := Color("#17263d")
     if hospital:
@@ -88,7 +88,7 @@ func _draw() -> void:
     _draw_sabnam_character(Vector2(x, y), film_time)
 
     # Midnight: an incoming email from the founder appears immediately after 12:00 AM.
-    if film_time >= 146.0:
+    if film_time >= 202.0:
         _draw_new_year_email()
 
     # Minimal shot metadata helps the team review the continuous animatic.
@@ -167,10 +167,10 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
     # draw_ellipse is a local helper for soft anime-style facial and contact shading.
     # Illustrated, layered 2D character pass. All proportions remain consistent
     # across the continuous film; costume and adornments follow the story timeline.
-    var duty := t < 14.0
-    var homewear := t >= 59.0 and t < 119.0
-    var adorned := t >= 119.0
-    var seated := t >= 127.0
+    var duty := t < 12.0
+    var homewear := t >= 62.0 and t < 138.0
+    var adorned := t >= 138.0
+    var seated := t >= 156.0
     var cx := pos.x
     var bob := sin(t * 2.1) * (1.8 if t < 59.0 else 0.7)
     var head_y := pos.y - 425.0 + bob
@@ -178,7 +178,7 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
     var skin_shadow := Color("#d9a991")
     var hair := Color("#17151a")
     var hair_light := Color("#33242a")
-    var balcony_silk := t >= 119.0
+    var balcony_silk := t >= 138.0
     var red := Color("#a52f3d") if not balcony_silk else Color("#743247")
     var red_light := Color("#c75a60") if not balcony_silk else Color("#b66a7c")
     var cloth := (Color("#fffaf0") if not balcony_silk else Color("#93475f")) if not homewear else Color("#d9c6d4")
@@ -265,14 +265,14 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
     var arm_wave := sin(t * 1.4) * 8.0
     var left_hand := Vector2(cx - 112, head_y + 300)
     var right_hand := Vector2(cx + 112, head_y + 300)
-    if t >= 7.0 and t < 22.0:
+    if t >= 12.0 and t < 22.0:
         left_hand = Vector2(cx - 100, head_y + 210)
         right_hand = Vector2(cx + 96, head_y + 235)
-    elif t >= 37.0 and t < 52.0:
+    elif t >= 42.0 and t < 52.0:
         right_hand = Vector2(cx + 142, head_y + 120)
-    elif t >= 74.0 and t < 89.0:
+    elif t >= 82.0 and t < 96.0:
         right_hand = Vector2(cx + 125, head_y + 235)
-    elif t >= 134.0:
+    elif t >= 180.0:
         right_hand = Vector2(cx + 125, head_y + 240)
         left_hand = Vector2(cx - 112, head_y + 265)
     draw_line(Vector2(cx - 82, head_y + 154), left_hand, skin, 25)
@@ -284,7 +284,7 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
     for wrist_pos in [left_hand - Vector2(0, 13), right_hand - Vector2(0, 13)]:
         draw_arc(wrist_pos, 14, 0.0, TAU, 24, Color("#d8b66f"), 4)
         draw_arc(wrist_pos, 10, 0.0, TAU, 24, Color("#f0d99a"), 2)
-    if t < 14.0:
+    if t < 12.0:
         draw_arc(left_hand - Vector2(0, 18), 17, 0.0, TAU, 24, Color("#b7c0c5"), 3)
     for finger in range(3):
         draw_line(left_hand + Vector2(-7 + finger * 5, 4), left_hand + Vector2(-9 + finger * 5, 18), skin_shadow, 2)
