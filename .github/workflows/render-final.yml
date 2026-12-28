@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: Type RENDER to start the full 9,000-frame render
+        description: Type RENDER to start the full 12,600-frame render
         required: true
         default: "NO"
 
@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
     steps:
       - uses: actions/checkout@v4
       - name: Require approved high-detail artwork before final render
@@ -39,7 +39,7 @@ jobs:
         run: |
           START=$((CHUNK * 600))
           END=$((START + 599))
-          if [ "$END" -gt 8999 ]; then END=8999; fi
+          if [ "$END" -gt 12599 ]; then END=12599; fi
           mkdir -p "chunk_${CHUNK}"
           xvfb-run -a godot --path Animation/GodotProject --rendering-method gl_compatibility --rendering-driver opengl3 -- --render-start="$START" --render-end="$END" --output=res://../../chunk_${CHUNK}
       - uses: actions/upload-artifact@v4
