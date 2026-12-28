@@ -21,7 +21,7 @@ Open **Sabnam_Concept.svg** in a browser or vector editor. It is a hand-authored
 ## Next production steps
 
 1. Build a consistent master turnaround with glasses present in front, three-quarter and side views.
-2. Derive a clean expression sheet with the glasses, bindi and earrings locked.
+2. Derive a clean expression sheet with glasses consistent and jewellery limited to the balcony look.
 3. Create hair, glasses and saree detail sheets.
 4. Prepare a separated-layer rigging reference.
 5. Request user approval before marking the model sheet, palette or proportions as final.
