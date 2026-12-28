@@ -88,24 +88,24 @@
   "pending_references": [
     {
       "path": "Production/CharacterDesign/References/Sunset-Homecoming.jpg",
-      "type": "image asset",
+      "type": "journey-home sunset environment",
       "visual_review": "user_identified_role",
       "role": "sunset during Sabnam’s journey home",
-      "reason": "Role assigned by the user; visual details remain subject to direct reference review."
-    },
-    {
-      "path": "Production/CharacterDesign/References/Sabnam-Bedroom.png",
-      "type": "image asset",
-      "visual_review": "user_identified_role",
-      "role": "sunset during Sabnam’s journey home",
-      "reason": "Role assigned by the user; visual details remain subject to direct reference review."
+      "reason": "User identified the image role; visual details remain subject to direct reference review."
     },
     {
       "path": "Production/CharacterDesign/References/Dining-Kitchen.png",
-      "type": "image asset",
+      "type": "dining area attached to kitchen",
       "visual_review": "user_identified_role",
-      "role": "sunset during Sabnam’s journey home",
-      "reason": "Role assigned by the user; visual details remain subject to direct reference review."
+      "role": "Sabnam eats seated at the dining table",
+      "reason": "User identified the image role; visual details remain subject to direct reference review."
+    },
+    {
+      "path": "Production/CharacterDesign/References/Sabnam-Bedroom.png",
+      "type": "bedroom environment",
+      "visual_review": "user_identified_role",
+      "role": "Sabnam’s simple Indian-style bedroom",
+      "reason": "User identified the image role; visual details remain subject to direct reference review."
     }
   ],
   "characters": [
