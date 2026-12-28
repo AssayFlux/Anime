@@ -109,13 +109,17 @@ Recording is real-time; keep the browser tab active and the device awake for fiv
 7. **Sound:** synchronize original score, ambience, foley and the exact email chime.
 8. **Review/export:** watch the full film, check continuity and record one master video.
 
-## 10. GitHub Actions automation
+## 10. Canonical character and prop pool
+
+The reusable library lives in `Production/AssetPool/asset-pool.json` and `ASSET_POOL.md`. The browser runtime loads `Animation/HybridWeb/asset-pool.js`, generated from the JSON source. Every scene resolves a canonical character, costume, environment, props and reference IDs from the pool. `scripts/validate-asset-pool.mjs` checks the registry and reference paths before rendering. Visual review status is preserved: a present file is not automatically an approved design.
+
+## 11. GitHub Actions automation
 
 The repository workflow at `.github/workflows/build-film.yml` runs the browser studio in Chromium, clicks the single-film export control, saves one browser-recorded master file, uploads it as the `sabnam-film` Actions artifact, and deploys a player page plus the latest video to GitHub Pages. The root README links to the player and workflow history. A first successful workflow run is required before automation is considered verified. The workflow does not create separate shot files.
 
 The workflow currently automates the procedural animatic export; it does not upgrade placeholder artwork into finished anime art, add the planned soundtrack mix, or certify technical playback properties.
 
-## 11. Acceptance checklist
+## 12. Acceptance checklist
 
 - [ ] One continuous 05:00 master film.
 - [ ] Exactly 18,000 frames at target 60 fps.
