@@ -10,6 +10,7 @@
 - Total output: **9,000 frames**, numbered 0–8,999
 - Structure: **one continuous story**. The 20 timed coverage beats in the story treatment are timing and camera-planning units, not separate scenes.
 - Canonical narrative, character identity, wardrobe rules, camera treatment and colour script remain governed by the existing production documents. This plan does not rewrite story events.
+- Weather lock: West Bengal mild winter, approximately 16°C from evening through midnight; clear crisp air and a gentle breeze only. Keep the balcony cozy through its warm lamp, with subtle plant and saree-pallu movement; no snow, frost, heavy fog or extreme-cold effects.
 
 ## 2. Recommended toolchain
 
