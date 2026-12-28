@@ -1,5 +1,5 @@
 {
-  "character_id": "AF_CHARACTER_001",
+  "character_id": "SABNAM",
   "status": "permanent_identity_specification_visual_reference_received",
   "source_of_truth": {
     "type": "user_written_permanent_prompt_plus_uploaded_illustrated_reference_sheet",
@@ -9,7 +9,7 @@
     "character_display_name": "Sabnam"
   },
   "identity": {
-    "name": "AF_CHARACTER_001",
+    "name": "Sabnam",
     "age_years": 24,
     "gender_presentation": "woman",
     "cultural_background": "Bengali",
