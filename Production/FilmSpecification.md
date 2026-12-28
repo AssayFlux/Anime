@@ -26,6 +26,7 @@ The document now includes:
 - A 20-part continuous 150-second camera and lighting pass, with frame ranges.
 - Lens-equivalent choices, camera height, movement, composition and focus guidance.
 - A colour script with palette references for hospital, sunset, home, bedroom, balcony and fireworks.
+- The midnight email beat: an incoming New Year wish from founder@assayflux.com, shown legibly on Sabnam's phone immediately after 12:00 AM.
 - Lighting direction for every major environment and emotional transition.
 - Wardrobe, accessory, prop, character and drawing continuity.
 - 2D animation, compositing and quality-control requirements.
@@ -40,6 +41,7 @@ The timed units are coverage/timing beats, not scenes. Do not divide the film in
 - Build editable, reusable 2D animation; not a slideshow or one-shot AI video.
 - Use motivated camera movement, controlled parallax and continuous narrative flow.
 - Maintain Sabnam's character identity and all wardrobe/prop continuity.
+- Preserve the founder's email address, subject and exact approved message across story, shot, UI and sound documents.
 - Any future timing revision must still total exactly 9,000 frames.
 
 ## Critical wardrobe rule
