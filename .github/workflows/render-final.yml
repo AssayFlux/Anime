@@ -1,0 +1,41 @@
+name: Render final animation
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: Type RENDER to start the full 9,000-frame render
+        required: true
+        default: "NO"
+
+permissions:
+  contents: read
+
+jobs:
+  render-chunks:
+    if: inputs.confirm == 'RENDER'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer
+        run: sudo apt-get update && sudo apt-get install -y godot4
+      - name: Calculate frame range and render
+        env:
+          CHUNK: ${{ matrix.chunk }}
+        run: |
+          START=$((CHUNK * 600))
+          END=$((START + 599))
+          if [ "$END" -gt 8999 ]; then END=8999; fi
+          mkdir -p "chunk_${CHUNK}"
+          godot4 --headless --path Animation/GodotProject -- --render-start="$START" --render-end="$END" --output="../../chunk_${CHUNK}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.chunk }}
+          path: chunk_${{ matrix.chunk }}/
+          retention-days: 7
