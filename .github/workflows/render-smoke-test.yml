@@ -1,0 +1,35 @@
+name: Animation render smoke test
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render-one-frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Godot 4.4.1
+        run: |
+          curl -L --fail --retry 3 -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.4.1-stable/Godot_v4.4.1-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          sudo install /tmp/godot/Godot_v4.4.1-stable_linux.x86_64 /usr/local/bin/godot
+          godot --version
+      - name: Install software renderer
+        run: sudo apt-get update && sudo apt-get install -y xvfb libgl1-mesa-dri
+      - name: Render frame zero
+        run: |
+          mkdir -p smoke_frames
+          xvfb-run -a godot --path Animation/GodotProject --rendering-method gl_compatibility --rendering-driver opengl3 -- --render-start=0 --render-end=0 --output=res://../../smoke_frames
+          test -s smoke_frames/000000.png
+          file smoke_frames/000000.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sabnam-render-smoke-test
+          path: smoke_frames/000000.png
+          retention-days: 3
