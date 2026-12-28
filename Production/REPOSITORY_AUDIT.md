@@ -67,3 +67,8 @@ The player URL is https://assayflux.github.io/Anime/ after Pages is enabled for 
 - Verified final: only after the generated master is watched and its technical properties and continuity have been checked.
 
 A successful browser export is not equivalent to finished anime artwork. Do not mark the project complete until the detailed model, backgrounds, acting, sound mix and final master pass review.
+
+
+## Documentation synchronization completed
+
+The canonical story, film specification, browser studio README, character bible, identity data, consistency rules, palette/proportions notes, animation/expression library headings, reference manifest and reference-folder README have been checked against the five-minute single-master plan. Missing legacy reference paths have been removed from the active character-reference documentation. The repository root README now contains a video embed pointed at the stable GitHub Pages WebM path; the workflow publishes that path after a successful Chromium render.
