@@ -29,6 +29,8 @@ jobs:
           unzip -q /tmp/godot.zip -d /tmp/godot
           sudo install /tmp/godot/Godot_v4.4.1-stable_linux.x86_64 /usr/local/bin/godot
           godot --version
+      - name: Install software rendering dependencies
+        run: sudo apt-get update && sudo apt-get install -y xvfb libgl1-mesa-dri
       - name: Calculate frame range and render
         env:
           CHUNK: ${{ matrix.chunk }}
