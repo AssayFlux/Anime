@@ -1,49 +1,51 @@
 # Film Production Specification
 
-## Locked technical specification
+## Canonical film specification
 
-| Property | Locked value |
+| Property | Value |
 |---|---:|
 | Working title | The Queen of Her Own Quiet Little World |
-| Main character | Sabnam |
+| Protagonist | Sabnam |
 | Character ID | SABNAM |
 | Runtime | 2 minutes 30 seconds (150 seconds) |
-| Frame rate | 60 frames per second |
+| Frame rate | 60 FPS |
 | Total frames | 9,000 |
 | Resolution | 1920 × 1080 |
-| Story structure | One continuous story; no nine-scene structure |
+| Story structure | One continuous story |
+| Setting | West Bengal, India |
+| Story period | Winter afternoon, December 31, 2026 through midnight into January 1, 2027 |
 | Animation format | Editable, reusable 2D animation |
 | Engine/tooling direction | Godot 4 / GDScript, Python automation and FFmpeg |
 
-## Frame calculation
+## Main story
 
-150 seconds × 60 frames per second = **9,000 frames**.
+The sole canonical story is [The Queen of Her Own Quiet Little World — Main Story](Story/CompleteStoryTreatment.md).
 
-Use a continuous frame range of **0–8,999** (inclusive). The film is one continuous narrative, not nine scenes.
+It follows Sabnam from the end of her nursing shift on a winter afternoon, through a sunset photograph, her journey home, an ordinary peaceful evening, sleep, waking beneath the full moon, drawing on her balcony, and the New Year countdown and fireworks at midnight.
 
-## Story and time of day
+The story is one continuous narrative. Do not divide it into nine scenes or use the superseded story versions.
 
-The story takes place in the **afternoon**. Do not depict late night, midnight, moonlight, or night-time lighting.
+## Technical constraints
 
-Sabnam finishes her nursing duty at the hospital. During duty, she wears her traditional white Bengali saree with a red patterned border and matching red blouse beneath her nurse apron. She wears **no earrings and no bindi during duty**.
+- Exactly 150 seconds at 60 FPS: 9,000 frames, indexed 0–8,999.
+- Final master resolution: 1920 × 1080.
+- Preserve the canonical story's progression from afternoon to sunset, evening, night, and midnight.
+- Maintain Sabnam's character identity and wardrobe/prop continuity.
+- Build editable, reusable 2D animation; not a slideshow or one-shot AI video.
+- Use continuous motivated camera movement and transitions.
+- Detailed shot timing, camera angles, lighting, and animation actions will be developed as the creator adds story details.
 
-After duty, she removes the apron and carries it separately. In the staff room, before leaving the hospital, she collects her thick cotton whitish-cream/off-white tote bag and puts on her personal earrings and small red bindi. Her saree remains on.
+## Canonical story continuity
 
-The narrative continues as one continuous story. Do not divide it into nine scenes or create a nine-scene breakdown. The precise events after the hospital departure remain open for creator direction.
+- Hospital: white Bengali saree with red patterned border, matching red blouse, white nursing apron; bindi and traditional earrings are present as described in the canonical story.
+- She unties, removes, and folds the apron; adjusts the saree pallu; carries her handbag and smartphone.
+- Sunset: she photographs the horizon with her smartphone.
+- Home: she puts away belongings, freshens up, changes into comfortable home clothing, removes glasses briefly to wash her face, and puts them back on.
+- Evening: she prepares and eats a simple meal, drinks water, tidies up, and goes to bed listening to a gentle song through headphones.
+- Night: she wakes to moonlight, drinks water, ties her hair with a simple hair clip, and changes back into her Bengali saree with earrings and bindi.
+- Balcony: cozy sofa, small wooden table, warm night lamp, green plants, sketchbook, drawing pencils, and *পথের পাঁচালী*.
+- New Year: countdown at 11:59 PM on December 31, 2026; midnight changes to 12:00 AM on January 1, 2027; golden and soft pink fireworks; closing title and final reflective line.
 
-The continuous story treatment is documented in [CompleteStoryTreatment.md](Story/CompleteStoryTreatment.md).
+## Supersession rule
 
-## Production requirements
-
-- Build an editable, reusable 2D character animation project; not a slideshow or a one-shot AI video.
-- Keep Sabnam's identity consistent with `Production/CharacterDesign/CharacterBible.md` and `CharacterConsistencyRules.md`.
-- Preserve wardrobe continuity: the nurse apron is worn over the white-and-red Bengali saree.
-- No earrings or bindi during duty; she puts them on in the staff room after duty.
-- Maintain an afternoon setting throughout.
-- Keep the entire story within the exact 150-second runtime at 60 FPS.
-- Render the final master at 1920 × 1080 and 60 FPS.
-- Any change to runtime, frame rate, resolution, or story structure must update this document and `FilmSpecification.json`.
-
-## Continuity note
-
-The previously described moonlight, midnight countdown, fireworks, and New Year 2027 ending have not been carried forward as confirmed events because they conflict with the corrected afternoon setting unless the creator specifies a daylight-appropriate context or a different story treatment.
+Any older story treatment or conflicting story summary is superseded by the canonical Main Story document. Future story additions should be made to that document and reflected in production specifications where relevant.
