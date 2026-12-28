@@ -37,7 +37,7 @@ jobs:
           END=$((START + 599))
           if [ "$END" -gt 8999 ]; then END=8999; fi
           mkdir -p "chunk_${CHUNK}"
-          godot --headless --path Animation/GodotProject -- --render-start="$START" --render-end="$END" --output=res://../../chunk_${CHUNK}
+          xvfb-run -a godot --path Animation/GodotProject --rendering-method gl_compatibility --rendering-driver opengl3 -- --render-start="$START" --render-end="$END" --output=res://../../chunk_${CHUNK}
       - uses: actions/upload-artifact@v4
         with:
           name: frames-${{ matrix.chunk }}
@@ -59,7 +59,7 @@ jobs:
       - name: Install audio and video dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          sudo apt-get install -y ffmpeg xvfb libgl1-mesa-dri
           python -m pip install numpy
       - name: Generate original gentle score
         run: python Tools/compose_soundtrack.py --output Audio/Masters/sabnam_original_score.wav
