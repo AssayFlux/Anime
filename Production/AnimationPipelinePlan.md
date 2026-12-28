@@ -4,10 +4,10 @@
 
 - Film: **The Queen of Her Own Quiet Little World**
 - Lead character: **Sabnam**
-- Runtime: **150 seconds**
+- Runtime: **210 seconds**
 - Frame rate: **60 FPS**
 - Resolution: **1920 × 1080**
-- Total output: **9,000 frames**, numbered 0–8,999
+- Total output: **12,600 frames**, numbered 0–12,599
 - Structure: **one continuous story**. The 20 timed coverage beats in the story treatment are timing and camera-planning units, not separate scenes.
 - Canonical narrative, character identity, wardrobe rules, camera treatment and colour script remain governed by the existing production documents. This plan does not rewrite story events.
 - Weather lock: West Bengal mild winter, approximately 16°C from evening through midnight; clear crisp air and a gentle breeze only. Keep the balcony cozy through its warm lamp, with subtle plant and saree-pallu movement; no snow, frost, heavy fog or extreme-cold effects.
@@ -184,7 +184,7 @@ Prepare Sabnam's approved reusable character assembly, expressions, outfit varia
 **Gate:** Sabnam remains on-model; glasses and hair stay consistent; bangles appear on both wrists throughout; the ladies' watch appears during duty and is removed on reaching the staff room; no jhumkas, necklace or bindi appear until the dedicated balcony getting-ready passage; the balcony outfit is light-maroon silk with intricate design and a distinct blouse.
 
 ### Stage 3 — Animatic and camera blocking
-Build the entire 150-second timeline with temporary artwork. Implement the 20 existing timed coverage beats as continuous camera/timing coverage, not separate scenes. Verify every action fits the established timing.
+Build the entire 210-second timeline with temporary artwork. Implement the 20 existing timed coverage beats as continuous camera/timing coverage, not separate scenes. Verify every action fits the established timing.
 
 **Gate:** The complete film plays from frame 0 to 8,999 with no timing gaps or story changes.
 
