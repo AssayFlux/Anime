@@ -1,4 +1,4 @@
-# Sabnam — Sabnam — Outfit Specifications
+# Sabnam — Outfit Specifications
 
 ## Canonical film outfits
 
