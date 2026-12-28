@@ -189,7 +189,7 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
     ]), hair)
     for strand in range(7):
         var sx := cx - 78.0 + strand * 25.0
-        draw_bezier_curve(Vector2(sx, head_y + 24), Vector2(sx - 18, head_y + 150),
+        _draw_curve(Vector2(sx, head_y + 24), Vector2(sx - 18, head_y + 150),
             Vector2(sx + 16, pos.y - 60), Vector2(sx + 4, pos.y + 25),
             hair_light if strand % 2 == 0 else Color("#211c22"), 2.4, 20)
 
@@ -227,9 +227,9 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
             Vector2(cx + 72, pos.y - 85), Vector2(cx - 5, pos.y - 88),
             Vector2(cx + 18, head_y + 206)
         ]), Color("#fffdf7"))
-        draw_bezier_curve(Vector2(cx + 93, head_y + 174), Vector2(cx + 150, head_y + 230),
+        _draw_curve(Vector2(cx + 93, head_y + 174), Vector2(cx + 150, head_y + 230),
             Vector2(cx + 102, pos.y - 210), Vector2(cx + 42, pos.y - 112), red, 10, 24)
-        draw_bezier_curve(Vector2(cx + 86, head_y + 182), Vector2(cx + 134, head_y + 250),
+        _draw_curve(Vector2(cx + 86, head_y + 182), Vector2(cx + 134, head_y + 250),
             Vector2(cx + 95, pos.y - 180), Vector2(cx + 30, pos.y - 105), red_light, 3, 24)
         for pleat in range(6):
             var px := cx - 46.0 + pleat * 18.0
@@ -298,7 +298,7 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
         Vector2(cx + 40, head_y - 36), Vector2(cx + 4, head_y - 48),
         Vector2(cx - 34, head_y - 30), Vector2(cx - 58, head_y + 18)
     ]), hair)
-    draw_bezier_curve(Vector2(cx - 58, head_y - 28), Vector2(cx - 18, head_y - 70),
+    _draw_curve(Vector2(cx - 58, head_y - 28), Vector2(cx - 18, head_y - 70),
         Vector2(cx + 12, head_y - 76), Vector2(cx + 54, head_y - 32), hair_light, 3, 20)
 
     # Eyes and brows, kept visible behind large translucent round glasses.
@@ -314,12 +314,12 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
         draw_arc(Vector2(ex, head_y + 18), 23, 0, TAU, 40, Color("#c6d7d8"), 3)
     draw_line(Vector2(cx - 6, head_y + 18), Vector2(cx + 6, head_y + 18), Color("#c6d7d8"), 3)
     draw_line(Vector2(cx, head_y + 31), Vector2(cx - 4, head_y + 45), skin_shadow, 2)
-    draw_bezier_curve(Vector2(cx - 12, head_y + 62), Vector2(cx - 4, head_y + 68),
+    _draw_curve(Vector2(cx - 12, head_y + 62), Vector2(cx - 4, head_y + 68),
         Vector2(cx + 5, head_y + 68), Vector2(cx + 13, head_y + 61), Color("#9d5d59"), 2, 12)
     # Hair locks frame the cheeks.
-    draw_bezier_curve(Vector2(cx - 71, head_y - 2), Vector2(cx - 85, head_y + 60),
+    _draw_curve(Vector2(cx - 71, head_y - 2), Vector2(cx - 85, head_y + 60),
         Vector2(cx - 72, head_y + 118), Vector2(cx - 55, head_y + 145), hair, 13, 20)
-    draw_bezier_curve(Vector2(cx + 71, head_y - 2), Vector2(cx + 86, head_y + 60),
+    _draw_curve(Vector2(cx + 71, head_y - 2), Vector2(cx + 86, head_y + 60),
         Vector2(cx + 73, head_y + 118), Vector2(cx + 55, head_y + 145), hair, 13, 20)
 
     if adorned:
@@ -344,6 +344,14 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
         draw_line(Vector2(cx - 90, pos.y + 27), Vector2(cx + 95, pos.y + 27), Color("#e4bd77"), 2)
     # Soft contact shadow anchors the figure to the environment.
     draw_ellipse(Vector2(cx, pos.y + 38), Vector2(120, 13), Color(0.05, 0.04, 0.06, 0.18))
+
+func _draw_curve(p0: Vector2, p1: Vector2, p2: Vector2, p3: Vector2, color: Color, width: float, segments: int) -> void:
+    var points := PackedVector2Array()
+    for i in range(segments + 1):
+        var u := float(i) / float(segments)
+        var v := 1.0 - u
+        points.append(v * v * v * p0 + 3.0 * v * v * u * p1 + 3.0 * v * u * u * p2 + u * u * u * p3)
+    draw_polyline(points, color, width, true)
 
 func draw_ellipse(center: Vector2, radii: Vector2, color: Color) -> void:
     var points := PackedVector2Array()
