@@ -32,3 +32,8 @@ The written character specification is authoritative for required identity and c
 The previous paths `file_000000002edc9211b4126dd4381d0375.png` and `Sabnam_Concept.svg` are not present in the current folder. Do not link to or claim either file exists.
 
 **Status:** six reference image files are present; image-by-image visual catalogue and final model approval are pending.
+
+
+## Visual audit
+
+See [VISUAL_REFERENCE_AUDIT.md](VISUAL_REFERENCE_AUDIT.md) for the image-by-image inspection status. See [Production/AssetPool/ASSET_POOL.md](../../AssetPool/ASSET_POOL.md) for stable reusable asset IDs and mandatory reference-first rules.
