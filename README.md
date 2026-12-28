@@ -19,6 +19,10 @@ The player is updated after a successful GitHub Actions render and Pages deploym
 | Technology | HTML, CSS, vanilla JavaScript |
 | Deliverable | One continuous master video, not 50 clips |
 
+## Canonical asset pool
+
+All recurring characters, costumes, props, environments and effects use stable IDs in the [Character & Thing Pool](Production/AssetPool/ASSET_POOL.md) and its [machine-readable registry](Production/AssetPool/asset-pool.json). Check the matching reference image before creating or rendering any asset. See the [visual reference audit](Production/CharacterDesign/References/VISUAL_REFERENCE_AUDIT.md) for inspected and pending images.
+
 ## Canonical story and continuity
 
 The source of truth is [the complete story treatment](Production/Story/CompleteStoryTreatment.md), supported by [the machine-readable film specification](Production/FilmSpecification.json).
