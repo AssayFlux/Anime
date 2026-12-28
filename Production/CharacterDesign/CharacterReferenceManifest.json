@@ -1,7 +1,7 @@
 {
   "character_id": "SABNAM",
   "manifest_version": "1.2.0",
-  "status": "partial_visual_audit_complete_three_of_six_images_pending",
+  "status": "six_reference_roles_assigned_three_environment_images_visually_inspected_three_user_identified",
   "canonical_documents": [
     "CharacterBible.md",
     "CharacterIdentity.json",
@@ -33,16 +33,16 @@
         "status": "visually_inspected_balcony_night_full_moon_conflicts_with_story"
       },
       {
-        "path": "Production/CharacterDesign/References/Images.jpg",
-        "status": "pending_visual_inspection"
+        "path": "Production/CharacterDesign/References/Sunset-Homecoming.jpg",
+        "status": "user_identified_journey_home_sunset_role_visual_detail_review_pending"
       },
       {
-        "path": "Production/CharacterDesign/References/Images-3.png",
-        "status": "pending_visual_inspection"
+        "path": "Production/CharacterDesign/References/Sabnam-Bedroom.png",
+        "status": "user_identified_simple_indian_bedroom_role_visual_detail_review_pending"
       },
       {
-        "path": "Production/CharacterDesign/References/Images-4.png",
-        "status": "pending_visual_inspection"
+        "path": "Production/CharacterDesign/References/Dining-Kitchen.png",
+        "status": "user_identified_attached_kitchen_dining_area_role_visual_detail_review_pending"
       }
     ],
     "front_portrait": {
@@ -93,7 +93,7 @@
     "proportions_approved": false,
     "user_approval_recorded": false
   },
-  "continuity_policy": "Before every recurring asset design or render, inspect its reference image, check the canonical asset pool ID and apply written continuity rules. Three of six references are visually inspected; three remain pending.",
+  "continuity_policy": "Before every recurring asset design or render, inspect its reference image, check the canonical asset pool ID and apply written continuity rules. All six reference roles are assigned. Three were visually inspected directly; the remaining three have user-confirmed roles but still need direct visual-detail QA.",
   "display_name": "Sabnam",
   "character_display_name": "Sabnam",
   "asset_pool": "Production/AssetPool/asset-pool.json",
