@@ -76,7 +76,10 @@ jobs:
         run: |
           mkdir -p site
           VIDEO_FILE="$(basename dist/*)"
-          cp "dist/$VIDEO_FILE" "site/Sabnam-Latest.webm"
+          case "$VIDEO_FILE" in
+            *.webm) cp "dist/$VIDEO_FILE" "site/Sabnam-Latest.webm" ;;
+            *) echo "README embeds WebM; Chromium did not produce WebM (got $VIDEO_FILE)." >&2; exit 1 ;;
+          esac
           cat > site/index.html <<EOF
           <!doctype html>
           <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
