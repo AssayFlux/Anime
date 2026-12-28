@@ -1,1 +1,2 @@
 Build the current continuous 150-second Sabnam animatic as 1920x1080, 60 FPS, 9000 frames with the original gentle soundtrack. The midnight founder email is part of the final beat. This is a blockout render, not final character art.
+Retry after soundtrack segment-boundary fix (commit 19b424816c25da516f1224aec88e724bc3b465c4).
