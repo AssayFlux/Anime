@@ -15,7 +15,9 @@
     ],
     "mandatory_reference_check": "Before creating, editing, animating or rendering any character, costume, prop, environment or effect, consult this pool and open the linked reference image(s). If a reference has not been visually inspected, mark the asset pending and do not invent its exact design.",
     "no_drift": "Reuse the same canonical asset ID and approved source artwork in every shot. Do not independently regenerate the same asset for different shots.",
-    "approval": "No asset is final-approved solely because a file exists. User approval is required for the canonical character model, palette, proportions and major redesigned props."
+    "approval": "No asset is final-approved solely because a file exists. User approval is required for the canonical character model, palette, proportions and major redesigned props.",
+    "reference_check_required_for_every_asset_change": true,
+    "reference_check_gate": "Every new or changed visual asset must list the reference IDs inspected. An asset depending on a pending reference remains pending and must not be described as visually verified. The preflight validator confirms all six source files exist and that pending visual reviews remain explicitly visible."
   },
   "references": [
     {
@@ -425,5 +427,225 @@
     "motion": "believable hair, cloth, jewellery and environmental secondary motion",
     "camera": "motivated cinematic framing; maintain screen direction and geography",
     "rendering": "same asset artwork and design IDs reused across shots; lighting may change but underlying colours and identity must not drift"
+  },
+  "shot_asset_map": {
+    "hospital": {
+      "costume": "CST-DUTY-001",
+      "environment": "ENV-HOSPITAL-CORRIDOR-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-WATCH-001",
+        "PROP-GLASSES-001",
+        "PROP-APRON-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-HOSPITAL-CORRIDOR-001"
+      ]
+    },
+    "staff": {
+      "costume": "CST-STAFF-001",
+      "environment": "ENV-STAFF-ROOM-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-WATCH-001",
+        "PROP-GLASSES-001",
+        "PROP-APRON-001",
+        "PROP-HANDBAG-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-HOSPITAL-CORRIDOR-001"
+      ]
+    },
+    "street": {
+      "costume": "CST-STAFF-001",
+      "environment": "ENV-WEST-BENGAL-STREET-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001",
+        "PROP-HANDBAG-001",
+        "PROP-PHONE-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001"
+      ]
+    },
+    "sunset": {
+      "costume": "CST-STAFF-001",
+      "environment": "ENV-WEST-BENGAL-STREET-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001",
+        "PROP-HANDBAG-001",
+        "PROP-PHONE-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001"
+      ]
+    },
+    "home": {
+      "costume": "CST-HOME-001",
+      "environment": "ENV-HOME-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001",
+        "PROP-HANDBAG-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001"
+      ]
+    },
+    "bathroom": {
+      "costume": "CST-HOME-001",
+      "environment": "ENV-HOME-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001"
+      ]
+    },
+    "kitchen": {
+      "costume": "CST-HOME-001",
+      "environment": "ENV-KITCHEN-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001"
+      ]
+    },
+    "dining": {
+      "costume": "CST-HOME-001",
+      "environment": "ENV-KITCHEN-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001"
+      ]
+    },
+    "bedroom": {
+      "costume": "CST-HOME-001",
+      "environment": "ENV-BEDROOM-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001",
+        "PROP-HEADPHONES-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001"
+      ]
+    },
+    "mirror": {
+      "costume": "CST-BALCONY-001",
+      "environment": "ENV-HOME-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001"
+      ]
+    },
+    "balcony": {
+      "costume": "CST-BALCONY-001",
+      "environment": "ENV-BALCONY-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001",
+        "PROP-SOFA-001",
+        "PROP-SIDE-TABLE-001",
+        "PROP-LANTERN-001",
+        "PROP-PLANTS-001",
+        "PROP-BOOK-PATHER-PANCHALI-001",
+        "PROP-SKETCHBOOK-001",
+        "PROP-PENCIL-001"
+      ],
+      "reference_ids": [
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-BALCONY-NIGHT-001"
+      ]
+    },
+    "sky": {
+      "costume": "CST-BALCONY-001",
+      "environment": "ENV-NIGHT-SKY-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001"
+      ],
+      "reference_ids": [
+        "REF-ENV-BALCONY-NIGHT-001"
+      ]
+    },
+    "drawing": {
+      "costume": "CST-BALCONY-001",
+      "environment": "ENV-BALCONY-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001",
+        "PROP-SKETCHBOOK-001",
+        "PROP-PENCIL-001",
+        "PROP-SIDE-TABLE-001",
+        "PROP-LANTERN-001"
+      ],
+      "reference_ids": [
+        "REF-ENV-BALCONY-NIGHT-001"
+      ]
+    },
+    "phone": {
+      "costume": "CST-BALCONY-001",
+      "environment": "ENV-BALCONY-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001",
+        "PROP-PHONE-001"
+      ],
+      "reference_ids": [
+        "REF-ENV-BALCONY-NIGHT-001"
+      ]
+    },
+    "midnight": {
+      "costume": "CST-BALCONY-001",
+      "environment": "ENV-BALCONY-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001",
+        "PROP-PHONE-001",
+        "FX-MOON-HALF-001",
+        "FX-FIREWORKS-001"
+      ],
+      "reference_ids": [
+        "REF-ENV-BALCONY-NIGHT-001"
+      ]
+    },
+    "email": {
+      "costume": "CST-BALCONY-001",
+      "environment": "ENV-BALCONY-001",
+      "props": [
+        "PROP-BANGLES-001",
+        "PROP-GLASSES-001",
+        "PROP-PHONE-001",
+        "FX-EMAIL-NOTIFICATION-001"
+      ],
+      "reference_ids": [
+        "REF-ENV-BALCONY-NIGHT-001"
+      ]
+    },
+    "title": {
+      "costume": "CST-BALCONY-001",
+      "environment": "ENV-NIGHT-SKY-001",
+      "props": [
+        "FX-MOON-HALF-001",
+        "FX-FIREWORKS-001"
+      ],
+      "reference_ids": [
+        "REF-ENV-BALCONY-NIGHT-001"
+      ]
+    }
   }
 }
