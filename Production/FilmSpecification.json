@@ -59,12 +59,20 @@
       "drawing pencils",
       "পথের পাঁচালী"
     ],
-    "climax": "11:59 PM December 31, 2026 countdown; 12:00 AM January 1, 2027; golden and soft pink fireworks.",
+    "climax": "11:59 PM December 31, 2026 countdown; 12:00 AM January 1, 2027; immediate incoming email from founder@assayflux.com; golden and soft pink fireworks.",
     "ending": [
       "THE QUEEN OF HER OWN QUIET LITTLE WORLD",
       "HAPPY NEW YEAR 2027",
+      "Incoming New Year email from founder@assayflux.com with subject “Happy New Year, Sabnam!”",
       "Some people don't need to conquer the world to be extraordinary. They only need to make their little corner of it beautiful."
-    ]
+    ],
+    "new_year_email": {
+      "trigger": "Immediately after the phone clock changes to 12:00 AM on January 1, 2027.",
+      "from": "founder@assayflux.com",
+      "subject": "Happy New Year, Sabnam!",
+      "body": "Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.",
+      "presentation": "A gentle incoming-email notification followed by a readable phone-screen close-up; Sabnam reads it and smiles, then looks back toward the moon and fireworks."
+    }
   },
   "supersession_rule": "This canonical main story supersedes all previous story treatments. One continuous narrative; no nine-scene structure.",
   "timeline_constraints": "Exactly 9000 frames, 0 through 8999 inclusive."
