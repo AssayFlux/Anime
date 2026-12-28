@@ -7,9 +7,9 @@ Checked against the current main-branch reference inventory and the user's role 
 - **Sabnam-Model-Sheet.png** (formerly `Sabnam-Character-Sheet.png`): Sabnam front/side/rear full-body views, expression portraits, hairstyle and duty sari. Some panels omit glasses; apply the written glasses rule. A floral hair ornament shown in one view is not automatically canonical.
 - **Hospital-Corridor.jpg** (formerly `Images-2.jpg`): hospital corridor environment with cream and muted sage walls, wood handrails, windows, waiting chairs, potted plants and far glass doors.
 - **Balcony-Night.jpg** (formerly `Images-3.jpg`): balcony night environment with sofa, wooden side table, lantern, potted plants, railing, rooftops and warm window lights. The reference shows a full moon; replace it with a half-illuminated moon to match the story.
-- **Sunset-Homecoming.jpg** (formerly `Images.jpg`): sunset reference for the journey home after duty.
-- **Dining-Kitchen.png** (formerly `Images-4.png`): home dining space attached to the kitchen. Sabnam eats seated at the dining table.
-- **Sabnam-Bedroom.png** (formerly `Images-3.png`): Sabnam's simple Indian bedroom; retain a modest, lived-in domestic feel.
+- **Images.jpg** (user-identified as the homecoming sunset reference): sunset reference for the journey home after duty.
+- **Images-4.png** (user-identified as the dining/kitchen reference): home dining space attached to the kitchen. Sabnam eats seated at the dining table.
+- **Images-3.png** (user-identified as the bedroom reference): Sabnam's simple Indian bedroom; retain a modest, lived-in domestic feel.
 
 ## Source-of-truth rules
 
