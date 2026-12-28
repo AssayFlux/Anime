@@ -21,6 +21,16 @@
   "setting": "West Bengal, India",
   "story_period": "Winter afternoon on December 31, 2026 through midnight into January 1, 2027",
   "story_document": "Production/Story/CompleteStoryTreatment.md",
+  "production_treatment": {
+    "timed_camera_beats": 20,
+    "timed_beats_are_scenes": false,
+    "camera_coverage": "Lens-equivalent, camera height, movement, composition and focus guidance documented in story treatment.",
+    "colour_script": true,
+    "lighting_diagrams": true,
+    "wardrobe_and_prop_continuity": true,
+    "animation_quality_bar": true,
+    "timed_pass_total_seconds": 150
+  },
   "animation_pipeline": {
     "editable_2d_animation": true,
     "engine": "Godot 4",
@@ -29,16 +39,17 @@
     "video_tool": "FFmpeg"
   },
   "continuity": {
-    "hospital_outfit": "White Bengali saree with red patterned border, matching red blouse, and white nursing apron; small red bindi and traditional earrings as described in canonical story.",
-    "apron_action": "Untie, remove, fold; saree remains on.",
+    "hospital_outfit": "White Bengali saree with red patterned border, matching red blouse, white nursing apron; no earrings and no bindi during duty.",
+    "after_duty": "Remove and fold apron; enter staff room; put on traditional earrings and small red bindi; collect handbag and smartphone; then leave.",
     "departure_props": [
+      "folded nursing apron",
       "handbag",
       "smartphone"
     ],
     "sunset_action": "Photograph the sunset with smartphone.",
     "home": "Freshen up, change to comfortable home clothing, remove glasses briefly while washing face and put them back on, prepare and eat a simple meal, drink water, tidy table.",
     "sleep": "Listen to a gentle song through headphones and fall asleep.",
-    "waking": "Wake to full moon, drink water, tie hair with simple clip, change back into Bengali saree with earrings and bindi.",
+    "waking": "Wake to full moon, drink water, tie hair with simple clip, change back into Bengali saree and put on earrings and bindi before going to balcony.",
     "balcony_props": [
       "cozy sofa",
       "small wooden table",
