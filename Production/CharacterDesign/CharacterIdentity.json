@@ -1,0 +1,107 @@
+{
+  "character_id": "AF_CHARACTER_001",
+  "status": "permanent_identity_specification",
+  "source_of_truth": {
+    "type": "user_provided_real_photograph",
+    "visual_reference_available_in_workspace": false,
+    "rule": "Use the photograph as the primary identity reference when supplied; do not invent photographic details."
+  },
+  "identity": {
+    "name": "AF_CHARACTER_001",
+    "age_years": 24,
+    "gender_presentation": "woman",
+    "cultural_background": "Bengali",
+    "origin": "West Bengal, India",
+    "height_cm_approx": 160,
+    "complexion": "fair with a subtle warm light-brown undertone",
+    "face_shape": "soft oval",
+    "cheeks": "naturally rounded",
+    "jawline": "delicate",
+    "forehead": "naturally proportioned",
+    "nose": "small and delicate",
+    "lips": "naturally shaped",
+    "eyes": {
+      "shape": "preserve source-photo eye shape",
+      "colour": "deep dark brown",
+      "expression": "expressive and natural"
+    },
+    "eyebrows": "naturally expressive",
+    "eyeglasses": {
+      "required": true,
+      "frame": "thin transparent/translucent",
+      "shape": "large softly rounded rectangle",
+      "lenses": "clear",
+      "fit": "naturally positioned on the nose",
+      "identity_critical": true
+    },
+    "bindi": {
+      "required": true,
+      "colour": "red",
+      "size": "small"
+    },
+    "earrings": {
+      "required": true,
+      "style": "delicate traditional dangling earrings"
+    },
+    "hair": {
+      "colour": "jet black",
+      "length": "mid-back",
+      "density": "long and thick",
+      "texture": "slightly wavy",
+      "front_section": "softly swept backward and partially gathered at crown",
+      "preserve_hairline": true,
+      "preserve_volume": true,
+      "preserve_length": true,
+      "preserve_fundamental_texture": true
+    },
+    "physique": {
+      "build": "naturally slim and graceful",
+      "anatomy": "realistic adult feminine anatomy",
+      "proportions": "balanced and natural",
+      "posture": "relaxed, elegant and natural"
+    }
+  },
+  "personality": [
+    "caring",
+    "compassionate",
+    "artistic",
+    "independent",
+    "thoughtful",
+    "peaceful",
+    "resilient",
+    "quietly strong"
+  ],
+  "canonical_costume": {
+    "garment": "traditional Bengali saree",
+    "saree_base": "white",
+    "border": "elegant red patterned border",
+    "blouse": "matching red blouse",
+    "drape": "authentic Bengali draping",
+    "details": [
+      "natural pleats",
+      "properly arranged pallu",
+      "believable fabric folds and movement",
+      "simple culturally authentic accessories"
+    ]
+  },
+  "style": {
+    "medium": "Japanese 2D anime",
+    "finish": "feature-film quality",
+    "linework": "delicate",
+    "backgrounds": "hand-painted aesthetic",
+    "shading": "natural skin shading and cinematic light",
+    "motion": "believable hair and fabric movement"
+  },
+  "hard_constraints": [
+    "same individual in every asset",
+    "never substitute a generic anime girl",
+    "never remove eyeglasses",
+    "never change face, eye shape, nose, lips or complexion",
+    "never change hairline, hair colour, length or fundamental texture",
+    "never change natural body proportions or apparent adult age",
+    "always retain small red bindi and characteristic dangling earrings",
+    "no excessive makeup",
+    "no fantasy-princess or fashion-model redesign",
+    "expressions, poses, lighting and environment may vary without changing identity"
+  ]
+}
