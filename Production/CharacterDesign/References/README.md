@@ -1,29 +1,34 @@
-# Sabnam — Sabnam — Visual Reference Package
+# Sabnam — Visual Reference Package
 
-## Primary uploaded reference
+## Current repository inventory
 
-**File:** `file_000000002edc9211b4126dd4381d0375.png`  
-**Repository path:** `Production/CharacterDesign/References/file_000000002edc9211b4126dd4381d0375.png`  
-**GitHub:** [Open uploaded PNG](./file_000000002edc9211b4126dd4381d0375.png)
+The current directory contains six image files:
 
-This user-supplied image is an illustrated anime character reference sheet, not a photographic portrait. It contains front, side and rear full-body views, multiple facial expressions, hairstyle examples, and the white saree/red blouse costume. Use it as the current visual design reference for silhouette, hair mass, costume, draping, palette direction and overall anime rendering language.
+| File | Format |
+|---|---|
+| Images.jpg | JPEG |
+| Images-2.jpg | JPEG |
+| Images-3.jpg | JPEG |
+| Images-3.png | PNG |
+| Images-4.png | PNG |
+| Sabnam-Character-Sheet.png | PNG |
 
-## Identity hierarchy and discrepancy note
+These are supplied visual references, not six separate animation clips. Their exact subject matter and intended role must be confirmed by opening and visually reviewing each image. The generic filenames are intentionally preserved until that review is complete; do not infer a description from a filename alone.
 
-The latest user-authored permanent prompt remains authoritative for identity-critical features. In particular, the large rounded transparent-frame eyeglasses are mandatory in every applicable depiction. The uploaded sheet omits glasses in several panels and includes them in only one expression panel; this is a reference-sheet inconsistency, not permission to remove them. Do not reproduce headphones from one panel as a permanent character accessory.
+## Character authority
 
-The written specification also controls the exact complexion description, face details and body proportions. Where the reference sheet's side text or individual panels differ, follow the current written identity prompt.
+The written character specification is authoritative for required identity and continuity. Sabnam's transparent rounded glasses, permanent bangles on both wrists, face/hair identity and scene-specific costume rules must be respected even if a reference panel differs.
 
-## Existing editable concept
+## Catalogue and approval status
 
-Open **Sabnam_Concept.svg** in a browser or vector editor. It is a hand-authored first-pass vector concept. It is not a traced or pixel-matched copy of the uploaded PNG and should be refined against the uploaded reference before approval.
+- [ ] Open and inspect each of the six image files.
+- [ ] Record the actual subject, view, pose, outfit and useful production details for each image.
+- [ ] Identify the strongest canonical face and full-body references.
+- [ ] Derive consistent front, three-quarter, side and rear model views.
+- [ ] Create clean expression, hair, glasses, saree and rigging sheets.
+- [ ] Rename files only after their contents have been confirmed.
+- [ ] Obtain user approval before marking the model sheet, palette or proportions as final.
 
-## Next production steps
+The previous paths `file_000000002edc9211b4126dd4381d0375.png` and `Sabnam_Concept.svg` are not present in the current folder. Do not link to or claim either file exists.
 
-1. Build a consistent master turnaround with glasses present in front, three-quarter and side views.
-2. Derive a clean expression sheet with glasses consistent and jewellery limited to the balcony look.
-3. Create hair, glasses and saree detail sheets.
-4. Prepare a separated-layer rigging reference.
-5. Request user approval before marking the model sheet, palette or proportions as final.
-
-**Approval status:** visual reference received; final model approval pending.
+**Status:** six reference image files are present; image-by-image visual catalogue and final model approval are pending.
