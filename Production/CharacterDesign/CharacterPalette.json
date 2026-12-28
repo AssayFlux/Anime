@@ -1,0 +1,25 @@
+{
+  "character_id": "AF_CHARACTER_001",
+  "palette_status": "descriptive_targets_pending_source_photo_colour_sampling",
+  "colour_policy": "The photograph is the colour authority. Hex values must be sampled or approved from the photograph and final model sheet; do not treat placeholder values as canonical.",
+  "descriptive_palette": {
+    "skin": "fair with subtle warm light-brown undertone; natural warm shading",
+    "hair": "jet black",
+    "eyes": "deep dark brown",
+    "eyeglass_frames": "transparent or translucent neutral clear",
+    "eyeglass_lenses": "clear; reflections must not obscure the eyes",
+    "bindi": "red",
+    "earrings": "traditional understated metallic finish; confirm exact tone against reference",
+    "saree_body": "white",
+    "saree_border": "red patterned",
+    "blouse": "matching red"
+  },
+  "rendering_guidance": [
+    "Keep skin hue stable across lighting setups; lighting may alter illumination, not underlying complexion.",
+    "Do not tint black hair brown, blue or purple as a permanent design change.",
+    "Keep glasses visibly transparent and avoid opaque frames.",
+    "Preserve red bindi visibility at normal shot scale.",
+    "Keep saree white distinct from highlights and red border clearly legible."
+  ],
+  "sampled_swatch_values": null
+}
