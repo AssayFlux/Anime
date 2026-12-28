@@ -84,5 +84,19 @@
     "nursing_to_balcony_costume_change": "The balcony saree is light-maroon silk with intricate design; its blouse has a different, distinct design from the matching red duty blouse. Do not reuse the white-and-red nursing saree for the balcony."
   },
   "supersession_rule": "This canonical main story supersedes all previous story treatments. One continuous narrative; no nine-scene structure.",
-  "timeline_constraints": "Exactly 9000 frames, 0 through 8999 inclusive."
+  "timeline_constraints": "Exactly 9000 frames, 0 through 8999 inclusive.",
+  "weather": {
+    "season": "Winter",
+    "location": "West Bengal, India",
+    "date": "2026-12-31",
+    "evening_to_night_temperature_c": 16,
+    "temperature_qualifier": "approximately",
+    "atmosphere": "Mild, comfortable winter; clear crisp air and a gentle occasional breeze.",
+    "visual_direction": [
+      "Subtle movement in balcony leaves and saree pallu",
+      "Warm lamp creates a cozy pool of light against cool moonlight",
+      "No snow, frost, heavy fog, visible breath clouds or severe-cold cues",
+      "Avoid summer-like heat, monsoon rain and humid haze"
+    ]
+  }
 }
