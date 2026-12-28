@@ -1,4 +1,4 @@
-# Sabnam — AF_CHARACTER_001 — Visual Reference Package
+# Sabnam — Sabnam — Visual Reference Package
 
 ## Primary uploaded reference
 
@@ -16,7 +16,7 @@ The written specification also controls the exact complexion description, face d
 
 ## Existing editable concept
 
-Open **AF_CHARACTER_001_Concept.svg** in a browser or vector editor. It is a hand-authored first-pass vector concept. It is not a traced or pixel-matched copy of the uploaded PNG and should be refined against the uploaded reference before approval.
+Open **Sabnam_Concept.svg** in a browser or vector editor. It is a hand-authored first-pass vector concept. It is not a traced or pixel-matched copy of the uploaded PNG and should be refined against the uploaded reference before approval.
 
 ## Next production steps
 
