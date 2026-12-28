@@ -96,7 +96,7 @@ The balcony blouse must not resemble or reuse the red nursing blouse. No bindi, 
 
 ## Approval state
 
-The character sheet and two environment references have been visually inspected. Three reference images remain pending visual inspection. The canonical model, palette, proportions, costume sheets and reusable rig still require production and user approval. This pool is a continuity contract, not a claim that every listed asset has already been drawn or rigged.
+The character sheet, hospital corridor and balcony-night references were visually inspected directly. The sunset, dining/kitchen and bedroom roles were identified by the user; inspect those images directly before making precise visual-detail claims. The canonical model, palette, proportions, costume sheets and reusable rig still require production and user approval. This pool is a continuity contract, not a claim that every listed asset has already been drawn or rigged.
 
 
 ## Runtime integration and per-scene lookup
