@@ -1,0 +1,40 @@
+name: Render animation preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_frame:
+        description: First frame (0–8999)
+        required: true
+        default: "0"
+      end_frame:
+        description: Last frame (0–8999)
+        required: true
+        default: "419"
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer and encoder
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y godot4 ffmpeg
+      - name: Render requested frames
+        run: |
+          mkdir -p preview_frames
+          godot4 --headless --path Animation/GodotProject -- --render-start=${{ inputs.start_frame }} --render-end=${{ inputs.end_frame }} --output=../../preview_frames
+      - name: Encode preview MP4
+        run: |
+          ffmpeg -y -framerate 60 -start_number ${{ inputs.start_frame }} -i preview_frames/%06d.png -c:v libx264 -pix_fmt yuv420p -crf 20 preview.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sabnam-preview-${{ inputs.start_frame }}-${{ inputs.end_frame }}
+          path: |
+            preview.mp4
+            preview_frames/
