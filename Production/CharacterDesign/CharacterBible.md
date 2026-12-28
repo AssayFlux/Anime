@@ -6,7 +6,7 @@
 **Age:** 24  
 **Origin:** Bengali woman from West Bengal, India  
 **Approximate height:** 160 cm  
-**Visual reference:** `References/Sabnam-Character-Sheet.png` (visually inspected; see References/VISUAL_REFERENCE_AUDIT.md)
+**Visual reference:** `References/Sabnam-Model-Sheet.png` (visually inspected; see References/VISUAL_REFERENCE_AUDIT.md)
 
 ## Canonical reusable asset pool
 
