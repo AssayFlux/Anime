@@ -1,6 +1,0 @@
-{
-  "request": "Generate the first reference-led high-detail artwork pass for Sabnam.",
-  "model": "black-forest-labs/flux-kontext-pro",
-  "human_review_required": true,
-  "do_not_start_final_render": true
-}
