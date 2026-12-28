@@ -76,7 +76,8 @@ The soundtrack should feel gentle, warm, human and quietly hopeful. It must neve
 | Moonlit awakening and water | A few isolated piano notes, quiet night ambience and restrained water/glass sounds. |
 | Saree and balcony | Bring back the main motif with a little more warmth. Include subtle night air and distant city ambience. |
 | Drawing and countdown | Keep the music intimate; pencil-on-paper and phone handling are delicate foreground details. |
-| Midnight and fireworks | A small, tender harmonic lift. Fireworks should sound distant and soft, with no harsh explosions. Resolve gently under the title and final reflective line. |
+| Midnight email notification | At the instant the clock changes to 12:00 AM, add one delicate, warm two-note email chime—short, soft and clearly audible, never a loud generic alert. Let the music dip slightly so the notification feels intimate. Keep phone handling foley subtle. |
+| Midnight and fireworks | A small, tender harmonic lift. Fireworks should sound distant and soft, with no harsh explosions. The email arrives immediately after midnight; allow a brief musical breath while Sabnam reads it, then let the gentle motif bloom as she smiles and watches the fireworks. Resolve gently under the title and final reflective line. |
 
 The score should be continuous in emotional flow, with gentle transitions rather than hard scene-like music cuts. Mix the music below meaningful foley and ambience. Keep headroom; avoid clipping and excessive loudness. Deliver a 48 kHz, 24-bit stereo WAV master alongside the final video.
 
@@ -192,7 +193,7 @@ Replace placeholders with final artwork. Animate character actions, expressions,
 **Gate:** Review each passage for character consistency, believable contact, readable staging and continuity.
 
 ### Stage 5 — Sound production
-Create the original gentle score, ambience and foley. Align musical transitions and effects to the established actions and midnight transition.
+Create the original gentle score, ambience and foley. Add one subtle, original two-note email notification at the midnight email beat. Align musical transitions and effects to the established actions and midnight transition.
 
 **Gate:** Review the full film with sound at normal listening volume; music remains subtle and every important small sound remains clear.
 
