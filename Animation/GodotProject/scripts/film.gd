@@ -42,6 +42,7 @@ func _ready() -> void:
         if arg.begins_with("--render-start="):
             render_mode = true
     if render_mode:
+        set_process(false)
         call_deferred("_render_cli_range")
     else:
         set_process(true)
@@ -164,7 +165,8 @@ func _draw_blocking_character(pos: Vector2, night: bool, t: float) -> void:
     if t < 14.0:
         draw_rect(Rect2(cx - 66, head_y + 105, 132, 220), Color("#ffffff"))
         draw_rect(Rect2(cx - 66, head_y + 105, 132, 12), Color("#9e3038"))
-    if night:
+    # Accessories appear only after duty: staff-room preparation is complete at 22s.
+    if t >= 22.0:
         draw_circle(Vector2(cx + 92, head_y + 65), 6, Color("#a52f3b"))
         draw_arc(Vector2(cx + 85, head_y + 105), 13, 0, TAU, 24, Color("#e4bd69"), 4)
 
