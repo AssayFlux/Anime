@@ -72,3 +72,8 @@ A successful browser export is not equivalent to finished anime artwork. Do not 
 ## Documentation synchronization completed
 
 The canonical story, film specification, browser studio README, character bible, identity data, consistency rules, palette/proportions notes, animation/expression library headings, reference manifest and reference-folder README have been checked against the five-minute single-master plan. Missing legacy reference paths have been removed from the active character-reference documentation. The repository root README now contains a video embed pointed at the stable GitHub Pages WebM path; the workflow publishes that path after a successful Chromium render.
+
+
+## Character & thing pool update
+
+A canonical reusable asset registry now lives at `Production/AssetPool/asset-pool.json`, with a human-readable guide at `Production/AssetPool/ASSET_POOL.md`. It assigns stable IDs to Sabnam, costume states, recurring props, environments and effects. Three of the six visual references were inspected: the character sheet, hospital corridor and balcony night environment. The remaining three are explicitly marked pending. The GitHub Actions workflow now validates the asset-pool JSON and confirms all referenced image paths exist before attempting a render.
