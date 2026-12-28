@@ -1,20 +1,29 @@
-# AF_CHARACTER_001 — First Visual Concept
+# AF_CHARACTER_001 — Visual Reference Package
 
-Open **AF_CHARACTER_001_Concept.svg** in a browser or any vector editor to view the character concept.
+## Primary uploaded reference
 
-This is an editable, hand-authored SVG concept sheet based on the written identity specification. It is intentionally a first-pass visual interpretation, not a photograph-derived likeness: the source photograph has not been supplied in this workspace, so facial identity, exact complexion and proportions still require comparison and user approval.
+**File:** `file_000000002edc9211b4126dd4381d0375.png`  
+**Repository path:** `Production/CharacterDesign/References/file_000000002edc9211b4126dd4381d0375.png`  
+**GitHub:** [Open uploaded PNG](./file_000000002edc9211b4126dd4381d0375.png)
 
-## Included in this preview
+This user-supplied image is an illustrated anime character reference sheet, not a photographic portrait. It contains front, side and rear full-body views, multiple facial expressions, hairstyle examples, and the white saree/red blouse costume. Use it as the current visual design reference for silhouette, hair mass, costume, draping, palette direction and overall anime rendering language.
 
-- Full-body Bengali saree concept
-- Face close-up and identity anchors
-- Transparent rounded glasses, red bindi and dangling earrings
-- Long jet-black hair
-- White saree with red border and matching blouse
-- Descriptive costume palette
+## Identity hierarchy and discrepancy note
 
-## Next approval step
+The latest user-authored permanent prompt remains authoritative for identity-critical features. In particular, the large rounded transparent-frame eyeglasses are mandatory in every applicable depiction. The uploaded sheet omits glasses in several panels and includes them in only one expression panel; this is a reference-sheet inconsistency, not permission to remove them. Do not reproduce headphones from one panel as a permanent character accessory.
 
-Compare this concept with the source photograph and provide corrections. Once approved, use the corrected model sheet as the canonical reference for the remaining turnarounds, expression sheets and animation rig.
+The written specification also controls the exact complexion description, face details and body proportions. Where the reference sheet's side text or individual panels differ, follow the current written identity prompt.
 
-**Do not treat this first preview as a final approved model.**
+## Existing editable concept
+
+Open **AF_CHARACTER_001_Concept.svg** in a browser or vector editor. It is a hand-authored first-pass vector concept. It is not a traced or pixel-matched copy of the uploaded PNG and should be refined against the uploaded reference before approval.
+
+## Next production steps
+
+1. Build a consistent master turnaround with glasses present in front, three-quarter and side views.
+2. Derive a clean expression sheet with the glasses, bindi and earrings locked.
+3. Create hair, glasses and saree detail sheets.
+4. Prepare a separated-layer rigging reference.
+5. Request user approval before marking the model sheet, palette or proportions as final.
+
+**Approval status:** visual reference received; final model approval pending.
