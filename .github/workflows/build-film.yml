@@ -76,7 +76,7 @@ jobs:
         run: |
           mkdir -p site
           VIDEO_FILE="$(basename dist/*)"
-          cp "dist/$VIDEO_FILE" "site/$VIDEO_FILE"
+          cp "dist/$VIDEO_FILE" "site/Sabnam-Latest.webm"
           cat > site/index.html <<EOF
           <!doctype html>
           <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -84,8 +84,8 @@ jobs:
           <style>body{margin:0;padding:32px;background:#0c111b;color:#f4f0e9;font:16px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto}video{display:block;width:100%;height:auto;background:#000;border-radius:12px}a{color:#e8c58e}</style>
           </head><body><main><h1>The Queen of Her Own Quiet Little World</h1>
           <p>One continuous five-minute film · latest successful workflow build</p>
-          <video controls playsinline preload="metadata"><source src="./$VIDEO_FILE">Your browser does not support HTML video.</video>
-          <p><a href="./$VIDEO_FILE" download>Download the master video ($VIDEO_FILE)</a></p>
+          <video controls playsinline preload="metadata"><source src="./Sabnam-Latest.webm">Your browser does not support HTML video.</video>
+          <p><a href="./Sabnam-Latest.webm" download>Download the master video (Sabnam-Latest.webm)</a></p>
           </main></body></html>
           EOF
       - name: Configure GitHub Pages
