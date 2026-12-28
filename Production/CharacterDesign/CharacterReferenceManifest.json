@@ -1,5 +1,5 @@
 {
-  "character_id": "AF_CHARACTER_001",
+  "character_id": "SABNAM",
   "manifest_version": "1.1.0",
   "status": "visual_reference_received_model_approval_pending",
   "canonical_documents": [
@@ -36,7 +36,7 @@
       "status": "received"
     },
     "editable_first_pass_concept": {
-      "path": "Production/CharacterDesign/References/AF_CHARACTER_001_Concept.svg",
+      "path": "Production/CharacterDesign/References/Sabnam_Concept.svg",
       "status": "draft_needs_refinement_against_uploaded_reference"
     },
     "front_portrait": {
@@ -87,7 +87,7 @@
     "proportions_approved": false,
     "user_approval_recorded": false
   },
-  "continuity_policy": "All shots and assets must use AF_CHARACTER_001 and follow CharacterConsistencyRules.md. The uploaded illustration is the current visual guide; the latest written prompt controls mandatory identity features. No visual asset is approved solely because a reference file exists.",
+  "continuity_policy": "All shots and assets must use Sabnam and follow CharacterConsistencyRules.md. The uploaded illustration is the current visual guide; the latest written prompt controls mandatory identity features. No visual asset is approved solely because a reference file exists.",
   "display_name": "Sabnam",
   "character_display_name": "Sabnam"
 }
