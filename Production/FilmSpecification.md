@@ -7,9 +7,9 @@
 | Working title | The Queen of Her Own Quiet Little World |
 | Protagonist | Sabnam |
 | Character ID | SABNAM |
-| Runtime | 2 minutes 30 seconds (150 seconds) |
+| Runtime | 3 minutes 30 seconds (210 seconds) |
 | Frame rate | 60 FPS |
-| Total frames | 9,000 |
+| Total frames | 12,600 |
 | Resolution | 1920 × 1080 |
 | Story structure | One continuous story |
 | Setting | West Bengal, India |
@@ -23,7 +23,7 @@ The sole canonical story and its detailed production treatment are documented in
 
 The document now includes:
 - The complete canonical narrative with the staff-room watch-removal action and the separate New Year's Eve balcony dressing sequence.
-- A 20-part continuous 150-second camera and lighting pass, with frame ranges.
+- A 20-part continuous 210-second camera and lighting pass, with frame ranges.
 - Lens-equivalent choices, camera height, movement, composition and focus guidance.
 - A colour script with palette references for hospital, sunset, home, bedroom, balcony and fireworks.
 - The midnight email beat: immediately after 12:00 AM, a readable new email from **founder@assayflux.com**, subject **“Happy New Year, Sabnam!”**, body: “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
@@ -35,7 +35,7 @@ The timed units are coverage/timing beats, not scenes. Do not divide the film in
 
 ## Locked technical constraints
 
-- Exactly 150 seconds at 60 FPS: 9,000 frames, indexed 0–8,999.
+- Exactly 210 seconds at 60 FPS: 9,000 frames, indexed 0–12,599.
 - Final master resolution: 1920 × 1080.
 - Preserve the canonical progression from afternoon to sunset, evening, night and midnight.
 - Weather continuity: West Bengal winter, approximately 16°C from evening through night; clear, crisp air and a gentle breeze, never severe cold.
@@ -43,7 +43,7 @@ The timed units are coverage/timing beats, not scenes. Do not divide the film in
 - Use motivated camera movement, controlled parallax and continuous narrative flow.
 - Maintain Sabnam's character identity and all wardrobe/prop continuity.
 - Preserve the founder's email address, subject and exact approved message across story, shot, UI and sound documents.
-- Any future timing revision must still total exactly 9,000 frames.
+- Any future timing revision must still total exactly 12,600 frames.
 
 ## Critical wardrobe and accessory continuity
 
