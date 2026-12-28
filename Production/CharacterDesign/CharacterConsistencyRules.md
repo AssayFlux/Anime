@@ -1,4 +1,4 @@
-# Sabnam — AF_CHARACTER_001 — Character Consistency Rules
+# Sabnam — Sabnam — Character Consistency Rules
 
 ## Authority order
 
