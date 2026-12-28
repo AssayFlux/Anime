@@ -135,7 +135,7 @@ Generated frames, caches and large intermediate renders should normally be workf
 
 Checks should include:
 1. JSON syntax and film-specification values.
-2. Exactly 150 seconds, 60 FPS, 1920×1080 and 9,000 frames.
+2. Exactly 210 seconds, 60 FPS, 1920×1080 and 12,600 frames.
 3. Story/character continuity files exist.
 4. No missing referenced source assets.
 5. Godot project imports and opens in headless validation mode.
@@ -186,7 +186,7 @@ Prepare Sabnam's approved reusable character assembly, expressions, outfit varia
 ### Stage 3 — Animatic and camera blocking
 Build the entire 210-second timeline with temporary artwork. Implement the 20 existing timed coverage beats as continuous camera/timing coverage, not separate scenes. Verify every action fits the established timing.
 
-**Gate:** The complete film plays from frame 0 to 8,999 with no timing gaps or story changes.
+**Gate:** The complete film plays from frame 0 to 12,599 with no timing gaps or story changes.
 
 ### Stage 4 — Animation and lighting
 Replace placeholders with final artwork. Animate character actions, expressions, hands, hair, fabric and props. Add parallax, camera movement, lighting and compositing in controlled passes.
@@ -201,7 +201,7 @@ Create the original gentle score, ambience and foley. Add one subtle, original t
 ### Stage 6 — Final render and delivery
 Render validated chunks, assemble them, mix the audio and run automated verification. Keep the editable project and source assets alongside the delivery master.
 
-**Gate:** Confirm exactly 9,000 frames at 60 FPS, 1920×1080, 150 seconds, complete stereo audio and no missing/corrupt frames.
+**Gate:** Confirm exactly 12,600 frames at 60 FPS, 1920×1080, 210 seconds, complete stereo audio and no missing/corrupt frames.
 
 ## 7. Final deliverables
 
