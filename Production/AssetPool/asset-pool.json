@@ -22,7 +22,7 @@
   "references": [
     {
       "id": "REF-SABNAM-SHEET-001",
-      "path": "Production/CharacterDesign/References/Sabnam-Character-Sheet.png",
+      "path": "Production/CharacterDesign/References/Sabnam-Model-Sheet.png",
       "type": "character model and expression sheet",
       "visual_review": "inspected",
       "observations": [
@@ -46,7 +46,7 @@
     },
     {
       "id": "REF-ENV-HOSPITAL-CORRIDOR-001",
-      "path": "Production/CharacterDesign/References/Images-2.jpg",
+      "path": "Production/CharacterDesign/References/Hospital-Corridor.jpg",
       "type": "hospital corridor environment",
       "visual_review": "inspected",
       "observations": [
@@ -64,7 +64,7 @@
     },
     {
       "id": "REF-ENV-BALCONY-NIGHT-001",
-      "path": "Production/CharacterDesign/References/Images-3.jpg",
+      "path": "Production/CharacterDesign/References/Balcony-Night.jpg",
       "type": "balcony night environment",
       "visual_review": "inspected",
       "observations": [
@@ -87,22 +87,25 @@
   ],
   "pending_references": [
     {
-      "path": "Production/CharacterDesign/References/Images.jpg",
+      "path": "Production/CharacterDesign/References/Sunset-Homecoming.jpg",
       "type": "image asset",
-      "visual_review": "pending",
-      "reason": "Binary preview exceeds current inspection transfer limit; do not infer content from filename."
+      "visual_review": "user_identified_role",
+      "role": "sunset during Sabnam’s journey home",
+      "reason": "Role assigned by the user; visual details remain subject to direct reference review."
     },
     {
-      "path": "Production/CharacterDesign/References/Images-3.png",
+      "path": "Production/CharacterDesign/References/Sabnam-Bedroom.png",
       "type": "image asset",
-      "visual_review": "pending",
-      "reason": "Binary preview exceeds current inspection transfer limit; do not infer content from filename."
+      "visual_review": "user_identified_role",
+      "role": "sunset during Sabnam’s journey home",
+      "reason": "Role assigned by the user; visual details remain subject to direct reference review."
     },
     {
-      "path": "Production/CharacterDesign/References/Images-4.png",
+      "path": "Production/CharacterDesign/References/Dining-Kitchen.png",
       "type": "image asset",
-      "visual_review": "pending",
-      "reason": "Binary preview exceeds current inspection transfer limit; do not infer content from filename."
+      "visual_review": "user_identified_role",
+      "role": "sunset during Sabnam’s journey home",
+      "reason": "Role assigned by the user; visual details remain subject to direct reference review."
     }
   ],
   "characters": [
