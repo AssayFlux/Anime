@@ -2,11 +2,11 @@
 
 ## Goal
 
-Replace the current procedural Godot blockout with a genuine illustrated 2D anime short. The existing 150-second timeline is a timing prototype, not a final visual style. A final render must never be labelled finished while it still uses the geometric stand-in character or placeholder environments.
+Replace the current procedural Godot blockout with a genuine illustrated 2D anime short. The existing 210-second timeline is a timing prototype, not a final visual style. A final render must never be labelled finished while it still uses the geometric stand-in character or placeholder environments.
 
 ## Delivery lock
 
-- 1920×1080, 60 FPS, 9,000 frames, 150 seconds.
+- 1920×1080, 60 FPS, 12,600 frames, 210 seconds.
 - Japanese 2D feature-film visual language: delicate controlled linework, painted environments, expressive but restrained facial acting, carefully observed hands, layered hair, detailed saree folds and motivated cinematic lighting.
 - Preserve the approved Sabnam reference and character bible. Do not redesign her identity.
 - All source artwork remains editable in Krita (.kra); Godot consumes exported transparent PNG layers and painted backgrounds.
