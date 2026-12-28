@@ -29,6 +29,8 @@ def main() -> None:
     t = np.arange(total, dtype=np.float64) / RATE
     for bar, chord in enumerate(CHORDS * 5):
         start = bar * 8.0
+        if start >= DURATION:
+            break
         end = min(DURATION, start + 8.0)
         i0, i1 = int(start * RATE), int(end * RATE)
         local_t = t[i0:i1] - start
