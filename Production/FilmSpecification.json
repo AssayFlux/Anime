@@ -4,13 +4,13 @@
     "display_name": "Sabnam",
     "character_id": "SABNAM"
   },
-  "runtime_seconds": 150,
-  "runtime_timecode": "00:02:30",
+  "runtime_seconds": 210,
+  "runtime_timecode": "00:03:30",
   "frame_rate_fps": 60,
-  "total_frames": 9000,
+  "total_frames": 12600,
   "frame_range_inclusive": {
     "start": 0,
-    "end": 8999
+    "end": 12599
   },
   "resolution": {
     "width": 1920,
@@ -29,8 +29,9 @@
     "lighting_diagrams": true,
     "wardrobe_and_prop_continuity": true,
     "animation_quality_bar": true,
-    "timed_pass_total_seconds": 150,
-    "accessory_continuity": true
+    "timed_pass_total_seconds": 210,
+    "accessory_continuity": true,
+    "pacing_note": "Expanded pacing preserves all canonical events, gives the home and preparation passages more breathing room, and reserves a longer readable midnight email/fireworks ending."
   },
   "animation_pipeline": {
     "editable_2d_animation": true,
@@ -84,7 +85,7 @@
     "nursing_to_balcony_costume_change": "The balcony saree is light-maroon silk with intricate design; its blouse has a different, distinct design from the matching red duty blouse. Do not reuse the white-and-red nursing saree for the balcony."
   },
   "supersession_rule": "This canonical main story supersedes all previous story treatments. One continuous narrative; no nine-scene structure.",
-  "timeline_constraints": "Exactly 9000 frames, 0 through 8999 inclusive.",
+  "timeline_constraints": "Exactly 12600 frames, 0 through 12599 inclusive.",
   "weather": {
     "season": "Winter",
     "location": "West Bengal, India",
