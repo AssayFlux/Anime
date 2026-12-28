@@ -3,7 +3,7 @@
   "status": "permanent_identity_specification_visual_reference_received",
   "source_of_truth": {
     "type": "user_written_permanent_prompt_plus_uploaded_illustrated_reference_sheet",
-    "visual_reference_path": "Production/CharacterDesign/References/Sabnam-Character-Sheet.png",
+    "visual_reference_path": "Production/CharacterDesign/References/Sabnam-Model-Sheet.png",
     "visual_reference_available_in_repository": true,
     "rule": "Use the uploaded anime reference sheet for visual design guidance. The latest written permanent prompt controls mandatory identity features and overrides inconsistent panels.",
     "character_display_name": "Sabnam"
