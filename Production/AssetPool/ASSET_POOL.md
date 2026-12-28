@@ -95,3 +95,14 @@ The balcony blouse must not resemble or reuse the red nursing blouse. No bindi, 
 ## Approval state
 
 The character sheet and two environment references have been visually inspected. Three reference images remain pending visual inspection. The canonical model, palette, proportions, costume sheets and reusable rig still require production and user approval. This pool is a continuity contract, not a claim that every listed asset has already been drawn or rigged.
+
+
+## Runtime integration and per-scene lookup
+
+The canonical JSON is compiled into `Animation/HybridWeb/asset-pool.js` by `scripts/build-asset-pool-js.mjs`. The browser film loads this registry before `film.js`; each timeline scene resolves its costume, environment, props and applicable reference IDs through `SABNAM_ASSET_POOL.getShotAssets(sceneKey)`. Extend `shot_asset_map` when adding a new scene category. Do not create a shot-specific duplicate of a pooled asset.
+
+GitHub Actions runs `scripts/validate-asset-pool.mjs` before rendering. It checks that all six reference files exist, every file is tracked as inspected or pending, and all scene mappings point to valid asset IDs. It does not falsely convert pending visual reviews into approvals.
+
+### Reference review status
+
+Three source images have documented visual inspections: the Sabnam character sheet, the hospital corridor reference and the balcony-night reference. Three remain pending: `Images.jpg`, `Images-3.png` and `Images-4.png`. These pending files must be opened before assigning them a visual role or approving an asset derived from them.
