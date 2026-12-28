@@ -38,13 +38,19 @@
       "reference_sheet_correction_required": "Some uploaded panels omit glasses; all derivative model views must include them."
     },
     "bindi": {
-      "required": true,
+      "required_for_balcony": true,
+      "scene_specific": true,
       "colour": "red",
-      "size": "small"
+      "size": "small",
+      "appearance_window": "Balcony preparation through the final frame",
+      "absence_rule": "Absent during duty, departure, sunset, home, meal, sleep and waking before balcony preparation."
     },
     "earrings": {
-      "required": true,
-      "style": "delicate traditional dangling earrings"
+      "required_for_balcony": true,
+      "scene_specific": true,
+      "style": "traditional jhumka earrings",
+      "appearance_window": "Balcony preparation through the final frame",
+      "absence_rule": "No earrings during duty, departure, sunset, home, meal, sleep or waking before balcony preparation."
     },
     "hair": {
       "colour": "jet black",
@@ -103,11 +109,17 @@
     "never change face, eye shape, nose, lips or complexion",
     "never change hairline, hair colour, length or fundamental texture",
     "never change natural body proportions or apparent adult age",
-    "always retain small red bindi and characteristic dangling earrings",
+    "Wear the small red bindi and traditional jhumka earrings only from balcony preparation through the ending; they are absent earlier.",
     "no excessive makeup",
     "no fantasy-princess or fashion-model redesign",
     "headphones are not a canonical accessory",
     "expressions, poses, lighting and environment may vary without changing identity"
   ],
-  "display_name": "Sabnam"
+  "display_name": "Sabnam",
+  "costume_states": {
+    "duty": "White Bengali saree with red patterned border, matching red blouse, white nursing apron, small ladies' watch, transparent glasses and bangles; no bindi, earrings or necklace.",
+    "staff_room": "Apron folded and watch placed in handbag; bangles remain; no bindi, earrings or necklace.",
+    "home_sleep": "Modest home clothes, bangles and glasses except during washing/sleep; no bindi, earrings or necklace.",
+    "balcony": "Light-maroon silk saree with intricate pattern and distinct blouse, jhumka earrings, thin heart-locket chain, small red bindi, glasses and bangles."
+  }
 }
