@@ -49,7 +49,7 @@ const S=[
 ["12:00 AM — 1 January 2027; fireworks bloom",6,"midnight"],
 ["A new message from founder@assayflux.com",6,"phone"],
 ["She reads her New Year wish and smiles",6,"email"],
-["Fireworks shimmer in her glasses; the story fades",6,"title"]
+["Fireworks shimmer in her glasses; the story fades",6,"balcony"]
 ];
 let starts=[],sum=0;S.forEach(s=>{starts.push(sum);sum+=s[1]*FPS});if(sum!==18000)throw Error("Timeline must total 300 seconds (05:00)");
 const C=document.querySelector("#stage"),X=C.getContext("2d"),$=id=>document.getElementById(id);let idx=0,playing=false,raf=0;
@@ -89,7 +89,7 @@ if(t>.12){rect(570,650,780,90,16,"rgba(245,239,229,.94)");txt("New email · foun
 }
 if(k==="email"){rect(520,180,880,700,24,"#f3eee7");txt("New message",590,250,35,"#4c5362","left","Arial");txt("From: founder@assayflux.com",590,330,28,"#273448","left","Arial");txt("Subject: Happy New Year, Sabnam!",590,390,28,"#273448","left","Arial");txt("Sabnam, Happy New Year!",590,500,32,"#28374a","left","Arial");txt("May this year bring you happiness,",590,560,27,"#28374a","left","Arial");txt("courage, and beautiful growth.",590,610,27,"#28374a","left","Arial");txt("Wishing you a wonderful year ahead.",590,660,27,"#28374a","left","Arial")}
 if(k==="drawing"){rect(1260,610,370,230,8,"#e8d7bb");X.strokeStyle="#514d57";X.lineWidth=6;X.beginPath();X.arc(1445,725,65,Math.PI*.55,Math.PI*1.48);X.stroke()}
-if(k==="title"){X.fillStyle="rgba(5,9,18,.48)";X.fillRect(0,0,W,H);txt("THE QUEEN OF HER OWN QUIET LITTLE WORLD",960,390,66,"#f6dfc1","center");txt("HAPPY NEW YEAR 2027",960,490,43,"#e8b7b6","center");txt("Some people don't need to conquer the world to be extraordinary.",960,650,27,"#f2e7da","center");txt("They only need to make their little corner of it beautiful.",960,695,27,"#f2e7da","center")}}
+if(k==="title"){for(let i=0;i<42;i++){X.fillStyle=i%2?"rgba(242,182,168,.82)":"rgba(245,213,140,.82)";X.beginPath();X.arc((i*173+70)%W,(i*97+35)%590,4+i%6,0,7);X.fill()}X.fillStyle="rgba(5,9,18,.48)";X.fillRect(0,0,W,H);txt("THE QUEEN OF HER OWN QUIET LITTLE WORLD",960,390,66,"#f6dfc1","center");txt("HAPPY NEW YEAR 2027",960,490,43,"#e8b7b6","center");txt("Some people don't need to conquer the world to be extraordinary.",960,650,27,"#f2e7da","center");txt("They only need to make their little corner of it beautiful.",960,695,27,"#f2e7da","center")}}
 
 const TOTAL_FRAMES=18000,SHOT_FRAMES=360;
 let frameCursor=0,lastUiShot=-1,exporting=false;
@@ -100,7 +100,7 @@ function drawFrame(globalFrame){
   const localFrame=frame-starts[idx],shot=S[idx],t=localFrame/SHOT_FRAMES;
   bg(shot[2]);
   if(!["sky","phone","midnight","email","title"].includes(shot[2]))girl(shot[2],t);
-  overlay(shot[2],t);
+  if(idx===49)overlay("title",t);else overlay(shot[2],t);
   X.fillStyle="rgba(8,12,20,.55)";X.fillRect(55,925,950,90);
   txt("SHOT "+String(idx+1).padStart(2,"0")+" / 50 · "+shot[0],85,982,32,"#f5e8d8","left","Arial");
   frameCursor=frame;
