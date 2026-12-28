@@ -35,7 +35,7 @@ The timed units are coverage/timing beats, not scenes. Do not divide the film in
 
 ## Locked technical constraints
 
-- Exactly 210 seconds at 60 FPS: 9,000 frames, indexed 0–12,599.
+- Exactly 210 seconds at 60 FPS: 12,600 frames, indexed 0–12,599.
 - Final master resolution: 1920 × 1080.
 - Preserve the canonical progression from afternoon to sunset, evening, night and midnight.
 - Weather continuity: West Bengal winter, approximately 16°C from evening through night; clear, crisp air and a gentle breeze, never severe cold.
