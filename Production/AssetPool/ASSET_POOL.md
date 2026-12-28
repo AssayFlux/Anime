@@ -10,14 +10,16 @@ Before creating or rendering an asset, look up its ID here and open its listed r
 
 ## Reference audit
 
-| Reference | What was actually inspected | Usage / correction |
+| Reference | Canonical role / inspected details | Usage / correction |
 |---|---|---|
-| `Sabnam-Character-Sheet.png` | Front, side and rear full-body views; expression portraits; hairstyle; one glasses-wearing drawing panel; white saree/red border/red blouse. | Canonical visual guide for Sabnam. Some panels omit glasses; written rule requires them except face-washing and sleep. Floral hair ornament is not automatically a permanent accessory. |
-| `Images-2.jpg` | Long cream-and-sage hospital corridor, wood handrails, windows, chairs, plants, glass doors and warm daylight. | Hospital corridor/environment reference. |
-| `Images-3.jpg` | Balcony with sofa, wooden table, lantern, plants, railing, rooftops and cool night sky. | Balcony layout and lighting reference. The shown moon is full; replace it with the story's half-illuminated moon. |
-| `Images.jpg` | Pending visual inspection. | Do not infer content. |
-| `Images-3.png` | Pending visual inspection. | Do not infer content. |
-| `Images-4.png` | Pending visual inspection. | Do not infer content. |
+| `Sabnam-Model-Sheet.png` | Character sheet: front, side and rear views; expressions; hairstyle; duty sari. | Canonical character guide; written rules require glasses except washing/sleep. |
+| `Hospital-Corridor.jpg` | Hospital corridor; cream/sage walls, handrails, windows, chairs, plants and glass doors. | Hospital corridor environment. |
+| `Balcony-Night.jpg` | Balcony with sofa, wooden table, lantern, plants, railing, rooftops and night sky. | Balcony layout; replace pictured full moon with story's half-illuminated moon. |
+| `Sunset-Homecoming.jpg` | User-identified sunset during Sabnam's journey home. | Journey-home exterior / sunset passage. |
+| `Dining-Kitchen.png` | User-identified dining area attached to the kitchen. | Sabnam eats seated at the dining table; keep dining and kitchen connected. |
+| `Sabnam-Bedroom.png` | User-identified simple Indian-style bedroom. | Bedroom environment; preserve modest domestic character. |
+
+The last three roles are user-confirmed. Their filenames and roles are now canonical; direct visual-detail QA is still required before inventing precise furniture, colours or layout.
 
 ## Character pool
 
