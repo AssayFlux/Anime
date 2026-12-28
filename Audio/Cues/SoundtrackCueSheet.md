@@ -33,8 +33,8 @@ No vocals, heavy drums, trailer hits or borrowed/copyrighted melodies. Music rem
 | 03:36–04:24 | Balcony and moon drawing: door, night breeze, leaves, book pages, pencil strokes and warm lamp ambience. |
 | 04:24–04:30 | Phone shows 11:59 PM, 31 December 2026; music becomes intimate and expectant. |
 | 04:30–04:36 | Final seconds: 11:59:57, :58, :59; gently suspend the harmony. |
-| 04:36–04:42 | 12:00 AM, 1 January 2027; fireworks begin softly in the distance. |
-| 04:42–04:48 | Immediately show the new email from founder@assayflux.com; one original two-note chime. |
+| 04:36–04:42 | 12:00 AM, 1 January 2027; fireworks begin and the email notification arrives immediately with one soft two-note chime. |
+| 04:42–04:48 | Hold on the incoming-email notification from founder@assayflux.com; Sabnam opens it. Do not play a second chime. |
 | 04:48–04:54 | Sabnam reads the message; lower the music slightly, then let a tender motif bloom with her smile. |
 | 04:54–05:00 | Fireworks shimmer in her glasses; title, New Year greeting and final line resolve into a gentle fade. |
 
