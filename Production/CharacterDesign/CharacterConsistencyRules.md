@@ -2,13 +2,13 @@
 
 ## Authority order
 
-1. User-provided real photograph (visual identity source).
-2. User's latest permanent character prompt (written specification).
-3. Approved character model sheet and reference package.
+1. Latest user-written permanent character prompt (mandatory identity constraints).
+2. User-supplied illustrated visual reference: `References/file_000000002edc9211b4126dd4381d0375.png`.
+3. Approved production model sheet derived from the written prompt and visual reference.
 4. Scene-specific pose, lighting and costume instructions.
 5. Individual generated or animated frames.
 
-A lower-level asset must never override a higher-level identity source.
+The uploaded image is an illustrated anime reference sheet, not a real photograph. It guides the visual design, but the written master prompt overrides any inconsistent panel. A lower-level asset must never override a higher-level identity source.
 
 ## Identity lock — non-negotiable
 
@@ -21,6 +21,11 @@ A lower-level asset must never override a higher-level identity source.
 - Small red bindi.
 - Delicate traditional dangling earrings.
 - Same natural adult body proportions and approximate 160 cm stature.
+- No headphones as a permanent character accessory.
+
+## Reference-sheet reconciliation
+
+The uploaded PNG provides front, side and rear full-body views, expressions, hair styling examples and the white saree/red blouse design. Several panels omit the required transparent eyeglasses, while one panel includes them. This inconsistency must be corrected in all derivative assets: glasses are always present. Headphones appearing in a panel are not part of the character's canonical design.
 
 ## Allowed variation
 
@@ -40,6 +45,7 @@ A lower-level asset must never override a higher-level identity source.
 - Removing the bindi or characteristic earrings.
 - Exaggerating body proportions.
 - Excessive makeup, fantasy-princess styling or fashion-model redesign.
+- Adding headphones as a signature accessory.
 - Inconsistent saree border, blouse or draping between adjacent shots without a continuity reason.
 
 ## Review checklist
@@ -57,4 +63,4 @@ For every new reference, scene keyframe or rendered shot, verify:
 
 ## Approval state
 
-No visual reference sheets are marked approved until the real photograph is available for direct comparison and the user approves the resulting design. If a mismatch is found, correct the model or frame; do not redefine the identity to fit the mismatch.
+The visual reference has been received, but the final model sheet, palette and proportions are not yet marked approved. If a mismatch is found, correct the model or frame; do not redefine the identity to fit the mismatch.
