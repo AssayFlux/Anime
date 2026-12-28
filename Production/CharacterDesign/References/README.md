@@ -2,20 +2,20 @@
 
 ## Current inventory
 
-| New filename | Original file | Verified visual content |
+| Filename | Original file | Canonical role |
 |---|---|---|
-| [Sabnam-Model-Sheet.png](Sabnam-Model-Sheet.png) | Sabnam-Character-Sheet.png | Sabnam front/side/rear full-body views, expression portraits, hairstyle and duty sari; some panels omit glasses |
-| [Hospital-Corridor.jpg](Hospital-Corridor.jpg) | Images-2.jpg | Hospital corridor with cream/sage walls, wood handrails, windows, waiting chairs, plants and far glass doors |
-| [Balcony-Night.jpg](Balcony-Night.jpg) | Images-3.jpg | Balcony night environment with sofa, side table, lantern, plants, railing, rooftops and warm window lights; pictured full moon conflicts with story |
-| Images.jpg | unchanged | Pending visual inspection |
-| Images-3.png | unchanged | Pending visual inspection |
-| Images-4.png | unchanged | Pending visual inspection |
+| [Sabnam-Model-Sheet.png](Sabnam-Model-Sheet.png) | Sabnam-Character-Sheet.png | Sabnam character model, expressions, hair and duty sari |
+| [Hospital-Corridor.jpg](Hospital-Corridor.jpg) | Images-2.jpg | Hospital corridor |
+| [Balcony-Night.jpg](Balcony-Night.jpg) | Images-3.jpg | Balcony at night |
+| [Sunset-Homecoming.jpg](Sunset-Homecoming.jpg) | Images.jpg | Sunset seen during Sabnam's journey home |
+| [Dining-Kitchen.png](Dining-Kitchen.png) | Images-4.png | Home dining area attached to the kitchen; Sabnam eats at the dining table |
+| [Sabnam-Bedroom.png](Sabnam-Bedroom.png) | Images-3.png | Sabnam's simple Indian-style bedroom |
 
-Only images whose contents have been verified are descriptively renamed. The three pending files keep their original filenames until they are inspected; no guesses are encoded in their names.
+The final three roles above are assigned from the user's identification of each reference. Preserve the image contents; filenames and documentation only classify them.
 
 ## Character authority
 
-The written character specification is authoritative for required identity and continuity. Sabnam's transparent rounded glasses, permanent bangles on both wrists, face/hair identity and scene-specific costume rules must be respected even if a reference panel differs.
+The written character specification is authoritative for identity and continuity. Sabnam's transparent rounded glasses, permanent bangles on both wrists, face/hair identity and scene-specific costume rules must be respected even if a reference panel differs.
 
 ## Reference-first workflow
 
@@ -25,16 +25,17 @@ The written character specification is authoritative for required identity and c
 4. Record which reference IDs were used and note any intentional story-driven deviation.
 5. Never treat a reference panel as approval to violate a written continuity rule.
 
+## Environment continuity notes
+
+- **Sunset-Homecoming.jpg:** use for the journey-home sunset, not the balcony-night sky.
+- **Dining-Kitchen.png:** use for the attached kitchen/dining layout; the eating action takes place at the dining table.
+- **Sabnam-Bedroom.png:** use for the simple Indian bedroom. Do not redesign it as a luxury or western hotel-style room.
+- **Balcony-Night.jpg:** the pictured full moon conflicts with the story; the film must show a half-illuminated moon.
+
 ## Review status
 
-- [x] Visually inspect and name Sabnam's character sheet.
-- [x] Visually inspect and name the hospital corridor reference.
-- [x] Visually inspect and name the balcony-night reference.
-- [ ] Inspect Images.jpg.
-- [ ] Inspect Images-3.png.
-- [ ] Inspect Images-4.png.
+- [x] Assign all six references to user-confirmed or visually inspected roles.
+- [ ] Inspect all six images directly at production resolution.
 - [ ] Approve final model sheet, palette and proportions with the user.
 
-The previous paths `file_000000002edc9211b4126dd4381d0375.png` and `Sabnam_Concept.svg` are not present in the current folder.
-
-**Status:** three of six image contents inspected and descriptively renamed; three remain pending.
+**Status:** all six reference roles are now identified; visual QA and final design approval remain separate tasks.
