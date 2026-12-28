@@ -7,9 +7,9 @@
 | [Sabnam-Model-Sheet.png](Sabnam-Model-Sheet.png) | Sabnam-Character-Sheet.png | Sabnam character model, expressions, hair and duty sari |
 | [Hospital-Corridor.jpg](Hospital-Corridor.jpg) | Images-2.jpg | Hospital corridor |
 | [Balcony-Night.jpg](Balcony-Night.jpg) | Images-3.jpg | Balcony at night |
-| `Images.jpg` | Images.jpg | Sunset seen during Sabnam's journey home |
-| `Images-4.png` | Images-4.png | Home dining area attached to the kitchen; Sabnam eats at the dining table |
-| `Images-3.png` | Images-3.png | Sabnam's simple Indian-style bedroom |
+| [Sunset-Homecoming.jpg](Sunset-Homecoming.jpg) | Images.jpg | Sunset during Sabnam's journey home |
+| [Dining-Kitchen.png](Dining-Kitchen.png) | Images-4.png | Home dining area attached to the kitchen; Sabnam eats at the dining table |
+| [Sabnam-Bedroom.png](Sabnam-Bedroom.png) | Images-3.png | Sabnam's simple Indian-style bedroom |
 
 The final three roles above are assigned from the user's identification of each reference. Preserve the image contents; filenames and documentation only classify them.
 
@@ -27,9 +27,9 @@ The written character specification is authoritative for identity and continuity
 
 ## Environment continuity notes
 
-- **Images.jpg:** use for the journey-home sunset, not the balcony-night sky.
-- **Images-4.png:** use for the attached kitchen/dining layout; the eating action takes place at the dining table.
-- **Images-3.png:** use for the simple Indian bedroom. Do not redesign it as a luxury or western hotel-style room.
+- **Sunset-Homecoming.jpg:** use for the journey-home sunset, not the balcony-night sky.
+- **Dining-Kitchen.png:** use for the attached kitchen/dining layout; the eating action takes place at the dining table.
+- **Sabnam-Bedroom.png:** use for the simple Indian bedroom. Do not redesign it as a luxury or western hotel-style room.
 - **Balcony-Night.jpg:** the pictured full moon conflicts with the story; the film must show a half-illuminated moon.
 
 ## Review status
