@@ -1,4 +1,4 @@
-# Sabnam — Sabnam — Character Animation Library
+# Sabnam — Character Animation Library
 
 ## Global rules
 
