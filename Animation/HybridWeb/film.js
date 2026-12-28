@@ -5,7 +5,6 @@ const S=[
 ["Sabnam checks a patient's blanket",6,"hospital"],
 ["A reassuring, gentle smile",6,"hospital"],
 ["The final chart and a careful hand",6,"hospital"],
-["A colleague's grateful nod",6,"hospital"],
 ["Into the staff room",6,"staff"],
 ["She folds the white apron neatly",6,"staff"],
 ["The small watch goes into her handbag",6,"staff"],
@@ -16,9 +15,7 @@ const S=[
 ["A quiet street glowing at dusk",6,"sunset"],
 ["Her hair moves in the cool breeze",6,"sunset"],
 ["She pauses to photograph the sunset",6,"sunset"],
-["The sky reflected on her phone",6,"sunset"],
 ["A peaceful walk through familiar lanes",6,"sunset"],
-["Warm windows guide her home",6,"sunset"],
 ["Home: a familiar light in the window",6,"home"],
 ["She sets down her handbag",6,"home"],
 ["Changing into comfortable home clothes",6,"home"],
@@ -28,7 +25,6 @@ const S=[
 ["Preparing a simple Bengali meal",6,"kitchen"],
 ["Steam rises from the warm food",6,"kitchen"],
 ["A peaceful dinner in her own company",6,"dining"],
-["A little music while she tidies",6,"dining"],
 ["The bedroom grows quiet",6,"bedroom"],
 ["She places her glasses safely beside the bed",6,"bedroom"],
 ["Bangles glimmer as she settles down",6,"bedroom"],
@@ -36,7 +32,6 @@ const S=[
 ["Night deepens beyond the window",6,"bedroom"],
 ["A gentle awakening",6,"bedroom"],
 ["She sits up and immediately wears her glasses",6,"bedroom"],
-["A sip of water beside the bed",6,"bedroom"],
 ["She smooths her long black hair",6,"mirror"],
 ["The maroon silk saree, ready for the evening",6,"mirror"],
 ["Jhumkas and the little heart locket",6,"mirror"],
@@ -50,7 +45,11 @@ const S=[
 ["She sketches the half moon carefully",6,"drawing"],
 ["The drawing beside the real half moon",6,"drawing"],
 ["11:59 PM — 31 December 2026",6,"phone"],
-["Midnight arrives: fireworks and a new year",6,"midnight"]
+["The final seconds: 11:59:57, :58, :59",6,"midnight"],
+["12:00 AM — 1 January 2027; fireworks bloom",6,"midnight"],
+["A new message from founder@assayflux.com",6,"phone"],
+["She reads her New Year wish and smiles",6,"email"],
+["Fireworks shimmer in her glasses; the story fades",6,"title"]
 ];
 let starts=[],sum=0;S.forEach(s=>{starts.push(sum);sum+=s[1]*FPS});if(sum!==18000)throw Error("Timeline must total 210 seconds");
 const C=document.querySelector("#stage"),X=C.getContext("2d"),$=id=>document.getElementById(id);let idx=0,playing=false,raf=0;
