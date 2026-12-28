@@ -1,4 +1,4 @@
-# Sabnam — Sabnam — Expression Library
+# Sabnam — Expression Library
 
 All expressions must preserve the same facial identity, eye shape, glasses fit, nose, lips, complexion and brow structure. Expressions are subtle and believable; avoid extreme cartoon deformation.
 
