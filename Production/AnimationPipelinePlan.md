@@ -69,7 +69,7 @@ The soundtrack should feel gentle, warm, human and quietly hopeful. It must neve
 | Story passage | Sound treatment |
 |---|---|
 | Hospital afternoon | Music begins very quietly. Soft hospital room tone, distant corridor movement and restrained fabric sounds. |
-| Apron removal and staff room | Keep the score sparse. Let the apron fold, jewellery handling and small movements remain audible. |
+| Apron removal and staff room | Keep the score sparse. Let the apron fold, the small ladies' watch being removed and put into her handbag, and small fabric/bangle movements remain audible. No post-duty earring, necklace or bindi dressing happens here. |
 | Hospital exit and sunset | Introduce a gentle piano phrase and faint outdoor air/birds. Let the sunset breathe. |
 | Journey home and meal | Warm, unobtrusive room tone; quiet footsteps, keys/door, kitchen and table foley. Keep each sound natural and low. |
 | Rest and sleep | Music thins into a soft sustained texture; room tone becomes calm. Avoid an abrupt musical stop. |
@@ -180,7 +180,7 @@ Create the Godot project, frame-driven timeline, render test and folder structur
 ### Stage 2 — Character and environment assets
 Prepare Sabnam's approved reusable character assembly, expressions, outfit variants and essential props. Build layered environments from the existing colour and lighting treatment.
 
-**Gate:** Sabnam remains on-model; glasses and hair stay consistent; duty scenes have no earrings or bindi; the staff-room sequence adds them only after duty.
+**Gate:** Sabnam remains on-model; glasses and hair stay consistent; bangles appear on both wrists throughout; the ladies' watch appears during duty and is removed on reaching the staff room; no jhumkas, necklace or bindi appear until the dedicated balcony getting-ready passage; the balcony outfit is light-maroon silk with intricate design and a distinct blouse.
 
 ### Stage 3 — Animatic and camera blocking
 Build the entire 150-second timeline with temporary artwork. Implement the 20 existing timed coverage beats as continuous camera/timing coverage, not separate scenes. Verify every action fits the established timing.
