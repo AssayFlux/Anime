@@ -1,0 +1,43 @@
+{
+  "character_id": "AF_CHARACTER_001",
+  "units": "normalized_proportions",
+  "height_cm_approx": 160,
+  "design_principles": [
+    "realistic adult anatomy",
+    "naturally slim and graceful build",
+    "balanced head-to-body relationship",
+    "consistent silhouette across camera angles",
+    "no exaggerated anime body proportions"
+  ],
+  "measurement_policy": "Do not fabricate exact body measurements from a text prompt. Establish numeric rig proportions from the approved photograph-based model sheet and record them here only after visual review.",
+  "reference_views_required": [
+    "front_neutral",
+    "three_quarter_neutral",
+    "side_neutral",
+    "full_body_front",
+    "full_body_three_quarter"
+  ],
+  "landmarks_to_lock": [
+    "top_of_head",
+    "chin",
+    "shoulder_line",
+    "bust_line",
+    "waist_line",
+    "hip_line",
+    "elbow",
+    "wrist",
+    "knee",
+    "ankle",
+    "foot"
+  ],
+  "rigging_notes": [
+    "Keep shoulder, elbow, wrist, hip, knee and ankle placement anatomically plausible.",
+    "Maintain the same apparent height and silhouette between shots.",
+    "Use pose changes rather than proportion changes to communicate emotion.",
+    "Saree volume belongs to the costume silhouette and must not distort the underlying body model."
+  ],
+  "approval": {
+    "status": "pending_visual_reference_review",
+    "approved_by_user": false
+  }
+}
