@@ -2,7 +2,9 @@
 
 **One continuous five-minute browser-made anime film.**
 
-▶ **[Watch the latest animation](https://assayflux.github.io/Anime/)** · [Build history and downloadable artifacts](https://github.com/AssayFlux/Anime/actions/workflows/build-film.yml)
+<video controls playsinline width="100%" src="https://assayflux.github.io/Anime/Sabnam-Latest.webm">Your browser does not support HTML video. <a href="https://assayflux.github.io/Anime/">Open the latest film player</a>.</video>
+
+▶ **[Open the latest film player](https://assayflux.github.io/Anime/)** · [Build history and downloadable artifacts](https://github.com/AssayFlux/Anime/actions/workflows/build-film.yml)
 
 The player is updated after a successful GitHub Actions render and Pages deployment. If it is not available yet, download the **sabnam-film** artifact from the latest successful workflow run.
 
