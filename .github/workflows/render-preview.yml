@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       start_frame:
-        description: First frame (0–8999)
+        description: First frame (0–12599)
         required: true
         default: "0"
       end_frame:
-        description: Last frame (0–8999)
+        description: Last frame (0–12599)
         required: true
         default: "419"
 
