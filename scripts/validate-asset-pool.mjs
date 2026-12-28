@@ -3,7 +3,7 @@ const pool=JSON.parse(await readFile('Production/AssetPool/asset-pool.json','utf
 const ids=new Set();
 for(const ref of pool.references){if(ids.has(ref.id))throw new Error('Duplicate reference id '+ref.id);ids.add(ref.id);await access(ref.path);}
 for(const ref of pool.pending_references||[]){await access(ref.path);if(ref.visual_review!=='pending')throw new Error('Pending reference state mismatch: '+ref.path);}
-const required=['Sabnam-Character-Sheet.png','Images.jpg','Images-2.jpg','Images-3.jpg','Images-3.png','Images-4.png'];
+const required=['Sabnam-Model-Sheet.png','Hospital-Corridor.jpg','Balcony-Night.jpg','Sunset-Homecoming.jpg','Dining-Kitchen.png','Sabnam-Bedroom.png'];
 for(const name of required){const path='Production/CharacterDesign/References/'+name;if(!pool.references.some(r=>r.path===path)&&!(pool.pending_references||[]).some(r=>r.path===path))throw new Error('Untracked reference image: '+path);}
 const costumeIds=new Set(pool.costumes.map(x=>x.id)),envIds=new Set(pool.environments.map(x=>x.id)),propIds=new Set(pool.props.map(x=>x.id)),fxIds=new Set(pool.effects.map(x=>x.id));
 for(const [scene,bundle] of Object.entries(pool.shot_asset_map||{})){
