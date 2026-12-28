@@ -1,4 +1,4 @@
-# Sabnam — AF_CHARACTER_001 — Character Bible
+# Sabnam — Sabnam — Character Bible
 
 **Status:** Permanent identity specification; visual reference received; final model approval pending  
 **Character name:** Sabnam  
@@ -9,7 +9,7 @@
 
 ## Identity summary
 
-AF_CHARACTER_001 is one specific adult Bengali woman, not a generic anime archetype. Every asset must depict the same individual. The uploaded anime reference sheet is the current visual guide for overall design, silhouette, hair mass, costume, draping and rendering language. The latest written permanent prompt is authoritative for mandatory identity features and resolves inconsistencies between panels.
+Sabnam is one specific adult Bengali woman, not a generic anime archetype. Every asset must depict the same individual. The uploaded anime reference sheet is the current visual guide for overall design, silhouette, hair mass, costume, draping and rendering language. The latest written permanent prompt is authoritative for mandatory identity features and resolves inconsistencies between panels.
 
 ## Face
 
