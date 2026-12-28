@@ -26,7 +26,7 @@ The document now includes:
 - A 20-part continuous 150-second camera and lighting pass, with frame ranges.
 - Lens-equivalent choices, camera height, movement, composition and focus guidance.
 - A colour script with palette references for hospital, sunset, home, bedroom, balcony and fireworks.
-- The midnight email beat: an incoming New Year wish from founder@assayflux.com, shown legibly on Sabnam's phone immediately after 12:00 AM.
+- The midnight email beat: immediately after 12:00 AM, a readable new email from **founder@assayflux.com**, subject **“Happy New Year, Sabnam!”**, body: “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
 - Lighting direction for every major environment and emotional transition.
 - Wardrobe, accessory, prop, character and drawing continuity.
 - 2D animation, compositing and quality-control requirements.
