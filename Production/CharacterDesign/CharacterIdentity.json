@@ -5,7 +5,8 @@
     "type": "user_written_permanent_prompt_plus_uploaded_illustrated_reference_sheet",
     "visual_reference_path": "Production/CharacterDesign/References/file_000000002edc9211b4126dd4381d0375.png",
     "visual_reference_available_in_repository": true,
-    "rule": "Use the uploaded anime reference sheet for visual design guidance. The latest written permanent prompt controls mandatory identity features and overrides inconsistent panels."
+    "rule": "Use the uploaded anime reference sheet for visual design guidance. The latest written permanent prompt controls mandatory identity features and overrides inconsistent panels.",
+    "character_display_name": "Sabnam"
   },
   "identity": {
     "name": "AF_CHARACTER_001",
@@ -61,7 +62,8 @@
       "anatomy": "realistic adult feminine anatomy",
       "proportions": "balanced and natural",
       "posture": "relaxed, elegant and natural"
-    }
+    },
+    "display_name": "Sabnam"
   },
   "personality": [
     "caring",
@@ -106,5 +108,6 @@
     "no fantasy-princess or fashion-model redesign",
     "headphones are not a canonical accessory",
     "expressions, poses, lighting and environment may vary without changing identity"
-  ]
+  ],
+  "display_name": "Sabnam"
 }
