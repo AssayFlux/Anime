@@ -29,7 +29,8 @@
     "lighting_diagrams": true,
     "wardrobe_and_prop_continuity": true,
     "animation_quality_bar": true,
-    "timed_pass_total_seconds": 150
+    "timed_pass_total_seconds": 150,
+    "accessory_continuity": true
   },
   "animation_pipeline": {
     "editable_2d_animation": true,
@@ -39,8 +40,8 @@
     "video_tool": "FFmpeg"
   },
   "continuity": {
-    "hospital_outfit": "White Bengali saree with red patterned border, matching red blouse, white nursing apron; no earrings and no bindi during duty.",
-    "after_duty": "Remove and fold apron; enter staff room; put on traditional earrings and small red bindi; collect handbag and smartphone; then leave.",
+    "hospital_outfit": "White Bengali saree with red patterned border, matching red blouse and white nursing apron; small ladies' wristwatch during duty; beautiful bangles on both wrists throughout; no earrings, necklace or bindi.",
+    "after_duty": "On reaching the staff room, remove the small ladies' watch and put it away in her handbag. Keep both bangles on. Do not wear earrings, necklace or bindi after the shift; leave the hospital without them.",
     "departure_props": [
       "folded nursing apron",
       "handbag",
@@ -49,7 +50,7 @@
     "sunset_action": "Photograph the sunset with smartphone.",
     "home": "Freshen up, change to comfortable home clothing, remove glasses briefly while washing face and put them back on, prepare and eat a simple meal, drink water, tidy table.",
     "sleep": "Listen to a gentle song through headphones and fall asleep.",
-    "waking": "Wake to full moon, drink water, tie hair with simple clip, change back into Bengali saree and put on earrings and bindi before going to balcony.",
+    "waking": "Wake to full moon, drink water, simply arrange hair; then show a dedicated self-preparation sequence before the balcony: change into a light-maroon silk saree with intricate design and a distinctively designed blouse, put on jhumka earrings, a thin chain with a small heart-shaped locket and a small red bindi; keep bangles on both wrists.",
     "balcony_props": [
       "cozy sofa",
       "small wooden table",
@@ -72,7 +73,15 @@
       "subject": "Happy New Year, Sabnam!",
       "body": "Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.",
       "presentation": "A gentle incoming-email notification followed by a readable phone-screen close-up; Sabnam reads it and smiles, then looks back toward the moon and fireworks."
-    }
+    },
+    "balcony_outfit": "Light-maroon silk saree with intricate design and a separately designed blouse; jhumka earrings; delicate thin chain with small heart-shaped locket; small red bindi; simply arranged hair; bangles on both wrists; transparent glasses.",
+    "accessory_rules": {
+      "bangles": "A beautiful bangle on each wrist (both hands) throughout the entire story; never removed.",
+      "duty_watch": "A small ladies' wristwatch is worn during nursing duty only; remove it immediately upon reaching the staff room and put it away in her handbag.",
+      "post_shift_before_balcony": "No earrings, necklace or bindi after leaving the hospital and throughout the home/evening/sleep/waking passages until she gets ready for the balcony.",
+      "balcony_jewellery": "Traditional jhumka earrings, a delicate thin chain with a small heart-shaped locket, and a small red bindi are worn only for the New Year's Eve balcony appearance."
+    },
+    "nursing_to_balcony_costume_change": "The balcony saree is light-maroon silk with intricate design; its blouse has a different, distinct design from the matching red duty blouse. Do not reuse the white-and-red nursing saree for the balcony."
   },
   "supersession_rule": "This canonical main story supersedes all previous story treatments. One continuous narrative; no nine-scene structure.",
   "timeline_constraints": "Exactly 9000 frames, 0 through 8999 inclusive."
