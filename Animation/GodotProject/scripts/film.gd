@@ -166,7 +166,7 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
     # across the continuous film; costume and adornments follow the story timeline.
     var duty := t < 14.0
     var homewear := t >= 59.0 and t < 119.0
-    var adorned := t >= 22.0
+    var adorned := t >= 119.0
     var seated := t >= 127.0
     var cx := pos.x
     var bob := sin(t * 2.1) * (1.8 if t < 59.0 else 0.7)
@@ -175,10 +175,11 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
     var skin_shadow := Color("#d9a991")
     var hair := Color("#17151a")
     var hair_light := Color("#33242a")
-    var red := Color("#a52f3d")
-    var red_light := Color("#c75a60")
-    var cloth := Color("#fffaf0") if not homewear else Color("#d9c6d4")
-    var cloth_shadow := Color("#ded9d0") if not homewear else Color("#b9a5b7")
+    var balcony_silk := t >= 119.0
+    var red := Color("#a52f3d") if not balcony_silk else Color("#743247")
+    var red_light := Color("#c75a60") if not balcony_silk else Color("#b66a7c")
+    var cloth := (Color("#fffaf0") if not balcony_silk else Color("#93475f")) if not homewear else Color("#d9c6d4")
+    var cloth_shadow := (Color("#ded9d0") if not balcony_silk else Color("#6f344c")) if not homewear else Color("#b9a5b7")
 
     # Long, thick hair behind the shoulders, with individual flowing locks.
     draw_colored_polygon(PackedVector2Array([
@@ -276,6 +277,12 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
     draw_line(Vector2(cx + 82, head_y + 154), right_hand, skin, 25)
     draw_circle(left_hand, 14, skin)
     draw_circle(right_hand, 14, skin)
+    # Signature bangles stay on both wrists in every passage; duty watch is removed in staff room.
+    for wrist_pos in [left_hand - Vector2(0, 13), right_hand - Vector2(0, 13)]:
+        draw_arc(wrist_pos, 14, 0.0, TAU, 24, Color("#d8b66f"), 4)
+        draw_arc(wrist_pos, 10, 0.0, TAU, 24, Color("#f0d99a"), 2)
+    if t < 14.0:
+        draw_arc(left_hand - Vector2(0, 18), 17, 0.0, TAU, 24, Color("#b7c0c5"), 3)
     for finger in range(3):
         draw_line(left_hand + Vector2(-7 + finger * 5, 4), left_hand + Vector2(-9 + finger * 5, 18), skin_shadow, 2)
         draw_line(right_hand + Vector2(-7 + finger * 5, 4), right_hand + Vector2(-9 + finger * 5, 18), skin_shadow, 2)
@@ -323,13 +330,19 @@ func _draw_sabnam_character(pos: Vector2, t: float) -> void:
         Vector2(cx + 73, head_y + 118), Vector2(cx + 55, head_y + 145), hair, 13, 20)
 
     if adorned:
+        # Balcony-only adornments: red bindi, delicate heart-locket chain and jhumkas.
         draw_circle(Vector2(cx, head_y - 3), 5.5, red)
+        _draw_curve(Vector2(cx - 25, head_y + 101), Vector2(cx - 12, head_y + 118), Vector2(cx + 12, head_y + 118), Vector2(cx + 25, head_y + 101), Color("#d8bd82"), 2, 16)
+        draw_line(Vector2(cx, head_y + 113), Vector2(cx, head_y + 151), Color("#d8bd82"), 2)
+        draw_circle(Vector2(cx, head_y + 155), 7, Color("#e2c47e"))
+        draw_circle(Vector2(cx, head_y + 155), 3, Color("#fff0c5"))
         for side in [-1, 1]:
             var ear := Vector2(cx + side * 69, head_y + 48)
             draw_circle(ear, 5, skin_shadow)
-            draw_line(ear, ear + Vector2(side * 2, 22), Color("#d6ad62"), 3)
-            draw_circle(ear + Vector2(side * 2, 27), 5, Color("#e7c77f"))
-            draw_circle(ear + Vector2(side * 2, 27), 2, Color("#fff0c5"))
+            draw_line(ear, ear + Vector2(side * 2, 15), Color("#d6ad62"), 3)
+            draw_circle(ear + Vector2(side * 2, 19), 5, Color("#e7c77f"))
+            draw_arc(ear + Vector2(side * 2, 22), 7, 0.0, PI, 16, Color("#d6ad62"), 2)
+            draw_circle(ear + Vector2(side * 2, 25), 3, Color("#fff0c5"))
 
     # Lower drape and visible red-bordered pleated hem.
     draw_colored_polygon(PackedVector2Array([
