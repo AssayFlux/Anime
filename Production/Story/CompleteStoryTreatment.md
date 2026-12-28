@@ -1,291 +1,149 @@
 # The Queen of Her Own Quiet Little World
-## Main Story + Cinematic Production Treatment
-
-*A peaceful New Year's Eve story*
+## Canonical five-minute continuous-film story and cinematic treatment
 
 **Protagonist:** Sabnam  
 **Setting:** West Bengal, India  
-**Story period:** Winter afternoon on December 31, 2026, continuing through the night into January 1, 2027  
-**Runtime:** 3 minutes 30 seconds (210 seconds)  
-**Frame rate:** 60 FPS  
-**Resolution:** 1920 × 1080  
-**Total frames:** 12,600 (0–12,599)  
-**Story structure:** One continuous story, not divided into scenes  
-**Status:** Canonical main story with proposed professional camera, lighting, colour and continuity direction.
+**Story period:** 31 December 2026, winter afternoon through midnight into 1 January 2027  
+**Runtime:** 5 minutes exactly (300 seconds)  
+**Frame rate:** 60 fps  
+**Resolution:** 1920 × 1080, 16:9  
+**Total frames:** 18,000 (frame 0 through frame 17,999)  
+**Structure:** One continuous film with motivated shot changes. The 50 entries below are internal six-second shot beats in a single master timeline—not separate clips, files, scenes, or deliverables.
 
 ---
 
-## The story
+## Canonical story
 
-A beautiful winter afternoon slowly unfolds in West Bengal. As evening deepens into New Year's Eve night, the air stays pleasantly cool at around 16°C—typical of a mild Bengal winter, not freezing cold. The atmosphere is clear and crisp, with a soft, occasional breeze. Inside a peaceful hospital, a young Bengali nurse is finally finishing her shift. She is 24 years old, approximately 5 feet 3 inches tall, with a fair complexion carrying a subtle warm light-brown undertone, a soft oval face, expressive dark-brown eyes, a delicate nose and a gentle smile. She wears large, rounded, transparent-frame eyeglasses. Her long, thick, naturally black hair falls gracefully around her shoulders, with the front section softly swept back. She wears beautiful bangles on both wrists throughout the entire story. During nursing duty she also wears a small, understated ladies' wristwatch. **During duty and after leaving the hospital, she wears no bindi, no earrings and no necklace; these are reserved for her New Year's Eve balcony look.**
+A mild winter afternoon settles over West Bengal. Inside a peaceful hospital, Sabnam, a 24-year-old Bengali nurse, is finishing her shift. She has a fair complexion with a warm light-brown undertone, a soft oval face, naturally rounded cheeks, a delicate jaw and nose, expressive deep dark-brown eyes, and long, thick, slightly wavy jet-black hair reaching mid-back. Her large rounded transparent-frame glasses are a defining part of her appearance. Beautiful bangles remain on both wrists throughout the entire film.
 
-She is wearing a beautiful traditional Bengali white saree with an elegant red patterned border and a matching red blouse beneath her white nursing apron. She looks a little tired after a long day of caring for others, but there is a quiet peace in her expression.
+She wears a traditional white Bengali saree with an elegant red patterned border, a matching red blouse and a white nursing apron. During duty she also wears a small ladies' wristwatch. She has no bindi, earrings or necklace during her shift.
 
-Standing near a hospital window, she takes a final look at the corridor. She gently unties her nursing apron, carefully removes it and folds it. Her saree settles naturally as she adjusts its pallu. She carries the folded apron into the staff room. As she reaches the room, she removes her small ladies' wristwatch and carefully puts it away in her handbag. Her bangles remain on both wrists. She does not put on earrings, a necklace or a bindi after her shift; she keeps her look simple as she collects her handbag and smartphone, adjusts her glasses and walks slowly towards the hospital exit.
+Before leaving, she gives the hospital corridor one last quiet look. She unties and folds her apron carefully, then carries it into the staff room. As she reaches the room, she removes her small wristwatch and places it safely in her handbag. Her bangles stay on both wrists. She collects her phone and handbag and leaves in the same simple duty look—no added earrings, necklace or bindi.
 
-Outside, the winter afternoon is approaching its end. The air is pleasantly cool, with the temperature moving towards roughly 16°C as evening arrives. The sky is filled with magnificent shades of crimson, burnt orange, soft pink and golden yellow. The setting sun rests close to the horizon, casting long, beautiful shadows across the surroundings. A light winter breeze moves gently through the trees, carrying the quiet, crisp feeling of a West Bengal evening.
+Outside, the last light of the afternoon paints the familiar West Bengal street in amber, burnt orange, rose and soft gold. The air is clear and crisp, around 16°C, with a gentle breeze. Sabnam pauses to admire the sunset. She takes out her smartphone, frames the horizon and photographs it, then smiles at the image she has captured. She walks home through familiar lanes as the sky deepens and street lights begin to glow.
 
-She stops walking.
+At home, she places her handbag and belongings in their usual place and changes into modest, comfortable home clothes. At the washbasin she briefly sets her glasses aside, washes her face, and puts the glasses back on immediately. Her bangles remain on; the duty watch is already in her handbag. She wears no earrings, necklace or bindi.
 
-For a few moments, she simply watches the sky. Her eyes reflect the warm colours of the sunset. She smiles softly, takes out her smartphone and opens its camera. She carefully frames the horizon and captures a photograph. She takes another moment to admire the photograph on her screen, pleased that she has preserved a little piece of this beautiful evening.
+She prepares a simple Bengali meal. Warm indoor light, quiet kitchen sounds and the steam rising from the food make the home feel welcoming. She eats slowly, takes a glass of water and looks out of the window for a moment. There is no loneliness in the quiet: after a day spent caring for others, she is content to enjoy her own company.
 
-As the sun slowly disappears, she makes her way home through the familiar streets. The evening lights begin to glow, and the atmosphere gradually becomes quieter. The temperature settles around 16°C: cool and comfortable, with no harsh cold.
+When dinner is finished, she tidies the table and goes to her bedroom. She places her glasses safely beside the bed before settling down. She listens to a gentle song through her headphones, her long hair resting naturally against the pillow, and drifts into peaceful sleep. Her bangles remain on both wrists.
 
-She reaches her modest, cozy home, opens the door and steps inside. She places her handbag and belongings in their usual places. After freshening up, she changes into comfortable home clothing. Her long black hair falls naturally over her shoulders, and she removes her glasses for a moment while washing her face before putting them back on. She keeps her bangles on both wrists; the duty watch stays put away, and she is still without earrings, necklace or bindi.
+Time passes through a soft, gradual transition. The night sky is clear. A **half-illuminated moon** hangs above the rooftops—not a full moon. Cool moonlight enters her bedroom. Sabnam wakes, sits up and immediately puts her glasses back on. She gently smooths her long black hair, leaving a few soft strands around her face. The mood is calm and quietly expectant.
 
-She prepares a simple, comforting meal. The room is softly illuminated by warm indoor lighting. She sits at her dining table and enjoys her food without hurry. Occasionally, she looks outside the window, lost in thought. She takes a glass of water and drinks slowly.
+She takes time to get ready for the balcony. She changes into a beautiful light-maroon silk saree with intricate traditional woven details and a richly patterned border. Its matching blouse has a distinct design of its own and is clearly different from her red nursing blouse. She keeps her bangles on both wrists, puts on traditional jhumka earrings and a delicate thin chain with a small heart-shaped locket, and places a small red bindi on her forehead. She checks her appearance in the mirror. Her look is elegant, natural and personal—not overly ornate. Her transparent glasses remain on.
 
-There is something beautiful about these ordinary moments. After spending her day caring for other people, she finally has time for herself.
+She opens the balcony door and steps into her own little world. The balcony has a comfortable small sofa, a wooden side table, a warm decorative lamp, green plants, a sketchbook, pencils, her phone and a Bengali book titled *পথের পাঁচালী*. Leaves and the edge of her saree pallu move gently in the clear 16°C winter breeze. The warm lamp creates a cozy pool of light against the cool night. The half moon and a few stars remain visible beyond the balcony, with distant city lights below.
 
-When she finishes, she tidies the table and walks towards her bedroom. The room is peaceful, with soft lighting, a comfortable bed and simple personal belongings. She picks up her smartphone, puts on her headphones and plays a gentle song she loves.
+Sabnam settles comfortably on the sofa. She looks at the half moon, then opens her sketchbook. With a pencil, she carefully draws the moon's curved, half-lit shape and adds a few tiny stars. She pauses to compare her drawing with the real moon, then continues with a small, satisfied smile. Her glasses catch a subtle moon reflection without hiding her eyes. The book, pencil, plants and warm lamp complete the quiet scene. She is not waiting for anyone; she is simply enjoying her art, her favourite book and her own peaceful company.
 
-She lies down comfortably, resting her head on the pillow. Her long hair spreads naturally across it. The music continues softly through her headphones. Her eyes slowly become heavy. A faint smile remains on her face as she drifts into a peaceful sleep.
+Then she remembers that it is New Year's Eve. She puts down her pencil and picks up her phone. The screen reads **11:59 PM — 31 DECEMBER 2026**. She leans back, holding the phone loosely, and looks between the display and the half moon.
 
-Time passes quietly.
+The final seconds pass: **11:59:57 … 11:59:58 … 11:59:59**. For one quiet instant, the balcony seems still. The phone changes to **12:00 AM — 1 JANUARY 2027**. The new year has begun.
 
-The evening turns into a deep, beautiful night. Outside, a magnificent full moon rises above the rooftops. Its silver light spreads across the quiet surroundings. The winter-night air remains clear and cool at around 16°C. A few clouds drift slowly across the deep-blue sky.
+Immediately, a gentle incoming-email notification appears on her phone. One soft, original two-note chime sounds. The email is from **founder@assayflux.com**, with the subject **Happy New Year, Sabnam!** Its exact message reads:
 
-Moonlight enters her bedroom through the window, softly illuminating her face.
+> Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.
 
-She slowly awakens.
+The email is shown clearly enough to read. Sabnam looks at it, touched by the unexpected wish, and a quiet smile slowly appears. Golden and soft-pink fireworks bloom in the distant sky. Their reflections shimmer delicately in her dark-brown eyes and transparent glasses. The half moon remains visible. She looks up at the fireworks with a hopeful expression, then places her phone on the table beside her unfinished drawing.
 
-For a moment, she remains still, looking towards the window. Her eyes settle on the full moon. She gently sits up, brushes her hair away from her face and adjusts her transparent eyeglasses. There is a quiet sense of wonder in her expression.
+The camera gradually pulls back, revealing the warm lamp, sofa, plants, sketchbook, *পথের পাঁচালী* and Sabnam sitting peacefully beneath the half moon and distant fireworks. She spends her days caring for others, but she also knows how to care for her own happiness. She is gentle, independent, thoughtful and quietly strong. She does not need a palace, a crown or a kingdom. She has made her own small corner of the world beautiful.
 
-She gets out of bed, freshens up and walks to the kitchen to drink a glass of water. Returning to her room, she gathers her long, thick black hair with both hands and ties it simply and neatly, leaving a few soft strands around her face. Her bangles catch a faint glimmer of moonlight.
-
-She looks towards the moon again.
-
-Tonight feels different. It is peaceful, beautiful and special.
-
-A little later, she takes a quiet moment to get herself ready for the balcony. In a gentle, intimate dressing sequence, she changes into a beautiful light-maroon silk saree with intricate woven designs and a richly detailed border. Its blouse has a distinct design of its own, different from the blouse she wore with her nursing saree. She keeps her bangles on both wrists, then carefully puts on her traditional jhumka earrings and a delicate thin chain with a small heart-shaped locket. She places a small red bindi on her forehead, checks the look in her mirror and simply tidies her hair into a graceful, uncomplicated style. The final look is elegant and personal, never overly ornate. She puts her transparent glasses back in their comfortable position.
-
-Then she slowly walks towards her balcony.
-
-The balcony is a little world of its own. A comfortable, cozy sofa rests beside a small wooden table. A beautiful warm night lamp casts a gentle golden glow across the space. A few green plants decorate the balcony, their leaves and fine stems moving gently in the cool 16°C winter-night breeze. The air feels crisp and fresh, but not bitterly cold. A sketchbook, drawing pencils and a Bengali book titled *পথের পাঁচালী* rest on the table.
-
-Beyond the balcony, the sky stretches endlessly. The full moon shines brightly, surrounded by a few delicate stars. The distant city lights appear like tiny glowing dots.
-
-She walks towards the sofa and sits down comfortably. She adjusts the edge of her saree, rests against the sofa and looks at the moon for a long moment.
-
-Her expression is peaceful.
-
-She reaches for her sketchbook and opens it to a fresh page. Picking up a pencil, she begins drawing the full moon. Her fingers move carefully across the paper, creating its circular outline, subtle shadows and delicate details. She adds a few tiny stars around it.
-
-She pauses, looks up at the actual moon, then looks down at her drawing again.
-
-A small smile appears.
-
-She continues drawing, completely absorbed in her imagination. Occasionally, a strand of hair moves across her cheek, and she gently moves it aside. The warm lamp gives her a little pool of comfort against the mild 16°C winter air, while cool moonlight falls softly across her face and saree. A light breeze barely stirs the pallu and nearby leaves.
-
-The camera captures the little details: her pencil moving across the paper, her transparent glasses reflecting the moonlight, the pages of *পথের পাঁচালী*, the gentle movement of the plants and the beautiful contrast between the warm lamp and the cool night sky.
-
-She is not waiting for anyone. She is not looking for entertainment. She is simply enjoying her own company.
-
-She has her art, her imagination, her favourite book and the moon.
-
-She is happy in her own quiet little world.
-
-Suddenly, she remembers that tonight is New Year's Eve.
-
-She gently puts down her pencil and reaches for her smartphone on the table. She unlocks it and looks at the screen.
-
-**11:59 PM — 31 DECEMBER 2026.**
-
-She looks at the time again.
-
-The last minute of the year has arrived.
-
-She leans back into the sofa, holding her phone loosely in one hand. Her eyes move from the screen to the full moon above her balcony. A soft, cool winter breeze passes through her hair and moves the edge of her saree pallu just slightly. The night remains peaceful.
-
-The seconds slowly pass.
-
-11:59:50.
-
-11:59:55.
-
-11:59:58.
-
-11:59:59.
-
-For one tiny moment, everything seems still.
-
-And then the screen changes.
-
-**12:00 AM — 1 JANUARY 2027.**
-
-A new year has begun.
-
-At that very moment, Sabnam's smartphone gives a gentle email notification. She glances down, surprised to see a new message arriving just as the year changes. The camera moves close enough for the email to be clearly readable:
-
-**From:** founder@assayflux.com  
-**Subject:** Happy New Year, Sabnam!
-
-“Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
-
-She reads the short wish, and a touched, quiet smile appears on her face. The message feels like a small, unexpected blessing at the beginning of a new year.
-
-Suddenly, beautiful golden and soft pink fireworks illuminate the distant night sky. Their colourful reflections shimmer in her dark-brown eyes behind her transparent glasses. She looks up in quiet surprise, followed by a beautiful, genuine smile.
-
-She watches the fireworks with a hopeful expression. The full moon remains visible above the celebration, surrounded by the glowing night sky.
-
-She holds the phone for one more moment, letting the kind words settle in, then gently places it on the table beside her unfinished drawing. She looks towards the moon again.
-
-Perhaps she is making a wish. Perhaps she is simply grateful for another beginning.
-
-The camera slowly moves backwards, revealing the entire balcony: the warm night lamp, the cozy sofa, the sketchbook with its moon drawing, *পথের পাঁচালী*, the gently moving plants and the girl sitting peacefully beneath the full moon.
-
-She looks small against the enormous night sky, yet there is something wonderfully powerful about her presence.
-
-She spends her days caring for others, but never forgets to find happiness in her own little moments. She is gentle, yet strong. Simple, yet extraordinary. Quiet, yet full of dreams.
-
-She does not need a palace, a crown or a kingdom.
-
-She has created a beautiful world of her own, and she is its queen.
-
-As the fireworks slowly fade, the camera settles on the beautiful moonlit balcony.
-
-A final message gently appears across the screen:
+The image settles into the final title:
 
 **THE QUEEN OF HER OWN QUIET LITTLE WORLD**
 
-**HAPPY NEW YEAR 2027.**
+**HAPPY NEW YEAR 2027**
 
-The warm golden letters glow softly against the deep-blue night sky.
-
-The music reaches its most beautiful, gentle note.
-
-The screen slowly fades to black.
+The film fades gently to black as the final line appears:
 
 *Some people don't need to conquer the world to be extraordinary. They only need to make their little corner of it beautiful.*
 
 ---
 
-## Cinematic production treatment
+## Single-film timing map — 50 internal shot beats
 
-This section translates the canonical story into a practical animation direction. It is a continuous film with motivated shot changes, not a nine-scene structure. Time ranges below are a revised editorial timing pass and add up to exactly 210 seconds. The creator may refine pacing later without changing story events.
+Every row is six seconds of the same master film. Cuts are motivated by action, eyeline, movement or detail. These are not independently rendered or exported clips.
 
-### Visual language and colour script
+| Shot | Film time | Internal visual beat |
+|---:|---|---|
+| 01 | 00:00–00:06 | Establish the hospital in late afternoon; find Sabnam near the corridor window. |
+| 02 | 00:06–00:12 | She completes her last quiet corridor task and looks down the hallway. |
+| 03 | 00:12–00:18 | She checks a patient's blanket with gentle, careful hands. |
+| 04 | 00:18–00:24 | A reassuring smile; close detail of her eyes behind transparent glasses. |
+| 05 | 00:24–00:30 | Final chart and careful hand; she prepares to leave duty. |
+| 06 | 00:30–00:36 | She enters the staff room and unties her nursing apron. |
+| 07 | 00:36–00:42 | She folds the white apron neatly and places it with her belongings. |
+| 08 | 00:42–00:48 | She removes the small ladies' watch and puts it into her handbag. |
+| 09 | 00:48–00:54 | Both bangles catch the corridor light; she collects her phone and bag. |
+| 10 | 00:54–01:00 | One last look back, then she leaves the hospital without added jewellery or bindi. |
+| 11 | 01:00–01:06 | She steps into the winter evening; the sunset warms the frame. |
+| 12 | 01:06–01:12 | West Bengal rooftops and street beneath a golden, rose-coloured sky. |
+| 13 | 01:12–01:18 | Quiet familiar lane; evening lights begin to glow. |
+| 14 | 01:18–01:24 | Gentle breeze moves her long hair and saree pallu. |
+| 15 | 01:24–01:30 | She photographs the sunset and admires the picture on her phone. |
+| 16 | 01:30–01:36 | A peaceful walk home as daylight gives way to dusk. |
+| 17 | 01:36–01:42 | Warm light in her home window; she arrives and enters. |
+| 18 | 01:42–01:48 | She sets down her handbag and phone in their usual place. |
+| 19 | 01:48–01:54 | She changes into modest, comfortable home clothes; bangles remain. |
+| 20 | 01:54–02:00 | At the washbasin she sets her glasses aside and washes her face. |
+| 21 | 02:00–02:06 | Close detail: she puts her glasses back on immediately. |
+| 22 | 02:06–02:12 | She prepares a simple Bengali meal in the warm kitchen. |
+| 23 | 02:12–02:18 | Steam rises from the food; gentle utensil and serving details. |
+| 24 | 02:18–02:24 | She enjoys her dinner quietly, comfortable in her own company. |
+| 25 | 02:24–02:30 | She drinks water, glances outside and finishes her meal. |
+| 26 | 02:30–02:36 | She tidies the table and walks towards the bedroom. |
+| 27 | 02:36–02:42 | She places her glasses safely beside the bed. |
+| 28 | 02:42–02:48 | Her bangles glimmer as she settles against the pillow. |
+| 29 | 02:48–02:54 | She listens to a gentle song through headphones and grows sleepy. |
+| 30 | 02:54–03:00 | Her eyes close; a gradual passage-of-time transition carries the evening into night. |
+| 31 | 03:00–03:06 | Cool moonlight enters; she gently awakens. |
+| 32 | 03:06–03:12 | She sits up and immediately puts her glasses back on. |
+| 33 | 03:12–03:18 | She smooths and simply arranges her long black hair. |
+| 34 | 03:18–03:24 | The light-maroon silk saree and its distinct blouse are ready; she changes. |
+| 35 | 03:24–03:30 | She puts on the jhumkas and delicate heart-locket chain. |
+| 36 | 03:30–03:36 | She places the small red bindi and checks her natural balcony look in the mirror. |
+| 37 | 03:36–03:42 | She opens the balcony door and steps into the mild winter night. |
+| 38 | 03:42–03:48 | Reveal her little world: sofa, plants, warm lamp, table, books and sketchbook. |
+| 39 | 03:48–03:54 | Clear night sky and the half-illuminated moon. |
+| 40 | 03:54–04:00 | She settles on the sofa beside *পথের পাঁচালী* and her sketchbook. |
+| 41 | 04:00–04:06 | A quiet look towards the half moon; subtle reflection in her glasses. |
+| 42 | 04:06–04:12 | She opens the sketchbook and picks up her pencil. |
+| 43 | 04:12–04:18 | She carefully sketches the half moon and a few small stars. |
+| 44 | 04:18–04:24 | The drawing is seen beside the real half moon; she smiles softly. |
+| 45 | 04:24–04:30 | She checks her phone: 11:59 PM, 31 December 2026. |
+| 46 | 04:30–04:36 | The final seconds: 11:59:57, 11:59:58, 11:59:59. |
+| 47 | 04:36–04:42 | The display changes to 12:00 AM, 1 January 2027; fireworks begin. |
+| 48 | 04:42–04:48 | Immediate new-email notification from founder@assayflux.com; one soft two-note chime. |
+| 49 | 04:48–04:54 | She reads the exact New Year message; her expression warms into a smile. |
+| 50 | 04:54–05:00 | Fireworks reflect in her glasses; camera pulls back to the balcony and half moon; title, greeting and final line fade in. |
 
-| Story light condition | Palette (hex guide) | Intended feeling and use |
-|---|---|---|
-| Hospital interior | cool ivory `#E8E9E5`, muted sage `#AAB8AE`, soft blue-grey `#8798A6`, saree white `#F1EEE6`, border red `#9E3038` | Calm, clean, humane; avoid a harsh green hospital cast. |
-| Winter sunset | amber `#F2A45B`, burnt orange `#C9654D`, rose `#D98591`, crimson `#9F4056`, pale gold `#F5D39A` | A lyrical transition from duty into personal time. |
-| Home evening | warm ivory `#F2DFC2`, honey amber `#D9A66B`, walnut `#62483A`, muted olive `#7D8667` | Modest, intimate, comforting; keep skin tones natural. |
-| Sleep / moonlit bedroom | midnight blue `#17263D`, moon silver `#C8D7E8`, muted lavender `#8993B2`, warm bedside amber `#D6A66B` | Quiet passage of time; cool moonlight and warm practical light coexist. |
-| Balcony winter night (around 16°C) | deep indigo `#17233D`, moon silver `#D6E2F0`, lamp gold `#E7B96F`, plant green `#536D55`, light-maroon silk `#93475F`, soft warm metal | Clear crisp winter air, restrained cool ambience, warm lamp comfort and gentle leaf/pallu movement; no snow, frost, heavy fog, visible breath clouds or extreme-cold cues. | A protected personal sanctuary; warm foreground against expansive cool night. |
-| New Year fireworks | soft gold `#F4C66A`, blush pink `#F2A0B4`, rose-white `#FFE0D9`, deep sky `#111D35` | Celebration should illuminate, not overwhelm, Sabnam's quiet reaction. |
+---
 
-**Colour rules:** use a restrained palette with broad value grouping; preserve readable white saree folds against the background; keep the red border consistent in hue and pattern; avoid clipping the sunset and fireworks to flat white; skin remains softly warm in every lighting condition. Night shadows retain blue detail rather than becoming black.
+## Character and continuity lock
 
-### Camera and lighting conventions
+- **Identity:** Sabnam is 24, Bengali, approximately 160 cm tall, fair with a warm light-brown undertone, soft oval face, rounded cheeks, delicate jaw and nose, deep dark-brown eyes, long thick slightly wavy jet-black hair to mid-back and rounded transparent-frame glasses.
+- **Glasses:** worn throughout except while washing her face and sleeping. Put them back immediately after washing; after sleep, put them back immediately after sitting up.
+- **Bangles:** beautiful bangles on both wrists in every part of the film. Never removed.
+- **Duty look:** white Bengali saree with red patterned border, matching red blouse, white nursing apron, small ladies' watch and glasses. No bindi, earrings or necklace.
+- **Staff room:** fold the apron; remove the watch and put it in the handbag. Bangles remain.
+- **Home/rest:** modest comfortable clothing; no bindi, earrings or necklace. Glasses follow the washing/sleep exceptions.
+- **Balcony look:** light-maroon silk saree with intricate design, distinctly different matching blouse, jhumka earrings, delicate chain with small heart locket, small red bindi, glasses and bangles.
+- **Weather:** West Bengal winter, approximately 16°C in the evening and at night; clear crisp air, gentle breeze. No snow, frost, rain, heavy fog or visible breath clouds.
+- **Moon:** half illuminated in every balcony/sky/drawing/fireworks shot. Never depict a full moon.
+- **Balcony props:** small comfortable sofa, plants, warm decorative lamp, wooden table, sketchbook, pencils, phone and Bengali book *পথের পাঁচালী*.
+- **Email:** sender `founder@assayflux.com`; subject `Happy New Year, Sabnam!`; body exactly “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
+- **Audio:** original subtle piano-led instrumental, soft acoustic/airy textures, delicate strings, quiet environment and foley, one gentle two-note email chime. No vocals or heavy drums.
 
-- Treat lens values as 2D layout equivalents, not a requirement for a physical camera. Wide 24–28 mm equivalents establish space; 35–50 mm equivalents carry natural character coverage; 70–85 mm equivalents are reserved for intimate inserts.
-- Keep the horizon and vertical architecture stable. Avoid arbitrary handheld shake. Use slow dolly, lateral track, gentle pan, rack-focus simulation and controlled parallax.
-- Camera height is measured from the floor unless noted. For Sabnam, a neutral eye-level camera is approximately 145–150 cm.
-- Screen direction should remain consistent within each movement. Use motivated cuts on her movement, eyeline or a prop action.
-- Lighting directions are described from the camera's point of view. Keep a soft key, a controlled fill and a subtle rim/separation light; do not flatten the face with equal frontal illumination.
-- Protect her transparent glasses from large white glare. Use small, controlled reflections that never obscure her eyes.
-- Use soft-edged shadows and restrained bloom. Keep highlights detailed, especially on the saree, phone screen, moon and fireworks.
+## Cinematic direction
 
-### Continuous 210-second camera / lighting / colour pass
+Use a premium Japanese 2D anime feature-film aesthetic: delicate linework, natural anatomy, carefully observed hands, expressive but restrained acting, layered hair, detailed saree folds, painted backgrounds and subtle atmospheric depth. The camera should feel intentional: wide establishing views, medium action coverage, intimate inserts and gentle push-ins/pans. Use parallax sparingly. Hospital light is cool-neutral; sunset is amber and rose; home is warm; the balcony balances cool moonlight with the warm lamp. Protect detail in the white saree, glasses, moon and fireworks.
 
-| Time / frames | Story action and camera design | Light direction and colour |
-|---|---|---|
-| 00:00–00:11 / 0–659 | Wide 24 mm-equivalent establishing view. Find Sabnam by the window; let her finish the last small duty task and take a quiet look down the corridor. A slow push introduces her before the shift ends. | Cool-neutral hospital practicals; soft late-afternoon window light camera-left; humane ivory and sage palette. |
-| 00:11–00:21 / 660–1259 | Follow her as she unties and folds the apron. In the staff room she removes the small ladies' watch and puts it into her handbag; make both bangles visible and continuous. | Soft window edge light with a warm staff-room practical. Close inserts must clearly show watch removal and safe placement. |
-| 00:21–00:28 / 1260–1679 | Medium-wide tracking shot as she collects handbag and phone, adjusts her glasses and walks out without earrings, necklace or bindi. | Cool corridor falls behind her; sunset warmth waits at the exit. Maintain full-saree silhouette. |
-| 00:28–00:39 / 1680–2339 | Exterior wide with West Bengal street detail. Sabnam stops, looks at the horizon and allows the sunset to hold the frame before she raises her phone. | Amber, burnt orange, rose and pale gold; low sun gives a soft rim without clipping. |
-| 00:39–00:48 / 2340–2879 | Over-shoulder phone framing insert, capture the photograph, then return to her face as she admires the image for a beat. | Warm side key and restrained phone-screen fill; keep the screen image readable. |
-| 00:48–00:57 / 2880–3419 | A calm travel montage with one wide street view and a side-tracking medium shot. Passing trees and buildings create gentle parallax as the sky moves from sunset to dusk. | Gold and rose transition gradually into mauve and blue; street practicals appear naturally. |
-| 00:57–01:06 / 3420–3959 | Interior-facing-door composition. She enters, places her handbag and belongings in their usual places and lets the door close softly behind her. | Warm amber practicals inside; the last dusk light remains visible through the doorway. |
-| 01:06–01:15 / 3960–4499 | Mirror-side medium shot. She briefly removes her glasses to wash her face, puts them back on and changes into comfortable home clothes. Bangles remain on; no balcony jewellery yet. | Soft diffused neutral-warm light; mirror movement must match exactly. |
-| 01:15–01:29 / 4500–5339 | Give the simple meal room to breathe: close inserts of preparing and serving food, then a calm seated view as she eats, glances outside and drinks water. | Honey-amber practical light, natural skin tones and a dusky blue window beyond. |
-| 01:29–01:39 / 5340–5939 | She clears the table, moves to the bedroom, puts on headphones, settles on the pillow and starts a gentle song. Let the camera movement slow with her. | Warm bedside practical, quiet shadows; the score becomes sparse and intimate. |
-| 01:39–01:49 / 5940–6539 | Hold on her peaceful sleeping expression. Use a gradual lighting transition and a subtle time-passage dissolve; keep room layout and pillow/hair continuity intact. | Bedside amber slowly recedes as cool moonlight grows from the window; no abrupt flash. |
-| 01:49–01:59 / 6540–7139 | Establish the full moon outside, then return to Sabnam as she wakes, sits up, brushes hair away and adjusts her glasses. | Cool silver-blue moon key with a faint warm room bounce so her face remains readable. |
-| 01:59–02:08 / 7140–7679 | Follow her quietly to drink water and back. She gathers and simply arranges her long black hair, leaving a few soft strands; bangles catch a restrained highlight. | Moonlit ambient base; a small warm practical motivates the kitchen and hallway. |
-| 02:08–02:26 / 7680–8759 | Give the change its own graceful sequence: light-maroon silk saree with intricate woven design and a distinctly different blouse; she arranges her hair, puts on jhumkas, thin chain with heart locket and small red bindi, then checks the mirror. Bangles and glasses remain. | Warm room practical as soft key; cool moonlight as rim. Show fabric and jewellery details without fashion-ad excess. |
-| 02:26–02:38 / 8760–9479 | Follow her into the balcony and reveal the sofa, wooden table, warm lamp, plants, sketchbook, pencils and *পথের পাঁচালী*. She settles comfortably and looks at the moon. | Clear 16°C winter night; deep indigo sky, cool moonlight and a cozy golden lamp pool. Gentle leaf and pallu movement only. |
-| 02:38–02:48 / 9480–10079 | Medium three-quarter view. She rests, takes in the moon and the city lights, then opens the sketchbook to a fresh page. Let the ambience and her expression carry the pause. | Moonlight softly edges her hair and saree; lamp gives the table a warm practical pool. |
-| 02:48–03:03 / 10080–10979 | Use pencil-and-paper inserts, an over-shoulder view and her alternating gaze between the sketch and real moon. The drawing progresses from outline to shading and a few stars. | Warm lamp on hands and paper, cool moon fill on her face; preserve page and pencil continuity. |
-| 03:03–03:08 / 10980–11279 | She pauses, remembers the date and reaches for her phone. Show the readable lock-screen time: 11:59 PM, 31 December 2026. Hold her anticipation without rushing. | Keep the balcony composition quiet; phone glow is soft and never obscures her eyes. |
-| 03:08–03:13 / 11280–11579 | Return to her face and phone. Let the final seconds pass in a measured, intimate countdown; the display changes precisely to 12:00 AM, 1 January 2027. | The music gently suspends at midnight. No fireworks before the clock changes. |
-| 03:13–03:30 / 11580–12599 | Immediately after midnight, show the incoming email from founder@assayflux.com with the exact approved subject and message. Hold long enough to read; Sabnam smiles, looks up as gold and soft-pink fireworks bloom, then the camera pulls back to the full balcony tableau and closing title. | Email card stays legible and understated. Fireworks add brief gold/blush reflections without overwhelming the moon. Hold the final title and reflective line before fading to black. |
+The animation is a single continuous master timeline. Use cuts, dissolves and camera transitions inside the film; do not create 50 output videos. The 50 shot IDs exist only to organize animation timing, continuity review and scene construction.
 
-### Lighting diagrams in words
+## Technical timing invariant
 
-- **Hospital window setup:** window is the soft key at camera-left, approximately 45° to Sabnam; ceiling practicals are low-intensity ambient fill; a weak warm bounce from the corridor wall separates the shadow cheek. Avoid flat front light.
-- **Staff-room accessory setup:** warm practical behind/right of camera provides a motivated warm key; window or doorway gives a cool soft edge from rear-left. Position the mirror so her hand, earring and bindi placement remain visible without hiding her face.
-- **Sunset exterior:** sun sits low behind or three-quarter behind Sabnam to create a hair and shoulder rim; sky is the broad warm fill. Use a subtle front bounce so her eyes and facial expression remain readable.
-- **Home interior:** one warm practical motivates the key, softened and placed about 45° to the subject; window supplies a cooler, weaker fill. Avoid multiple conflicting shadow directions.
-- **Moonlit bedroom:** moon/window is a cool side key, not a hard spotlight; a dim warm practical or reflected room bounce lifts the shadow side just enough to preserve facial detail.
-- **Balcony:** warm lamp is a visible practical and local key for the table/sketchbook; moonlight is a broad cool back/side source for Sabnam and the plants. Keep both sources distinct so the warm/cool contrast tells the emotional story.
-- **Fireworks:** each burst briefly adds a soft coloured rim/fill, with intensity and colour changing over a few frames. Avoid strobing or overexposing her face.
+`50 internal beats × 6 seconds = 300 seconds`  
+`300 seconds × 60 fps = 18,000 frames`  
+`Valid frame indices: 0–17,999`
 
-### Character, wardrobe and prop continuity
-
-**Hospital duty**
-- White Bengali saree with elegant red patterned border; matching red blouse; white nursing apron over the saree.
-- A small ladies' wristwatch is worn during duty. Beautiful bangles remain on both wrists throughout the whole film.
-- No earrings, no necklace and no bindi during duty. Her transparent-frame eyeglasses remain on.
-- Hair stays long, thick, naturally black, with front section softly swept back.
-- The apron is tied, untied, removed and folded as a distinct garment. The saree is never removed with it.
-
-**Staff room, after duty and before exit**
-- Sabnam carries the folded apron into the staff room and removes her small ladies' watch as soon as she reaches the room, putting it away in her handbag.
-- She does not put on earrings, a necklace or a bindi after her shift. She leaves the hospital without these adornments.
-- Her bangles remain on both wrists; do not remove them for any scene.
-- She collects her handbag and smartphone. The folded apron remains a separate item; handbag and phone are separate props.
-
-**Home and night**
-- She changes into comfortable home clothing after freshening up, keeping both bangles on.
-- Glasses come off only briefly for washing her face and go straight back on.
-- During sleep she wears headphones; hair rests naturally on the pillow.
-- After waking she drinks water and simply arranges her hair. Before the balcony, show a clear self-preparation sequence: she changes into a light-maroon silk saree with intricate design and a separately designed blouse, then wears traditional jhumka earrings, a delicate thin chain with a small heart-shaped locket and a small red bindi. Her bangles stay on both wrists. She tidies her hair simply and checks her appearance in a mirror.
-- The night balcony outfit is light-maroon silk, not the white-and-red nursing saree. Preserve the glasses, face, body proportions, silk pattern, blouse design, jewellery and hair identity across all shots.
-
-**Balcony prop map**
-- Sofa: stable position and orientation throughout.
-- Wooden table: within her natural seated reach; phone, sketchbook, pencils and book have consistent positions.
-- Warm lamp: visible practical, placed so it illuminates the drawing without hiding the book.
-- Weather continuity: West Bengal mild winter, approximately 16°C from evening through midnight. Keep the air clear and crisp, with only a gentle breeze; avoid snow, frost, heavy fog, visible breath clouds or extreme-cold staging.
-- Plants: fixed pots/locations; only leaves and small stems move subtly in the mild winter breeze. The saree pallu responds with restrained, lightweight motion.
-- Book title must read exactly *পথের পাঁচালী*; keep Bengali letterforms correct and do not substitute invented cover text.
-- Sketchbook drawing progresses consistently: blank page → moon outline → shaded moon and small stars → unfinished final drawing at midnight.
-
-### Animation and compositing quality bar
-
-- Animate at 60 FPS with intentional holds and secondary motion; do not make every element move continuously.
-- Facial acting is subtle: breathing, eye focus, blinks, small mouth changes and restrained smiles. Avoid exaggerated anime reactions.
-- Hands must maintain contact and believable grip on apron ties, earring, bindi, phone, glass, pencil and book. Props must not pop, teleport or change hands without an animated transfer.
-- Saree pleats, pallu, apron and hair follow body movement with delayed secondary motion; no clipping through arms, chair or table.
-- Use layered 2D multiplane backgrounds and restrained parallax. Camera movement must not reveal empty/unpainted edges.
-- Glasses remain transparent: reflections are small, angle-dependent and never cover the pupils.
-- Use controlled bloom, soft atmospheric depth and hand-painted texture; avoid excessive blur, lens flare, sharpening or plastic skin.
-- Keep all text legible at 1920×1080. Phone time, book title and final title are hero-readable elements.
-- Use clean antialiasing and consistent line weight; maintain model-sheet proportions and face design in every angle.
-- Sound/music timing, exact home layout, detailed prop designs and final shot-by-shot keyframes can be refined in subsequent production passes.
-
-## Canonical continuity notes
-
-- This is the sole canonical story treatment. Older story versions and conflicting story summaries are superseded.
-- The narrative is continuous. Do not divide it into nine scenes.
-- The story progresses from winter afternoon through sunset, evening, night and midnight into January 1, 2027.
-- During nursing duty, Sabnam wears a small ladies' watch and bangles on both wrists, but no earrings, necklace or bindi.
-- On reaching the staff room after duty, she removes her watch and puts it away in her handbag. She leaves the hospital without earrings, necklace or bindi; both bangles remain on throughout.
-- At home, she changes into comfortable home clothing for her meal and sleep.
-- She removes her glasses briefly while washing her face, then puts them back on.
-- After waking, she drinks water and simply arranges her hair. In a clearly shown self-preparation moment before the balcony, she changes into a light-maroon silk saree with intricate design and a distinct blouse design, then wears jhumka earrings, a thin chain with a small heart-shaped locket and a small red bindi. Her bangles remain on both wrists.
-- Her balcony contains a cozy sofa, small wooden table, warm night lamp, green plants, sketchbook, drawing pencils and *পথের পাঁচালী*.
-- At the exact New Year transition, an incoming email from founder@assayflux.com appears on Sabnam's phone, with the subject “Happy New Year, Sabnam!” and the short personal wish documented in the story. This is a canonical story event.
-- The countdown, founder's email, full moon, fireworks, closing title and final reflective line are canonical story elements.
-- Do not invent additional story events while expanding the treatment. New story details will be added with the creator.
-
-## Production master
-
-- Runtime: exactly 210 seconds.
-- Frame rate: 60 FPS.
-- Total frames: 12,600.
-- Frame indices: 0–12,599 inclusive.
-- Resolution: 1920 × 1080.
-- The 20 timed camera beats above are continuous coverage/timing units, not scenes.
+The midnight transition is fixed at film time 04:36 (frame 15,960), immediately after the 11:59 countdown beat. The final frame is frame 17,999 at 05:00.
