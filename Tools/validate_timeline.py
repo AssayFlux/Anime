@@ -31,6 +31,8 @@ def main() -> int:
         if not line.startswith("| ") or " / " not in line:
             continue
         frame_range = line.split("|", 2)[1].strip().split(" / ", 1)[1]
+        if "–" not in frame_range:
+            continue
         start_text, end_text = frame_range.split("–", 1)
         if start_text.isdigit() and end_text.isdigit():
             beat_ranges.append((int(start_text), int(end_text)))
