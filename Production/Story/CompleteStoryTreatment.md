@@ -17,11 +17,11 @@
 
 ## The story
 
-A beautiful winter afternoon slowly unfolds in West Bengal. Inside a peaceful hospital, a young Bengali nurse is finally finishing her shift. She is 24 years old, approximately 5 feet 3 inches tall, with a fair complexion carrying a subtle warm light-brown undertone, a soft oval face, expressive dark-brown eyes, a delicate nose and a gentle smile. She wears large, rounded, transparent-frame eyeglasses. Her long, thick, naturally black hair falls gracefully around her shoulders, with the front section softly swept back. **During nursing duty, she wears no bindi and no earrings.**
+A beautiful winter afternoon slowly unfolds in West Bengal. Inside a peaceful hospital, a young Bengali nurse is finally finishing her shift. She is 24 years old, approximately 5 feet 3 inches tall, with a fair complexion carrying a subtle warm light-brown undertone, a soft oval face, expressive dark-brown eyes, a delicate nose and a gentle smile. She wears large, rounded, transparent-frame eyeglasses. Her long, thick, naturally black hair falls gracefully around her shoulders, with the front section softly swept back. She wears beautiful bangles on both wrists throughout the entire story. During nursing duty she also wears a small, understated ladies' wristwatch. **During duty and after leaving the hospital, she wears no bindi, no earrings and no necklace; these are reserved for her New Year's Eve balcony look.**
 
 She is wearing a beautiful traditional Bengali white saree with an elegant red patterned border and a matching red blouse beneath her white nursing apron. She looks a little tired after a long day of caring for others, but there is a quiet peace in her expression.
 
-Standing near a hospital window, she takes a final look at the corridor. She gently unties her nursing apron, carefully removes it and folds it. Her saree settles naturally as she adjusts its pallu. She carries the folded apron into the staff room. Before leaving the hospital, she puts on her delicate traditional earrings and small red bindi. She picks up her handbag and smartphone, adjusts her glasses and walks slowly towards the hospital exit.
+Standing near a hospital window, she takes a final look at the corridor. She gently unties her nursing apron, carefully removes it and folds it. Her saree settles naturally as she adjusts its pallu. She carries the folded apron into the staff room. As she reaches the room, she removes her small ladies' wristwatch and carefully puts it away in her handbag. Her bangles remain on both wrists. She does not put on earrings, a necklace or a bindi after her shift; she keeps her look simple as she collects her handbag and smartphone, adjusts her glasses and walks slowly towards the hospital exit.
 
 Outside, the afternoon is approaching its end. The sky is filled with magnificent shades of crimson, burnt orange, soft pink and golden yellow. The setting sun rests close to the horizon, casting long, beautiful shadows across the surroundings. A gentle breeze moves through the trees.
 
@@ -31,7 +31,7 @@ For a few moments, she simply watches the sky. Her eyes reflect the warm colours
 
 As the sun slowly disappears, she makes her way home through the familiar streets. The evening lights begin to glow, and the atmosphere gradually becomes quieter.
 
-She reaches her modest, cozy home, opens the door and steps inside. She places her handbag and belongings in their usual places. After freshening up, she changes into comfortable home clothing. Her long black hair falls naturally over her shoulders, and she removes her glasses for a moment while washing her face before putting them back on.
+She reaches her modest, cozy home, opens the door and steps inside. She places her handbag and belongings in their usual places. After freshening up, she changes into comfortable home clothing. Her long black hair falls naturally over her shoulders, and she removes her glasses for a moment while washing her face before putting them back on. She keeps her bangles on both wrists; the duty watch stays put away, and she is still without earrings, necklace or bindi.
 
 She prepares a simple, comforting meal. The room is softly illuminated by warm indoor lighting. She sits at her dining table and enjoys her food without hurry. Occasionally, she looks outside the window, lost in thought. She takes a glass of water and drinks slowly.
 
@@ -51,13 +51,13 @@ She slowly awakens.
 
 For a moment, she remains still, looking towards the window. Her eyes settle on the full moon. She gently sits up, brushes her hair away from her face and adjusts her transparent eyeglasses. There is a quiet sense of wonder in her expression.
 
-She gets out of bed, freshens up and walks to the kitchen to drink a glass of water. Returning to her room, she gathers her long, thick black hair with both hands and ties it neatly using a simple hair clip. A few loose strands remain around her face.
+She gets out of bed, freshens up and walks to the kitchen to drink a glass of water. Returning to her room, she gathers her long, thick black hair with both hands and ties it simply and neatly, leaving a few soft strands around her face. Her bangles catch a faint glimmer of moonlight.
 
 She looks towards the moon again.
 
 Tonight feels different. It is peaceful, beautiful and special.
 
-She changes back into her traditional Bengali white saree with the elegant red patterned border and matching red blouse. She puts on her delicate earrings, adjusts her small red bindi and makes sure her glasses sit comfortably.
+A little later, she takes a quiet moment to get herself ready for the balcony. In a gentle, intimate dressing sequence, she changes into a beautiful light-maroon silk saree with intricate woven designs and a richly detailed border. Its blouse has a distinct design of its own, different from the blouse she wore with her nursing saree. She keeps her bangles on both wrists, then carefully puts on her traditional jhumka earrings and a delicate thin chain with a small heart-shaped locket. She places a small red bindi on her forehead, checks the look in her mirror and simply tidies her hair into a graceful, uncomplicated style. The final look is elegant and personal, never overly ornate. She puts her transparent glasses back in their comfortable position.
 
 Then she slowly walks towards her balcony.
 
@@ -193,7 +193,7 @@ This section translates the canonical story into a practical animation direction
 |---|---|---|
 | 00:00–00:07 / 0–419 | Open on a wide hospital corridor, 24 mm equivalent, camera about 150 cm high. Slow, almost imperceptible push toward Sabnam by the window. Layer corridor foreground, Sabnam and far wall for subtle parallax. | Soft neutral ceiling practicals; cool daylight from the window camera-left as the broad key; gentle warm bounce from corridor walls camera-right. Ivory and blue-grey, low contrast. |
 | 00:07–00:14 / 420–839 | Medium rear three-quarter view, 50 mm equivalent. Slow track as she unties the apron. Cut closer to her hands only on the natural action of folding it; preserve saree pallu and pleat continuity. | Window daylight gives a soft side edge; overhead fill stays neutral. Keep apron folds readable against the saree. |
-| 00:14–00:22 / 840–1319 | Follow the folded apron into the staff room. Medium shot from behind-left, then a gentle arc to a three-quarter front view as she puts on earrings and applies the small red bindi using a mirror. Brief close inserts: earring fastening, bindi placement, her eyes checking the result. | Staff-room warm practical from camera-right/back; soft daylight from camera-left. Warm ivory skin bounce. The bindi and earrings are first visible only after duty, inside the staff room. |
+| 00:14–00:22 / 840–1319 | Follow the folded apron into the staff room. Medium shot as she removes her small ladies' watch, places it safely in her handbag and checks that both bangles remain on her wrists. She leaves the room without earrings, necklace or bindi. | Staff-room warm practical from camera-right/back; soft daylight from camera-left. Warm ivory skin bounce. Keep the wristwatch removal and the continuing bangles clearly readable. |
 | 00:22–00:29 / 1320–1739 | Medium-wide exit approach, 35 mm equivalent. She gathers handbag and smartphone, checks glasses, then walks toward the exit. Camera tracks backward smoothly, maintaining her eye line and full saree silhouette. | Corridor remains cool-neutral; exterior sunset creates a warm doorway rim ahead. Gradual transition from blue-grey to amber. |
 | 00:29–00:37 / 1740–2219 | Exterior wide, 28 mm equivalent, slightly low horizon with Sabnam entering frame. Slow lateral track that settles as she stops to look at the sky. Hold enough negative space for the sunset. | Low setting sun camera-front/three-quarter, warm backlight along hair and saree edge; sky provides warm fill. Long soft shadows stretch away from the sun. |
 | 00:37–00:44 / 2220–2639 | Medium close-up, 70 mm equivalent, her eyeline toward the horizon. Slow push to her expression, then cut to an over-shoulder phone framing insert. | Warm sunset key from camera-left/front; subtle sky fill from camera-right. A narrow golden eye catchlight; preserve detail in glasses. |
@@ -207,7 +207,7 @@ This section translates the canonical story into a practical animation direction
 | 01:37–01:44 / 5820–6239 | Intimate 70 mm equivalent close-up as her head settles on the pillow; slow push and gradual stillness as she falls asleep. A gentle dissolve/time-lapse-like lighting transition marks time passing without changing the room layout. | Warm bedside amber fades gradually; cool moonlight grows from the window side. Transition from warm `#D6A66B` to moon silver/blue, never a sudden flash. |
 | 01:44–01:52 / 6240–6719 | Moonlit awakening. Start with a moon/window establishing insert, then a close-up of moonlight on her face and a medium shot as she sits up, brushes hair away and adjusts glasses. | Moon is the cool key from window camera-left; very low warm room bounce from camera-right preserves skin tone. Blue-silver highlights; eyes stay visible. |
 | 01:52–01:59 / 6720–7139 | Follow her to the kitchen for water and back. Use a quiet side-tracking medium shot; transition to a mirror/three-quarter view as she gathers hair and secures the simple clip. | Cool moonlight remains the ambient base; a small warm practical motivates the kitchen and hallway. Keep shadow direction consistent across connected spaces. |
-| 01:59–02:07 / 7140–7619 | Medium dressing composition as she changes back into the white-and-red saree, puts on earrings and bindi, and checks her glasses. Use respectful, non-voyeuristic framing: medium and detail shots of fabric, earring clasp and bindi, never intrusive body framing. | Warm room practical as soft key; moonlight as cool back/rim from window. White saree must retain fold detail; red border stays rich and controlled. |
+| 01:59–02:07 / 7140–7619 | A dedicated self-preparation passage: medium and close inserts as she changes into the light-maroon silk saree with intricate design and its distinctively designed blouse, simply arranges her hair, fastens her jhumka earrings, puts on the thin chain with its small heart locket, applies her small red bindi and checks herself in the mirror. Her bangles stay on both wrists. | Warm room practical as soft key; moonlight as cool back/rim from window. Let the silk catch restrained highlights; preserve the intricate weave, blouse design and small jewellery details without over-gloss. |
 | 02:07–02:14 / 7620–8039 | Balcony reveal: begin over her shoulder as she enters, then gently arc to a wide three-quarter composition showing sofa, table, lamp, plants, sketchbook, pencils and *পথের পাঁচালী*. End with her sitting and looking at the moon. | Warm lamp practical camera-right/front lights table and hands; moonlight from camera-left/back edges her hair and saree. Deep indigo sky, silver moon, restrained golden pool. |
 | 02:14–02:22 / 8040–8519 | Drawing passage: close insert of pencil and paper, over-shoulder view of the moon sketch, then a medium close-up alternating her gaze between drawing and real moon. Slow, subtle push; plants move gently in foreground parallax. | Lamp is the warm motivated key over sketchbook and fingers; moon is cool soft fill on face and saree. Glasses get a tiny moon reflection offset from pupils. |
 | 02:22–02:30 / 8520–8999 | Countdown, midnight, founder's email, fireworks and ending. Use a clear readable phone insert for 11:59 PM, return to her face, hold the final seconds, show 12:00 AM, then immediately reveal a new-email notification and a readable close insert of the message from founder@assayflux.com. Hold on her touched smile before tilting/panning with her eyeline to fireworks. Finish with a slow pullback to the complete balcony tableau and title/fade. | Keep the moonlit indigo base. The phone briefly gives a soft, neutral screen glow on her face; the email card is clean, warm-white and legible without looking like an advertisement. Fireworks create brief gold and blush-pink moving accents on her eyes, glasses and saree; never replace the moon key. Title in warm gold with soft restrained glow; fade to black. |
@@ -226,22 +226,23 @@ This section translates the canonical story into a practical animation direction
 
 **Hospital duty**
 - White Bengali saree with elegant red patterned border; matching red blouse; white nursing apron over the saree.
-- No earrings and no bindi during duty. Her transparent-frame eyeglasses remain on.
+- A small ladies' wristwatch is worn during duty. Beautiful bangles remain on both wrists throughout the whole film.
+- No earrings, no necklace and no bindi during duty. Her transparent-frame eyeglasses remain on.
 - Hair stays long, thick, naturally black, with front section softly swept back.
 - The apron is tied, untied, removed and folded as a distinct garment. The saree is never removed with it.
 
 **Staff room, after duty and before exit**
-- Sabnam carries the folded apron into the staff room.
-- She puts on her traditional earrings and small red bindi here, after nursing duty has ended and before leaving the hospital.
-- Show the action clearly: retrieve earrings, fasten them, take/apply the bindi, check placement in a mirror. Do not show earrings or bindi during earlier duty shots.
+- Sabnam carries the folded apron into the staff room and removes her small ladies' watch as soon as she reaches the room, putting it away in her handbag.
+- She does not put on earrings, a necklace or a bindi after her shift. She leaves the hospital without these adornments.
+- Her bangles remain on both wrists; do not remove them for any scene.
 - She collects her handbag and smartphone. The folded apron remains a separate item; handbag and phone are separate props.
 
 **Home and night**
-- She changes into comfortable home clothing after freshening up.
+- She changes into comfortable home clothing after freshening up, keeping both bangles on.
 - Glasses come off only briefly for washing her face and go straight back on.
 - During sleep she wears headphones; hair rests naturally on the pillow.
-- After waking she drinks water, ties her hair with a simple clip and changes back into the same canonical white-and-red Bengali saree, earrings and bindi before going to the balcony.
-- Preserve the glasses, face, body proportions, saree border pattern, jewellery design and hair identity across all shots.
+- After waking she drinks water and simply arranges her hair. Before the balcony, show a clear self-preparation sequence: she changes into a light-maroon silk saree with intricate design and a separately designed blouse, then wears traditional jhumka earrings, a delicate thin chain with a small heart-shaped locket and a small red bindi. Her bangles stay on both wrists. She tidies her hair simply and checks her appearance in a mirror.
+- The night balcony outfit is light-maroon silk, not the white-and-red nursing saree. Preserve the glasses, face, body proportions, silk pattern, blouse design, jewellery and hair identity across all shots.
 
 **Balcony prop map**
 - Sofa: stable position and orientation throughout.
@@ -269,11 +270,11 @@ This section translates the canonical story into a practical animation direction
 - This is the sole canonical story treatment. Older story versions and conflicting story summaries are superseded.
 - The narrative is continuous. Do not divide it into nine scenes.
 - The story progresses from winter afternoon through sunset, evening, night and midnight into January 1, 2027.
-- During nursing duty, Sabnam wears no earrings and no bindi.
-- After duty ends, she removes and folds the apron, enters the staff room, puts on her earrings and small red bindi, collects her handbag and smartphone, and leaves.
+- During nursing duty, Sabnam wears a small ladies' watch and bangles on both wrists, but no earrings, necklace or bindi.
+- On reaching the staff room after duty, she removes her watch and puts it away in her handbag. She leaves the hospital without earrings, necklace or bindi; both bangles remain on throughout.
 - At home, she changes into comfortable home clothing for her meal and sleep.
 - She removes her glasses briefly while washing her face, then puts them back on.
-- After waking, she freshens up, drinks water, ties her hair with a simple clip, and changes back into her Bengali saree with earrings and bindi before going to the balcony.
+- After waking, she drinks water and simply arranges her hair. In a clearly shown self-preparation moment before the balcony, she changes into a light-maroon silk saree with intricate design and a distinct blouse design, then wears jhumka earrings, a thin chain with a small heart-shaped locket and a small red bindi. Her bangles remain on both wrists.
 - Her balcony contains a cozy sofa, small wooden table, warm night lamp, green plants, sketchbook, drawing pencils and *পথের পাঁচালী*.
 - At the exact New Year transition, an incoming email from founder@assayflux.com appears on Sabnam's phone, with the subject “Happy New Year, Sabnam!” and the short personal wish documented in the story. This is a canonical story event.
 - The countdown, founder's email, full moon, fireworks, closing title and final reflective line are canonical story elements.
