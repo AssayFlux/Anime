@@ -39,15 +39,42 @@
       "path": "Production/CharacterDesign/References/AF_CHARACTER_001_Concept.svg",
       "status": "draft_needs_refinement_against_uploaded_reference"
     },
-    "front_portrait": { "path": null, "status": "not_created" },
-    "three_quarter_portrait": { "path": null, "status": "not_created" },
-    "side_profile": { "path": null, "status": "not_created" },
-    "full_body_sheet": { "path": null, "status": "source_sheet_available_master_turnaround_pending" },
-    "expression_sheet": { "path": null, "status": "source_examples_available_clean_consistent_sheet_pending" },
-    "hair_reference": { "path": null, "status": "source_examples_available_detail_sheet_pending" },
-    "glasses_reference": { "path": null, "status": "not_created" },
-    "saree_reference": { "path": null, "status": "source_examples_available_detail_sheet_pending" },
-    "rigging_reference": { "path": null, "status": "not_created" }
+    "front_portrait": {
+      "path": null,
+      "status": "not_created"
+    },
+    "three_quarter_portrait": {
+      "path": null,
+      "status": "not_created"
+    },
+    "side_profile": {
+      "path": null,
+      "status": "not_created"
+    },
+    "full_body_sheet": {
+      "path": null,
+      "status": "source_sheet_available_master_turnaround_pending"
+    },
+    "expression_sheet": {
+      "path": null,
+      "status": "source_examples_available_clean_consistent_sheet_pending"
+    },
+    "hair_reference": {
+      "path": null,
+      "status": "source_examples_available_detail_sheet_pending"
+    },
+    "glasses_reference": {
+      "path": null,
+      "status": "not_created"
+    },
+    "saree_reference": {
+      "path": null,
+      "status": "source_examples_available_detail_sheet_pending"
+    },
+    "rigging_reference": {
+      "path": null,
+      "status": "not_created"
+    }
   },
   "source_photo": {
     "provided_to_current_workspace": false,
@@ -60,5 +87,7 @@
     "proportions_approved": false,
     "user_approval_recorded": false
   },
-  "continuity_policy": "All shots and assets must use AF_CHARACTER_001 and follow CharacterConsistencyRules.md. The uploaded illustration is the current visual guide; the latest written prompt controls mandatory identity features. No visual asset is approved solely because a reference file exists."
+  "continuity_policy": "All shots and assets must use AF_CHARACTER_001 and follow CharacterConsistencyRules.md. The uploaded illustration is the current visual guide; the latest written prompt controls mandatory identity features. No visual asset is approved solely because a reference file exists.",
+  "display_name": "Sabnam",
+  "character_display_name": "Sabnam"
 }
