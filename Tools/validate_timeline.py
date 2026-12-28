@@ -20,10 +20,10 @@ def main() -> int:
     # Check known locked values without depending on incidental JSON key naming.
     raw = json.dumps(data).lower()
     checks = {
-        "150-second runtime": "150" in raw,
+        "210-second runtime": data.get("runtime_seconds") == 210 and data.get("runtime_timecode") == "00:03:30",
         "60 FPS": "60" in raw,
         "1920x1080": "1920" in raw and "1080" in raw,
-        "9000-frame output": "9000" in raw,
+        "12600-frame output": data.get("total_frames") == 12600 and data.get("frame_range_inclusive", {}).get("end") == 12599,
     }
     failed = False
     for label, ok in checks.items():
@@ -34,7 +34,7 @@ def main() -> int:
         print(f"{'PASS' if exists else 'FAIL'}: {relative}")
         failed |= not exists
     script = (ROOT / "Animation/GodotProject/scripts/film.gd").read_text(encoding="utf-8")
-    for token in ("const FPS := 60", "const TOTAL_FRAMES := 9000", "const WIDTH := 1920", "const HEIGHT := 1080", "const DURATION := 150.0"):
+    for token in ("const FPS := 60", "const TOTAL_FRAMES := 12600", "const WIDTH := 1920", "const HEIGHT := 1080", "const DURATION := 210.0"):
         ok = token in script
         print(f"{'PASS' if ok else 'FAIL'}: Godot timeline constant {token}")
         failed |= not ok
