@@ -87,11 +87,30 @@ func _draw() -> void:
     var y := 760.0 + sin(film_time * 1.1) * 3.0
     _draw_blocking_character(Vector2(x, y), night, film_time)
 
+    # Midnight: an incoming email from the founder appears immediately after 12:00 AM.
+    if film_time >= 146.0:
+        _draw_new_year_email()
+
     # Minimal shot metadata helps the team review the continuous animatic.
     draw_string(ThemeDB.fallback_font, Vector2(52, 72), "SABNAM — ANIMATIC BLOCKOUT", HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color(1, 1, 1, 0.62))
     draw_string(ThemeDB.fallback_font, Vector2(52, 106), "%s  |  %02d:%02d" % [BEATS[beat_index].name, int(film_time) / 60, int(film_time) % 60], HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(1, 1, 1, 0.55))
     draw_rect(Rect2(52, 1018, 1816, 5), Color(1, 1, 1, 0.22))
     draw_rect(Rect2(52, 1018, 1816.0 * film_time / DURATION, 5), Color("#f2c66a"))
+
+func _draw_new_year_email() -> void:
+    # Stylised phone/email insert placeholder; final UI art will be replaced in polish.
+    var panel := Rect2(1110, 250, 650, 430)
+    draw_rect(panel, Color(0.035, 0.055, 0.09, 0.78))
+    draw_rect(Rect2(1122, 262, 626, 406), Color("#f7f4ec"))
+    draw_rect(Rect2(1122, 262, 626, 66), Color("#e7edf3"))
+    draw_string(ThemeDB.fallback_font, Vector2(1150, 305), "NEW EMAIL", HORIZONTAL_ALIGNMENT_LEFT, -1, 24, Color("#26334a"))
+    draw_string(ThemeDB.fallback_font, Vector2(1150, 370), "From: founder@assayflux.com", HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color("#26334a"))
+    draw_string(ThemeDB.fallback_font, Vector2(1150, 420), "Subject: Happy New Year, Sabnam!", HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color("#26334a"))
+    draw_line(Vector2(1150, 448), Vector2(1718, 448), Color("#d7d9dc"), 2)
+    draw_string(ThemeDB.fallback_font, Vector2(1150, 492), "Sabnam, Happy New Year!", HORIZONTAL_ALIGNMENT_LEFT, -1, 24, Color("#26334a"))
+    draw_string(ThemeDB.fallback_font, Vector2(1150, 535), "May this year bring you happiness,", HORIZONTAL_ALIGNMENT_LEFT, -1, 21, Color("#26334a"))
+    draw_string(ThemeDB.fallback_font, Vector2(1150, 570), "courage, and beautiful growth.", HORIZONTAL_ALIGNMENT_LEFT, -1, 21, Color("#26334a"))
+    draw_string(ThemeDB.fallback_font, Vector2(1150, 615), "Wishing you a wonderful year ahead.", HORIZONTAL_ALIGNMENT_LEFT, -1, 21, Color("#26334a"))
 
 func _beat_at(t: float) -> int:
     for i in range(BEATS.size()):
