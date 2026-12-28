@@ -95,9 +95,14 @@ const TOTAL_FRAMES=18000,SHOT_FRAMES=360;
 let frameCursor=0,lastUiShot=-1,exporting=false;
 function timecode(frame){const seconds=Math.floor(frame/FPS);return String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0")}
 function drawFrame(globalFrame){
+  if(!window.SABNAM_ASSET_POOL) throw new Error("Canonical Sabnam asset pool was not loaded.");
   const frame=Math.max(0,Math.min(TOTAL_FRAMES-1,Math.floor(globalFrame)));
   idx=Math.min(S.length-1,Math.floor(frame/SHOT_FRAMES));
   const localFrame=frame-starts[idx],shot=S[idx],t=localFrame/SHOT_FRAMES;
+  const assetBundle=window.SABNAM_ASSET_POOL.getShotAssets(shot[2]);
+  const pendingRefs=(window.SABNAM_ASSET_POOL.pending_references||[]).length;
+  const assetStatus=$("assetPoolStatus");
+  if(assetStatus) assetStatus.textContent="Scene assets: "+assetBundle.costumeAsset.name+" · "+assetBundle.environmentAsset.name+" · "+assetBundle.propAssets.length+" pooled props/effects · references: "+assetBundle.references.length+" linked; "+pendingRefs+" source images still awaiting visual review.";
   bg(shot[2]);
   if(!["sky","phone","midnight","email","title"].includes(shot[2]))girl(shot[2],t);
   if(idx===49)overlay("title",t);else overlay(shot[2],t);
