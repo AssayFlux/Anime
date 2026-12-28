@@ -99,7 +99,7 @@ function drawFrame(globalFrame){
   const frame=Math.max(0,Math.min(TOTAL_FRAMES-1,Math.floor(globalFrame)));
   idx=Math.min(S.length-1,Math.floor(frame/SHOT_FRAMES));
   const localFrame=frame-starts[idx],shot=S[idx],t=localFrame/SHOT_FRAMES;
-  const assetBundle=window.SABNAM_ASSET_POOL.getShotAssets(shot[2]);
+  const assetBundle=window.SABNAM_ASSET_POOL.getShotAssets(shot[2],idx);
   const pendingRefs=(window.SABNAM_ASSET_POOL.pending_references||[]).length;
   const assetStatus=$("assetPoolStatus");
   if(assetStatus) assetStatus.textContent="Scene assets: "+assetBundle.costumeAsset.name+" · "+assetBundle.environmentAsset.name+" · "+assetBundle.propAssets.length+" pooled props/effects · references: "+assetBundle.references.length+" linked; "+pendingRefs+" source images still awaiting visual review.";
