@@ -1,30 +1,48 @@
-# Original Soundtrack Cue Sheet
+# Original Sound and Music Cue Sheet
 
-**Mood:** subtle, sweet, intimate, quietly hopeful.  
-**Format:** original instrumental only; 48 kHz / 24-bit / stereo.  
-**Palette:** soft piano-like harmonic notes, a warm sustained chord bed and a barely audible shimmer. No vocals, heavy drums, trailer hits or borrowed melodies.
+**Mood:** subtle, sweet, intimate and quietly hopeful.  
+**Runtime:** 05:00.  
+**Browser implementation:** Web Audio API plus original/licensed local audio assets.  
+**Mix target:** clear, restrained stereo playback; no harsh peaks.
 
-| Film time | Direction |
+## Sound palette
+
+- A soft felt-piano-like motif, represented initially with gentle Web Audio tones.
+- Warm sustained pads and occasional delicate string-like texture.
+- Quiet hospital room tone, corridor movement and distant footsteps.
+- Saree/apron fabric, bangles, handbag and watch handling.
+- Winter evening air, distant birds and soft neighborhood ambience.
+- Home door, kitchen utensils, water, plate and quiet dining room.
+- Soft bedding, room tone and night ambience.
+- Pencil on paper, book pages, phone handling and a single delicate email chime.
+- Distant, soft fireworks—never harsh explosions.
+
+No vocals, heavy drums, trailer hits or borrowed/copyrighted melodies. Music must remain below meaningful foley.
+
+## Five-minute cue map
+
+| Film time | Story / sound |
 |---|---|
-| 00:00–00:28 | Very restrained hospital opening; keep room tone, apron/fabric foley and the small watch/bangle handling audible. |
-| 00:28–00:57 | Gentle piano phrase opens through the winter sunset, photograph and journey home; light outdoor ambience. |
-| 00:57–01:29 | Warm domestic harmony; let arrival, freshening, meal preparation and the unhurried dinner breathe. |
-| 01:29–01:49 | Thin the arrangement as Sabnam tidies, settles with headphones and falls asleep; use a gradual warm-to-moonlit transition. |
-| 01:49–02:08 | Delicate notes and quiet night ambience for awakening, water and hair; bring warmth into the dedicated balcony dressing sequence. |
-| 02:08–02:48 | Main motif returns gently for the balcony reveal, settling into the sofa and moon drawing. |
-| 02:48–03:08 | Keep the music intimate as she notices New Year's Eve and checks the 11:59 PM phone display; allow anticipation to build without a dramatic rise. |
-| 03:08–03:13 | Final countdown; gently suspend the harmony as the display changes to midnight. |
-| 03:13–03:30 | Immediately after midnight, one original, delicate two-note email chime. Briefly dip the music while Sabnam reads, then let a tender lift support her smile, fireworks, title and final line. |
-
-The automated score generator is a first original temp-score bed, not a final performed piano recording. Replace or refine it in an editable DAW project during sound finishing. Keep all music and effects licensed or original.
-
+| 00:00–00:30 | Hospital afternoon: restrained motif, room tone, distant corridor activity and gentle nursing-work details. |
+| 00:30–01:06 | Staff room and winter exit: apron fold, watch placed in handbag, bangles, footsteps and dusk ambience. |
+| 01:06–01:42 | Sunset journey and arrival home: warm piano phrase, breeze, distant neighborhood ambience, door and handbag. |
+| 01:42–02:30 | Home routine and meal: quiet washing, kitchen utensils, steam/meal atmosphere and peaceful dinner. |
+| 02:30–03:06 | Bedroom rest and awakening: music thins, soft room tone, glasses placed beside bed and put back on after sitting up. |
+| 03:06–03:42 | Getting ready: fabric movement, hair and jewellery details; main motif returns with warmth. |
+| 03:42–04:24 | Balcony and moon drawing: gentle night breeze, distant city ambience, book pages and pencil strokes. |
+| 04:24–04:42 | 11:59 PM and final countdown: keep the music intimate; create anticipation without a dramatic rise. |
+| 04:42–05:00 | Midnight, fireworks and email: subtle harmonic lift, one original two-note notification, brief music dip while she reads, then a tender resolution under the final title and quote. |
 
 ## Midnight email continuity
 
-At the instant the phone changes to **12:00 AM — 1 JANUARY 2027**, show a new email from **founder@assayflux.com**. Use one soft two-note notification chime, then keep the music slightly lower while Sabnam reads:
+Immediately after the display changes to **12:00 AM — 1 January 2027**, show the new email from **founder@assayflux.com** and play one short, soft two-note chime.
 
 **Subject:** Happy New Year, Sabnam!
 
 > Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.
 
-The email must be readable on screen and the sender/subject/body must match the canonical story and film specification exactly. Do not add a second notification or a spoken voiceover.
+The sender, subject and body must match exactly. Do not add a second notification or spoken voiceover.
+
+## Web Audio implementation notes
+
+Use gain envelopes to avoid clicks. Keep ambience low and continuous across cuts where appropriate. Use deterministic cue start frames so playback and clip export stay synchronized. Browser autoplay policies require audio to begin only after a user gesture such as pressing Play. If a browser cannot record the audio mix into the canvas capture stream, combine the audio and video tracks with browser MediaStream APIs and verify the resulting file before export.
