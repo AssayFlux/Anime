@@ -39,3 +39,34 @@ jobs:
           name: frames-${{ matrix.chunk }}
           path: chunk_${{ matrix.chunk }}/
           retention-days: 7
+
+  assemble-and-verify:
+    needs: render-chunks
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download all rendered frame chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          merge-multiple: true
+          path: frames
+      - name: Install audio and video dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install numpy
+      - name: Generate original gentle score
+        run: python Tools/compose_soundtrack.py --output Audio/Masters/sabnam_original_score.wav
+      - name: Assemble master
+        run: python Tools/assemble_video.py
+      - name: Verify delivery properties
+        run: python Tools/verify_master.py Exports/Final/Sabnam_Master.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Sabnam-Final-Master
+          path: |
+            Exports/Final/Sabnam_Master.mp4
+            Audio/Masters/sabnam_original_score.wav
+          retention-days: 30
