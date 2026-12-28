@@ -22,13 +22,13 @@
 The sole canonical story and its detailed production treatment are documented in [CompleteStoryTreatment.md](Story/CompleteStoryTreatment.md).
 
 The document now includes:
-- The complete canonical narrative with the post-duty staff-room accessory action.
+- The complete canonical narrative with the staff-room watch-removal action and the separate New Year's Eve balcony dressing sequence.
 - A 20-part continuous 150-second camera and lighting pass, with frame ranges.
 - Lens-equivalent choices, camera height, movement, composition and focus guidance.
 - A colour script with palette references for hospital, sunset, home, bedroom, balcony and fireworks.
 - The midnight email beat: immediately after 12:00 AM, a readable new email from **founder@assayflux.com**, subject **“Happy New Year, Sabnam!”**, body: “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
 - Lighting direction for every major environment and emotional transition.
-- Wardrobe, accessory, prop, character and drawing continuity.
+- Wardrobe, accessory, prop, character and drawing continuity: duty watch removed on reaching the staff room; bangles remain on both wrists throughout; jhumkas, heart-locket chain and bindi appear only for the balcony look; night outfit is light-maroon patterned silk with a distinct blouse design.
 - 2D animation, compositing and quality-control requirements.
 
 The timed units are coverage/timing beats, not scenes. Do not divide the film into nine scenes.
@@ -44,12 +44,12 @@ The timed units are coverage/timing beats, not scenes. Do not divide the film in
 - Preserve the founder's email address, subject and exact approved message across story, shot, UI and sound documents.
 - Any future timing revision must still total exactly 9,000 frames.
 
-## Critical wardrobe rule
+## Critical wardrobe and accessory continuity
 
-- During nursing duty: white Bengali saree with red patterned border, matching red blouse, white nursing apron; **no earrings and no bindi**.
-- After duty ends: she removes and folds the apron, enters the staff room, puts on her traditional earrings and small red bindi, collects her handbag and smartphone, then leaves.
-- At home she changes into comfortable home clothing.
-- After waking at night she changes back into the saree and puts on earrings and bindi before going to the balcony.
+- During nursing duty: white Bengali saree with red patterned border, matching red blouse and white nursing apron; a small ladies' watch; bangles on both wrists. No earrings, necklace or bindi.
+- On reaching the staff room after duty: remove the ladies' watch and put it away in her handbag. Keep both bangles on. Do not add jewellery or bindi after the shift; she leaves the hospital without them.
+- At home she changes into comfortable home clothing and keeps both bangles on.
+- Before the New Year's Eve balcony: show Sabnam getting herself ready, simply arranging her hair and changing into a light-maroon silk saree with intricate design and a blouse with a distinct design. Only for this balcony look does she wear jhumka earrings, a delicate thin chain with a small heart-shaped locket and a small red bindi.
 - Her glasses remain on except briefly while washing her face.
 
 ## Production quality
