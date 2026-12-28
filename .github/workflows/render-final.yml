@@ -33,7 +33,7 @@ jobs:
           END=$((START + 599))
           if [ "$END" -gt 8999 ]; then END=8999; fi
           mkdir -p "chunk_${CHUNK}"
-          godot4 --headless --path Animation/GodotProject -- --render-start="$START" --render-end="$END" --output="../../chunk_${CHUNK}"
+          godot4 --headless --path Animation/GodotProject -- --render-start="$START" --render-end="$END" --output="res://../../chunk_${CHUNK}"
       - uses: actions/upload-artifact@v4
         with:
           name: frames-${{ matrix.chunk }}
