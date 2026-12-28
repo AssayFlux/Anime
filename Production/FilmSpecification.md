@@ -13,7 +13,7 @@
 | Resolution | 1920 × 1080 |
 | Story structure | One continuous story |
 | Setting | West Bengal, India |
-| Story period | Winter afternoon, December 31, 2026 through midnight into January 1, 2027 |
+| Story period | Mild West Bengal winter afternoon/evening, December 31, 2026 through midnight into January 1, 2027 |
 | Animation format | Editable, reusable 2D animation |
 | Engine/tooling direction | Godot 4 / GDScript, Python automation and FFmpeg |
 
@@ -38,6 +38,7 @@ The timed units are coverage/timing beats, not scenes. Do not divide the film in
 - Exactly 150 seconds at 60 FPS: 9,000 frames, indexed 0–8,999.
 - Final master resolution: 1920 × 1080.
 - Preserve the canonical progression from afternoon to sunset, evening, night and midnight.
+- Weather continuity: West Bengal winter, approximately 16°C from evening through night; clear, crisp air and a gentle breeze, never severe cold.
 - Build editable, reusable 2D animation; not a slideshow or one-shot AI video.
 - Use motivated camera movement, controlled parallax and continuous narrative flow.
 - Maintain Sabnam's character identity and all wardrobe/prop continuity.
@@ -51,6 +52,14 @@ The timed units are coverage/timing beats, not scenes. Do not divide the film in
 - At home she changes into comfortable home clothing and keeps both bangles on.
 - Before the New Year's Eve balcony: show Sabnam getting herself ready, simply arranging her hair and changing into a light-maroon silk saree with intricate design and a blouse with a distinct design. Only for this balcony look does she wear jhumka earrings, a delicate thin chain with a small heart-shaped locket and a small red bindi.
 - Her glasses remain on except briefly while washing her face.
+
+## New Year's Eve weather and atmosphere
+
+- Location and season: West Bengal, India, winter, December 31, 2026.
+- Evening-to-night ambient temperature: approximately **16°C**.
+- Portray a mild, comfortable winter: clear crisp air, a gentle occasional breeze, subtle plant-leaf and saree-pallu movement, and a cozy warm balcony lamp.
+- Do not depict snow, frost, heavy fog, visible breath clouds or severe cold. Avoid summer-like heat, humidity haze or monsoon rain.
+- Preserve the contrast between cool moonlight and warm practical lighting.
 
 ## Production quality
 
