@@ -6,7 +6,7 @@
 **Age:** 24  
 **Origin:** Bengali woman from West Bengal, India  
 **Approximate height:** 160 cm  
-**Visual reference:** `References/file_000000002edc9211b4126dd4381d0375.png`
+**Visual reference:** `References/Sabnam-Character-Sheet.png` (current repository filename; detailed visual audit pending)
 
 ## Identity
 
