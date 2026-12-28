@@ -1,0 +1,30 @@
+name: Generate Sabnam AI artwork
+on:
+  push:
+    paths:
+      - 'Production/AIArtRequest.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sabnam-ai-art
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Generate consistent reference-led artwork
+        env:
+          REPLICATE_API_TOKEN: ${{ secrets.REPLICATE_API_TOKEN }}
+        run: python Tools/generate_ai_art.py
+      - name: Commit generated artwork for review
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Animation/GodotProject/assets/characters/sabnam Animation/GodotProject/assets/backgrounds Animation/GodotProject/assets/props/story_props.png Production/AIArtGenerationReport.json
+          git commit -m "Generate Sabnam AI artwork review pack"
+          git push
