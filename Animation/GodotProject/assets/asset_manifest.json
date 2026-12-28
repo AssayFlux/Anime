@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "film": "The Queen of Her Own Quiet Little World",
+  "character": "Sabnam",
+  "status": "artwork_pending",
+  "delivery_target": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_seconds": 150,
+    "frames": 9000,
+    "format": "layered 2D artwork with transparent PNG exports"
+  },
+  "approval_policy": "Every required asset must be present, reviewed against the character bible, and marked approved before a final-quality render can run.",
+  "assets": [
+    {
+      "id": "sabnam_master_model",
+      "description": "On-model full-body front, three-quarter, profile and rear views; preserve face, large translucent glasses, hairline, body proportions and both-wrist bangles.",
+      "source": "Animation/KritaSource/Sabnam/Sabnam_Master_Model.kra",
+      "exports": ["Animation/GodotProject/assets/characters/sabnam/model_front.png", "Animation/GodotProject/assets/characters/sabnam/model_three_quarter.png", "Animation/GodotProject/assets/characters/sabnam/model_profile.png", "Animation/GodotProject/assets/characters/sabnam/model_rear.png"],
+      "status": "pending",
+      "approved": false
+    },
+    {
+      "id": "sabnam_expression_atlas",
+      "description": "Neutral, gentle smile, thoughtful, tired-after-shift, sleepy, surprised-by-midnight-email and warm-smile expressions; glasses and facial identity consistent.",
+      "source": "Animation/KritaSource/Sabnam/Sabnam_Expressions.kra",
+      "exports": ["Animation/GodotProject/assets/characters/sabnam/expressions.png"],
+      "status": "pending",
+      "approved": false
+    },
+    {
+      "id": "wardrobe_and_pose_library",
+      "description": "Layer-separated duty saree/apron, home clothes, light-maroon silk balcony saree with distinct blouse, hands, wrists and jewellery. Bangles on both wrists in every outfit; watch only during duty and removed in staff room; jhumkas, heart locket and bindi only in balcony look.",
+      "source": "Animation/KritaSource/Sabnam/Sabnam_Wardrobe_Poses.kra",
+      "exports": ["Animation/GodotProject/assets/characters/sabnam/wardrobe_duty.png", "Animation/GodotProject/assets/characters/sabnam/wardrobe_home.png", "Animation/GodotProject/assets/characters/sabnam/wardrobe_balcony.png"],
+      "status": "pending",
+      "approved": false
+    },
+    {
+      "id": "environment_paintings",
+      "description": "Painted hospital corridor and staff room, West Bengal winter sunset street, warm home/bedroom, and balcony with plants, warm lamp, full moon and clear 16-degree winter night.",
+      "source": "Animation/KritaSource/Environments/Sabnam_Environments.kra",
+      "exports": ["Animation/GodotProject/assets/backgrounds/hospital.png", "Animation/GodotProject/assets/backgrounds/sunset_street.png", "Animation/GodotProject/assets/backgrounds/home.png", "Animation/GodotProject/assets/backgrounds/balcony.png"],
+      "status": "pending",
+      "approved": false
+    },
+    {
+      "id": "story_props",
+      "description": "Layered phone/email screen, handbag and watch, water glass, meal items, sofa, plants, warm lamp, sketchbook, pencils and Bengali book cover for পথের পাঁচালী.",
+      "source": "Animation/KritaSource/Props/Sabnam_Story_Props.kra",
+      "exports": ["Animation/GodotProject/assets/props/story_props.png"],
+      "status": "pending",
+      "approved": false
+    }
+  ],
+  "final_render_authorized": false
+}
