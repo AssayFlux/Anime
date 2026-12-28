@@ -10,6 +10,10 @@
 
 The reference folder contains six supplied image files. The current character-sheet filename is Sabnam-Character-Sheet.png; the image contents still require a full visual audit. Written constraints override inconsistent reference details.
 
+## Asset-pool lock — every shot
+
+Before designing, drawing, animating or rendering any recurring character, costume, prop, environment or effect, consult `Production/AssetPool/ASSET_POOL.md` and `Production/AssetPool/asset-pool.json`. Use the stable asset ID and open its linked reference image first. Reuse the same approved artwork across all shots; do not create a new interpretation per shot. If the reference has not been visually inspected, mark that asset pending and do not guess its design. The visual audit is `References/VISUAL_REFERENCE_AUDIT.md`.
+
 ## Identity lock — every shot
 
 - Same soft oval face, cheek shape, jawline and facial landmarks.
