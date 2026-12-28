@@ -16,21 +16,21 @@ The current Animation/HybridWeb/film.js draws a procedural geometric animatic. I
 | Story | CompleteStoryTreatment.md | Five-minute story and 50 internal beats |
 | Film specification | Markdown and JSON | Five-minute / 18,000-frame lock |
 | Character design | Bible, identity, palette, proportions, outfit, expression, animation, consistency, manifest | Present; stale source paths identified |
-| Visual references | Six image assets plus folder README | Present; generic filenames; content-level visual catalogue still required |
+| Visual references | Six image assets plus folder README | All six descriptively named and assigned; three visually inspected directly, three roles user-confirmed |
 | Sound | SoundtrackCueSheet.md | Cue plan exists; actual synchronized soundtrack is not implemented |
 | Automation | No workflow in audited tree | Missing before this update |
 | Landing page | No root README in audited tree | Missing before this update |
 
 ## Reference files currently present
 
-- Images.jpg
+- Sunset-Homecoming.jpg
 - Hospital-Corridor.jpg
 - Balcony-Night.jpg
-- Images-3.png
-- Images-4.png
+- Dining-Kitchen.png
+- Sabnam-Bedroom.png
 - Sabnam-Model-Sheet.png
 
-The earlier path file_000000002edc9211b4126dd4381d0375.png and Sabnam_Concept.svg are not in the current directory listing. Do not silently map either old path to a different image. Preserve the original files until each image has been visually inspected and given a grounded descriptive filename.
+The earlier path file_000000002edc9211b4126dd4381d0375.png and Sabnam_Concept.svg are not in the current directory listing. Do not silently map either old path to a different image. The six current reference files have descriptive filenames. The three user-identified home references still require direct visual-detail QA.
 
 ## Story and character locks verified
 
@@ -76,4 +76,4 @@ The canonical story, film specification, browser studio README, character bible,
 
 ## Character & thing pool update
 
-A canonical reusable asset registry now lives at `Production/AssetPool/asset-pool.json`, with a human-readable guide at `Production/AssetPool/ASSET_POOL.md`. It assigns stable IDs to Sabnam, costume states, recurring props, environments and effects. Three of the six visual references were inspected: the character sheet, hospital corridor and balcony night environment. The remaining three are explicitly marked pending. The GitHub Actions workflow now validates the asset-pool JSON and confirms all referenced image paths exist before attempting a render.
+A canonical reusable asset registry now lives at `Production/AssetPool/asset-pool.json`, with a human-readable guide at `Production/AssetPool/ASSET_POOL.md`. It assigns stable IDs to Sabnam, costume states, recurring props, environments and effects. Three references were visually inspected directly (character sheet, hospital corridor and balcony night). The remaining three have user-confirmed roles: journey-home sunset, attached kitchen/dining area and simple Indian bedroom; direct visual-detail QA remains. The GitHub Actions workflow now validates the asset-pool JSON and confirms all referenced image paths exist before attempting a render.
