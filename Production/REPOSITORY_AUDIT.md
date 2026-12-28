@@ -24,11 +24,11 @@ The current Animation/HybridWeb/film.js draws a procedural geometric animatic. I
 ## Reference files currently present
 
 - Images.jpg
-- Images-2.jpg
-- Images-3.jpg
+- Hospital-Corridor.jpg
+- Balcony-Night.jpg
 - Images-3.png
 - Images-4.png
-- Sabnam-Character-Sheet.png
+- Sabnam-Model-Sheet.png
 
 The earlier path file_000000002edc9211b4126dd4381d0375.png and Sabnam_Concept.svg are not in the current directory listing. Do not silently map either old path to a different image. Preserve the original files until each image has been visually inspected and given a grounded descriptive filename.
 
