@@ -1,0 +1,38 @@
+{
+  "character_id": "AF_CHARACTER_001",
+  "manifest_version": "1.0.0",
+  "status": "text_specification_committed_visual_references_pending",
+  "canonical_documents": [
+    "CharacterBible.md",
+    "CharacterIdentity.json",
+    "CharacterProportions.json",
+    "CharacterPalette.json",
+    "CharacterOutfitSpecifications.md",
+    "CharacterExpressionLibrary.md",
+    "CharacterAnimationLibrary.md",
+    "CharacterConsistencyRules.md"
+  ],
+  "reference_assets": {
+    "front_portrait": { "path": null, "status": "not_created" },
+    "three_quarter_portrait": { "path": null, "status": "not_created" },
+    "side_profile": { "path": null, "status": "not_created" },
+    "full_body_sheet": { "path": null, "status": "not_created" },
+    "expression_sheet": { "path": null, "status": "not_created" },
+    "hair_reference": { "path": null, "status": "not_created" },
+    "glasses_reference": { "path": null, "status": "not_created" },
+    "saree_reference": { "path": null, "status": "not_created" },
+    "rigging_reference": { "path": null, "status": "not_created" }
+  },
+  "source_photo": {
+    "provided_to_current_workspace": false,
+    "path": null,
+    "approval_status": "awaiting_photo_and_visual_review"
+  },
+  "approval": {
+    "model_sheet_approved": false,
+    "palette_approved": false,
+    "proportions_approved": false,
+    "user_approval_recorded": false
+  },
+  "continuity_policy": "All shots and assets must use AF_CHARACTER_001 and follow CharacterConsistencyRules.md. No visual asset is approved solely because the text specification exists."
+}
