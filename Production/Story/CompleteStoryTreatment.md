@@ -18,7 +18,7 @@ A mild winter afternoon settles over West Bengal. Inside a peaceful hospital, Sa
 
 She wears a traditional white Bengali saree with an elegant red patterned border, a matching red blouse and a white nursing apron. During duty she also wears a small ladies' wristwatch. She has no bindi, earrings or necklace during her shift.
 
-Before leaving, she gives the hospital corridor one last quiet look. She unties and folds her apron carefully, then carries it into the staff room. As she reaches the room, she removes her small wristwatch and places it safely in her handbag. Her bangles stay on both wrists. She collects her phone and handbag and leaves in the same simple duty look—no added earrings, necklace or bindi.
+Before leaving, she gives the hospital corridor one last quiet look. She unties and removes her apron before entering the staff room, then carries it inside and folds it carefully there. As she reaches the room, she removes her small wristwatch and places it safely in her handbag. Her bangles stay on both wrists. She collects her phone and handbag and leaves in the same simple duty look—no added earrings, necklace or bindi.
 
 Outside, the last light of the afternoon paints the familiar West Bengal street in amber, burnt orange, rose and soft gold. The air is clear and crisp, around 16°C, with a gentle breeze. Sabnam pauses to admire the sunset. She takes out her smartphone, frames the horizon and photographs it, then smiles at the image she has captured. She walks home through familiar lanes as the sky deepens and street lights begin to glow.
 
@@ -71,8 +71,8 @@ Every row is six seconds of the same master film. Cuts are motivated by action, 
 | 03 | 00:12–00:18 | She checks a patient's blanket with gentle, careful hands. |
 | 04 | 00:18–00:24 | A reassuring smile; close detail of her eyes behind transparent glasses. |
 | 05 | 00:24–00:30 | Final chart and careful hand; she prepares to leave duty. |
-| 06 | 00:30–00:36 | She enters the staff room and unties her nursing apron. |
-| 07 | 00:36–00:42 | She folds the white apron neatly and places it with her belongings. |
+| 06 | 00:30–00:36 | She unties and removes her nursing apron before entering the staff room. |
+| 07 | 00:36–00:42 | She carries the apron into the staff room and folds it neatly. |
 | 08 | 00:42–00:48 | She removes the small ladies' watch and puts it into her handbag. |
 | 09 | 00:48–00:54 | Both bangles catch the corridor light; she collects her phone and bag. |
 | 10 | 00:54–01:00 | One last look back, then she leaves the hospital without added jewellery or bindi. |
@@ -112,8 +112,8 @@ Every row is six seconds of the same master film. Cuts are motivated by action, 
 | 44 | 04:18–04:24 | The drawing is seen beside the real half moon; she smiles softly. |
 | 45 | 04:24–04:30 | She checks her phone: 11:59 PM, 31 December 2026. |
 | 46 | 04:30–04:36 | The final seconds: 11:59:57, 11:59:58, 11:59:59. |
-| 47 | 04:36–04:42 | The display changes to 12:00 AM, 1 January 2027; fireworks begin. |
-| 48 | 04:42–04:48 | Immediate new-email notification from founder@assayflux.com; one soft two-note chime. |
+| 47 | 04:36–04:42 | The display changes to 12:00 AM, 1 January 2027; fireworks begin and the email notification/chime arrives immediately. |
+| 48 | 04:42–04:48 | Close view of the already-arrived email notification from founder@assayflux.com; she opens it. |
 | 49 | 04:48–04:54 | She reads the exact New Year message; her expression warms into a smile. |
 | 50 | 04:54–05:00 | Fireworks reflect in her glasses; camera pulls back to the balcony and half moon; title, greeting and final line fade in. |
 
