@@ -1,0 +1,97 @@
+# Sabnam — Character & Thing Pool
+
+This is the canonical reusable asset library for the complete five-minute film. It is the source for character, costume, prop, environment and visual-effect continuity.
+
+## Mandatory rule: check the reference first
+
+Before creating or rendering an asset, look up its ID here and open its listed reference image. Reuse the same approved artwork in every shot. Never create a fresh interpretation of Sabnam or a recurring prop for an individual shot.
+
+**Authority:** latest user-approved written specification → inspected supplied reference → approved derivative model/prop sheet → scene direction → individual frame. If a reference is not inspected, its content is unknown and the asset stays pending.
+
+## Reference audit
+
+| Reference | What was actually inspected | Usage / correction |
+|---|---|---|
+| `Sabnam-Character-Sheet.png` | Front, side and rear full-body views; expression portraits; hairstyle; one glasses-wearing drawing panel; white saree/red border/red blouse. | Canonical visual guide for Sabnam. Some panels omit glasses; written rule requires them except face-washing and sleep. Floral hair ornament is not automatically a permanent accessory. |
+| `Images-2.jpg` | Long cream-and-sage hospital corridor, wood handrails, windows, chairs, plants, glass doors and warm daylight. | Hospital corridor/environment reference. |
+| `Images-3.jpg` | Balcony with sofa, wooden table, lantern, plants, railing, rooftops and cool night sky. | Balcony layout and lighting reference. The shown moon is full; replace it with the story's half-illuminated moon. |
+| `Images.jpg` | Pending visual inspection. | Do not infer content. |
+| `Images-3.png` | Pending visual inspection. | Do not infer content. |
+| `Images-4.png` | Pending visual inspection. | Do not infer content. |
+
+## Character pool
+
+### `CHR-SABNAM-001` — Sabnam
+One specific 24-year-old Bengali woman from West Bengal, approximately 160 cm, naturally slim and graceful. Fair complexion with warm light-brown undertone; soft oval face, naturally rounded cheeks, delicate jaw and nose; expressive deep dark-brown eyes; long, thick, slightly wavy jet-black hair to mid-back. Large rounded transparent glasses are a defining feature.
+
+**Always:** same face, eye spacing, hairline, hair mass, natural adult proportions and one beautiful bangle on each wrist.
+
+**Glasses exceptions only:** briefly set aside for face-washing and placed beside the bed for sleep; put them back immediately after washing and immediately after waking.
+
+**Never:** generic redesign, face drift, hair-length changes, changing bangles, removing either bangle, permanent flower clip/headphones, exaggerated makeup or fantasy-princess proportions.
+
+## Costume pool
+
+| ID | Costume | Time window | Fixed details |
+|---|---|---|---|
+| `CST-DUTY-001` | Nursing duty | Hospital duty | White Bengali saree, red patterned border, matching red blouse, white apron, duty watch, glasses, both bangles; no bindi/earrings/necklace |
+| `CST-STAFF-001` | Staff-room transition | Staff room/departure | Apron folded away; watch put in handbag; duty saree remains; both bangles; no extra jewellery |
+| `CST-HOME-001` | Home comfort | Home, meal, sleep, waking | Modest home clothes; both bangles; glasses except washing/sleep; no watch on wrist or balcony jewellery |
+| `CST-BALCONY-001` | New Year's Eve | Balcony dressing through end | Light-maroon silk saree with intricate woven details; distinct matching blouse; jhumkas; thin chain with heart locket; small red bindi; glasses; both bangles |
+
+The balcony blouse must not resemble or reuse the red nursing blouse. No bindi, earrings or necklace before the balcony dressing passage.
+
+## Recurring prop pool
+
+| ID | Prop | Continuity rule |
+|---|---|---|
+| `PROP-BANGLES-001` | Pair of bangles | Both wrists, entire film, never removed |
+| `PROP-WATCH-001` | Small ladies' watch | Duty only; placed in handbag in staff room |
+| `PROP-GLASSES-001` | Transparent glasses | On except washing and sleep; restore immediately |
+| `PROP-APRON-001` | White nursing apron | Remove before staff room; fold and store |
+| `PROP-HANDBAG-001` | Handbag | Receives watch; carried after duty |
+| `PROP-PHONE-001` | Smartphone | Sunset photo, 11:59 clock, midnight and email |
+| `PROP-SKETCHBOOK-001` | Sketchbook | Same cover and page orientation; moon drawing |
+| `PROP-PENCIL-001` | Drawing pencils | Same set and placement beside sketchbook |
+| `PROP-BOOK-PATHER-PANCHALI-001` | `পথের পাঁচালী` | Preserve exact Bengali title and cover design |
+| `PROP-HEADPHONES-001` | Headphones | Temporary pre-sleep use only |
+| `PROP-SOFA-001` | Balcony sofa | Reuse same sofa design and position |
+| `PROP-SIDE-TABLE-001` | Wooden side table | Same shape, wood tone and position |
+| `PROP-LANTERN-001` | Warm decorative lamp | Same design and warm pool of light |
+| `PROP-PLANTS-001` | Balcony plants | Reuse species silhouettes, pots and placement |
+
+## Environment pool
+
+| ID | Location | Visual continuity |
+|---|---|---|
+| `ENV-HOSPITAL-CORRIDOR-001` | Hospital corridor | Cream/sage walls, wood handrails, left windows, waiting chairs, plants, far glass doors |
+| `ENV-STAFF-ROOM-001` | Staff room | Apron folding and watch-to-handbag action |
+| `ENV-WEST-BENGAL-STREET-001` | Street at sunset | Residential West Bengal lane, amber/rose/gold winter sunset |
+| `ENV-HOME-001` | Home interior | Modest, warm, familiar layout |
+| `ENV-KITCHEN-001` | Kitchen/dining | Simple Bengali meal, steam, warm practical lighting |
+| `ENV-BEDROOM-001` | Bedroom | Same bed, window and bedside surface |
+| `ENV-BALCONY-001` | Balcony | Sofa, wooden table, warm lantern, plants, railing, rooftops and lit windows |
+| `ENV-NIGHT-SKY-001` | Night sky | Clear, stars, half moon; fireworks only after midnight |
+
+## Effects pool
+
+- `FX-MOON-HALF-001`: half-illuminated moon in both sky and sketchbook. A full moon in a reference image is overridden.
+- `FX-WINTER-BREEZE-001`: approximately 16°C, subtle hair/pallu/leaf movement; no snow, frost, rain or heavy fog.
+- `FX-SUNSET-001`: amber, burnt orange, rose and soft gold.
+- `FX-FIREWORKS-001`: golden and soft-pink fireworks after midnight.
+- `FX-EMAIL-NOTIFICATION-001`: immediate post-midnight email from founder@assayflux.com. Exact subject/body are stored in `asset-pool.json`.
+
+## Before every shot: continuity check
+
+1. Identify every visible asset by its stable ID.
+2. Open the corresponding reference image(s) listed in `asset-pool.json`.
+3. Confirm time-of-story costume and accessory state.
+4. Confirm prop hand, location, orientation and prior-shot state.
+5. Confirm geography, lighting direction, weather and screen direction.
+6. Render using the same source artwork/model/prop asset.
+7. Compare the result against the reference and adjacent shot before accepting it.
+8. If no matching inspected reference exists, mark the asset pending instead of inventing details.
+
+## Approval state
+
+The character sheet and two environment references have been visually inspected. Three reference images remain pending visual inspection. The canonical model, palette, proportions, costume sheets and reusable rig still require production and user approval. This pool is a continuity contract, not a claim that every listed asset has already been drawn or rigged.
