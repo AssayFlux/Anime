@@ -8,6 +8,10 @@
 **Approximate height:** 160 cm  
 **Visual reference:** `References/Sabnam-Character-Sheet.png` (visually inspected; see References/VISUAL_REFERENCE_AUDIT.md)
 
+## Canonical reusable asset pool
+
+All production scenes must resolve Sabnam through [`Production/AssetPool/ASSET_POOL.md`](../AssetPool/ASSET_POOL.md) and the machine-readable [`asset-pool.json`](../AssetPool/asset-pool.json). Use character ID `CHR-SABNAM-001`; never create a scene-specific alternate model. Before any visual generation or revision, inspect the relevant supplied reference images and record which references were used. See the pool's review status; pending references are not approved.
+
 ## Identity
 
 Sabnam is one specific adult Bengali woman, not a generic anime archetype. All shots must depict the same individual. The uploaded illustrated reference guides her overall silhouette, hair mass, costume, Bengali draping and rendering language. The latest written character specification takes precedence wherever the reference sheet conflicts with it.
