@@ -1,5 +1,9 @@
 # Sabnam — Character Consistency Rules
 
+## Mandatory asset-pool use
+
+Every storyboard panel, prompt, frame and animation scene must resolve Sabnam, costume, props and environment from [`Production/AssetPool/asset-pool.json`](../AssetPool/asset-pool.json). Reuse stable asset IDs and the same approved source artwork across shots. Do not independently redesign recurring assets. Before changing any design, inspect all relevant reference images and record the review; pending reference images must remain pending and must not be used as if visually verified.
+
 ## Authority order
 
 1. Latest user-written permanent character specification.
