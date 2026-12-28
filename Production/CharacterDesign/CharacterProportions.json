@@ -9,7 +9,7 @@
     "consistent silhouette across camera angles",
     "no exaggerated anime body proportions"
   ],
-  "measurement_policy": "Do not fabricate exact body measurements from a text prompt. Establish numeric rig proportions from the approved photograph-based model sheet and record them here only after visual review.",
+  "measurement_policy": "Do not fabricate exact body measurements from a text prompt. Establish numeric rig proportions from the approved illustrated-reference-based model sheet and record them here only after visual review.",
   "reference_views_required": [
     "front_neutral",
     "three_quarter_neutral",
