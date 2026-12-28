@@ -3,12 +3,12 @@
 ## Authority order
 
 1. Latest user-written permanent character specification.
-2. User-supplied illustrated reference: `References/file_000000002edc9211b4126dd4381d0375.png`.
+2. User-supplied illustrated reference: `References/Sabnam-Character-Sheet.png`.
 3. Approved production model sheet derived from the written specification and reference.
 4. Scene-specific pose, lighting and costume instructions.
 5. Individual animated frames.
 
-The uploaded image is an illustrated anime reference, not a real photograph. Written constraints override inconsistent reference panels.
+The reference folder contains six supplied image files. The current character-sheet filename is Sabnam-Character-Sheet.png; the image contents still require a full visual audit. Written constraints override inconsistent reference details.
 
 ## Identity lock — every shot
 
