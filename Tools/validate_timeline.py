@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate locked film specification and continuity assets."""
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,6 +26,16 @@ def main() -> int:
         "1920x1080": "1920" in raw and "1080" in raw,
         "12600-frame output": data.get("total_frames") == 12600 and data.get("frame_range_inclusive", {}).get("end") == 12599,
     }
+    story = (ROOT / "Production/Story/CompleteStoryTreatment.md").read_text(encoding="utf-8")
+    beat_ranges = [
+        (int(match.group(1)), int(match.group(2)))
+        for match in re.finditer(r"^\\| \\d{2}:\\d{2}–\\d{2}:\\d{2} / (\\d+)–(\\d+) \\|", story, re.MULTILINE)
+    ]
+    contiguous = len(beat_ranges) == 20 and beat_ranges[0][0] == 0 and beat_ranges[-1][1] == 12599
+    if contiguous:
+        contiguous = all(beat_ranges[i][1] + 1 == beat_ranges[i + 1][0] for i in range(len(beat_ranges) - 1))
+    checks["20 continuous timed beats cover frames 0–12599"] = contiguous
+
     failed = False
     for label, ok in checks.items():
         print(f"{'PASS' if ok else 'FAIL'}: {label}")
