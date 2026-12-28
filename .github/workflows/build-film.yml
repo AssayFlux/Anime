@@ -27,30 +27,14 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Validate canonical asset pool and reference paths
-        run: |
-          node --input-type=module <<'NODE'
-          import { readFile, access } from 'node:fs/promises';
-          const pool = JSON.parse(await readFile('Production/AssetPool/asset-pool.json', 'utf8'));
-          if (!pool.characters?.some(item => item.id === 'CHR-SABNAM-001')) {
-            throw new Error('Canonical Sabnam asset CHR-SABNAM-001 is missing.');
-          }
-          const paths = new Set();
-          for (const ref of [...(pool.references || []), ...(pool.pending_references || [])]) paths.add(ref.path);
-          for (const asset of [...(pool.characters || []), ...(pool.costumes || []), ...(pool.props || []), ...(pool.environments || [])]) {
-            for (const refId of asset.reference_ids || []) {
-              const ref = (pool.references || []).find(item => item.id === refId);
-              if (!ref) throw new Error('Unknown reference ID ' + refId + ' used by asset ' + asset.id);
-              paths.add(ref.path);
-            }
-          }
-          for (const path of paths) await access(path);
-          console.log('Asset pool valid. ' + paths.size + ' reference files exist. Visual approval states remain governed by the asset pool.');
-          NODE
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Build runtime asset pool and validate references
+        run: |
+          node scripts/build-asset-pool-js.mjs
+          node scripts/validate-asset-pool.mjs
       - name: Install Playwright and Chromium
         run: |
           npm install --no-save playwright
