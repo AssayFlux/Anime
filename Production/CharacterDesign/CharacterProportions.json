@@ -39,5 +39,6 @@
   "approval": {
     "status": "pending_visual_reference_review",
     "approved_by_user": false
-  }
+  },
+  "display_name": "Sabnam"
 }
