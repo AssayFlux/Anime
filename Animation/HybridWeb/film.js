@@ -5,8 +5,8 @@ const S=[
 ["Sabnam checks a patient's blanket",6,"hospital"],
 ["A reassuring, gentle smile",6,"hospital"],
 ["The final chart and a careful hand",6,"hospital"],
-["Into the staff room",6,"staff"],
-["She folds the white apron neatly",6,"staff"],
+["She removes her apron before entering the staff room",6,"hospital"],
+["She carries it inside and folds it neatly",6,"staff"],
 ["The small watch goes into her handbag",6,"staff"],
 ["Her bangles catch the corridor light",6,"staff"],
 ["A final look back at the hospital",6,"street"],
@@ -74,9 +74,19 @@ X.fillStyle="#38262a";X.beginPath();X.ellipse(-43,-565,13,19,0,0,7);X.ellipse(43
 X.strokeStyle="#dce7e8";X.lineWidth=6;X.beginPath();X.roundRect(-91,-590,83,61,22);X.roundRect(8,-590,83,61,22);X.moveTo(-8,-562);X.lineTo(8,-562);X.stroke();
 for(let side of [-1,1])for(let j=0;j<3;j++){X.fillStyle="#d7a94f";X.beginPath();X.ellipse(side*145,-90+j*13,23,9,0,0,7);X.fill()}
 if(!home&&!duty){X.fillStyle="#d6a0a0";X.beginPath();X.arc(0,-690,13,0,7);X.fill();X.strokeStyle="#e9d5ba";X.lineWidth=5;X.beginPath();X.arc(0,-390,28,0,7);X.stroke();X.fillStyle="#e6c5a0";X.beginPath();X.arc(0,-360,9,0,7);X.fill()}
-if(k==="hospital"||k==="staff"){X.fillStyle="#f5f5ed";X.fillRect(-100,-330,200,170);X.strokeStyle="#b12e40";X.lineWidth=13;X.strokeRect(-100,-330,200,170)}X.restore()}
-function overlay(k,t){if(k==="phone"){rect(710,170,500,740,55,"#10131b");rect(735,200,450,680,35,"#dbe4e7");txt("11:59 PM",960,440,65,"#1c2937","center","Arial");txt("31 December 2026",960,510,30,"#394b5b","center","Arial")}
-if(k==="midnight"){txt(t<.6?"11:59:57":t<.75?"11:59:58":t<.9?"11:59:59":"12:00 AM",960,450,82,"#ffe8c1","center","Arial");if(t>.85)for(let i=0;i<45;i++){X.fillStyle=i%2?"#f2b6a8":"#f5d58c";X.beginPath();X.arc((i*137)%W,(i*83)%600,5+i%7,0,7);X.fill()}}
+if((k==="hospital"&&idx<=4)||(k==="staff"&&idx===6)){X.fillStyle="#f5f5ed";X.fillRect(-100,-330,200,170);X.strokeStyle="#b12e40";X.lineWidth=13;X.strokeRect(-100,-330,200,170)}X.restore()}
+function overlay(k,t){if(k==="phone"){
+rect(710,170,500,740,55,"#10131b");rect(735,200,450,680,35,"#dbe4e7");
+if(idx===44){txt("11:59 PM",960,440,65,"#1c2937","center","Arial");txt("31 December 2026",960,510,30,"#394b5b","center","Arial")}
+else if(idx===47){txt("New email",780,340,36,"#1c2937","left","Arial");txt("founder@assayflux.com",780,405,24,"#394b5b","left","Arial");txt("Happy New Year, Sabnam!",780,475,28,"#1c2937","left","Arial");txt("Just now",780,535,22,"#657586","left","Arial")}
+}
+if(k==="midnight"){
+if(idx===45){txt(t<.34?"11:59:57":t<.67?"11:59:58":"11:59:59",960,450,82,"#ffe8c1","center","Arial");txt("31 DECEMBER 2026",960,520,30,"#e7d9c3","center","Arial")}
+else{txt("12:00 AM",960,420,82,"#ffe8c1","center","Arial");txt("1 JANUARY 2027",960,485,32,"#e7d9c3","center","Arial");
+for(let i=0;i<65;i++){X.fillStyle=i%2?"#f2b6a8":"#f5d58c";X.beginPath();X.arc((i*137+Math.floor(t*900))%W,(i*83+Math.floor(t*500))%620,5+i%7,0,7);X.fill()}
+if(t>.12){rect(570,650,780,90,16,"rgba(245,239,229,.94)");txt("New email · founder@assayflux.com",610,708,28,"#29384a","left","Arial")}
+}
+}
 if(k==="email"){rect(520,180,880,700,24,"#f3eee7");txt("New message",590,250,35,"#4c5362","left","Arial");txt("From: founder@assayflux.com",590,330,28,"#273448","left","Arial");txt("Subject: Happy New Year, Sabnam!",590,390,28,"#273448","left","Arial");txt("Sabnam, Happy New Year!",590,500,32,"#28374a","left","Arial");txt("May this year bring you happiness,",590,560,27,"#28374a","left","Arial");txt("courage, and beautiful growth.",590,610,27,"#28374a","left","Arial");txt("Wishing you a wonderful year ahead.",590,660,27,"#28374a","left","Arial")}
 if(k==="drawing"){rect(1260,610,370,230,8,"#e8d7bb");X.strokeStyle="#514d57";X.lineWidth=6;X.beginPath();X.arc(1445,725,65,Math.PI*.55,Math.PI*1.48);X.stroke()}
 if(k==="title"){X.fillStyle="rgba(5,9,18,.48)";X.fillRect(0,0,W,H);txt("THE QUEEN OF HER OWN QUIET LITTLE WORLD",960,390,66,"#f6dfc1","center");txt("HAPPY NEW YEAR 2027",960,490,43,"#e8b7b6","center");txt("Some people don't need to conquer the world to be extraordinary.",960,650,27,"#f2e7da","center");txt("They only need to make their little corner of it beautiful.",960,695,27,"#f2e7da","center")}}
