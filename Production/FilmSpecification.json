@@ -4,41 +4,48 @@
     "display_name": "Sabnam",
     "character_id": "SABNAM"
   },
-  "runtime_seconds": 210,
-  "runtime_timecode": "00:03:30",
+  "runtime_seconds": 300,
+  "runtime_timecode": "00:05:00",
   "frame_rate_fps": 60,
-  "total_frames": 12600,
+  "total_frames": 18000,
   "frame_range_inclusive": {
     "start": 0,
-    "end": 12599
+    "end": 17999
   },
   "resolution": {
     "width": 1920,
     "height": 1080
   },
-  "story_structure": "single_continuous_story",
+  "story_structure": "single_continuous_film",
   "scene_count": null,
   "setting": "West Bengal, India",
   "story_period": "Winter afternoon on December 31, 2026 through midnight into January 1, 2027",
   "story_document": "Production/Story/CompleteStoryTreatment.md",
   "production_treatment": {
-    "timed_camera_beats": 20,
+    "timed_camera_beats": 50,
     "timed_beats_are_scenes": false,
     "camera_coverage": "Lens-equivalent, camera height, movement, composition and focus guidance documented in story treatment.",
     "colour_script": true,
     "lighting_diagrams": true,
     "wardrobe_and_prop_continuity": true,
     "animation_quality_bar": true,
-    "timed_pass_total_seconds": 210,
+    "timed_pass_total_seconds": 300,
     "accessory_continuity": true,
     "pacing_note": "Expanded pacing preserves all canonical events, gives the home and preparation passages more breathing room, and reserves a longer readable midnight email/fireworks ending."
   },
   "animation_pipeline": {
-    "editable_2d_animation": true,
-    "engine": "Godot 4",
-    "scripting": "GDScript",
-    "automation": "Python",
-    "video_tool": "FFmpeg"
+    "technology": [
+      "HTML",
+      "CSS",
+      "vanilla JavaScript",
+      "Canvas 2D",
+      "SVG",
+      "Web Audio API",
+      "MediaRecorder"
+    ],
+    "single_master_timeline": true,
+    "single_master_export": true,
+    "external_render_pipeline": false
   },
   "continuity": {
     "hospital_outfit": "White Bengali saree with red patterned border, matching red blouse and white nursing apron; small ladies' wristwatch during duty; beautiful bangles on both wrists throughout; no earrings, necklace or bindi.",
@@ -50,8 +57,8 @@
     ],
     "sunset_action": "Photograph the sunset with smartphone.",
     "home": "Freshen up, change to comfortable home clothing, remove glasses briefly while washing face and put them back on, prepare and eat a simple meal, drink water, tidy table.",
-    "sleep": "Listen to a gentle song through headphones and fall asleep.",
-    "waking": "Wake to full moon, drink water, simply arrange hair; then show a dedicated self-preparation sequence before the balcony: change into a light-maroon silk saree with intricate design and a distinctively designed blouse, put on jhumka earrings, a thin chain with a small heart-shaped locket and a small red bindi; keep bangles on both wrists.",
+    "sleep": "Place glasses safely beside bed before sleep; bangles remain on both wrists.",
+    "waking": "Wake beneath a half-illuminated moon; sit up and immediately put on glasses; arrange hair; then dress for the balcony.",
     "balcony_props": [
       "cozy sofa",
       "small wooden table",
@@ -61,11 +68,11 @@
       "drawing pencils",
       "পথের পাঁচালী"
     ],
-    "climax": "11:59 PM December 31, 2026 countdown; 12:00 AM January 1, 2027; immediate incoming email from founder@assayflux.com; golden and soft pink fireworks.",
+    "climax": "At 04:36 film time, 12:00 AM January 1 2027; immediate email notification from founder@assayflux.com; golden and soft-pink fireworks.",
     "ending": [
       "THE QUEEN OF HER OWN QUIET LITTLE WORLD",
       "HAPPY NEW YEAR 2027",
-      "Incoming New Year email from founder@assayflux.com with subject “Happy New Year, Sabnam!”",
+      "Exact New Year email from founder@assayflux.com",
       "Some people don't need to conquer the world to be extraordinary. They only need to make their little corner of it beautiful."
     ],
     "new_year_email": {
@@ -82,10 +89,11 @@
       "post_shift_before_balcony": "No earrings, necklace or bindi after leaving the hospital and throughout the home/evening/sleep/waking passages until she gets ready for the balcony.",
       "balcony_jewellery": "Traditional jhumka earrings, a delicate thin chain with a small heart-shaped locket, and a small red bindi are worn only for the New Year's Eve balcony appearance."
     },
-    "nursing_to_balcony_costume_change": "The balcony saree is light-maroon silk with intricate design; its blouse has a different, distinct design from the matching red duty blouse. Do not reuse the white-and-red nursing saree for the balcony."
+    "nursing_to_balcony_costume_change": "The balcony saree is light-maroon silk with intricate design; its blouse has a different, distinct design from the matching red duty blouse. Do not reuse the white-and-red nursing saree for the balcony.",
+    "moon": "Half-illuminated moon in all balcony, sky, drawing and fireworks views; never full moon."
   },
-  "supersession_rule": "This canonical main story supersedes all previous story treatments. One continuous narrative; no nine-scene structure.",
-  "timeline_constraints": "Exactly 12600 frames, 0 through 12599 inclusive.",
+  "supersession_rule": "This five-minute single-master-film specification supersedes all earlier runtime and production specifications. Fifty six-second entries are internal shot beats, not separate clips or files.",
+  "timeline_constraints": "Exactly 18,000 frames, indices 0 through 17,999 inclusive; 50 internal six-second shot beats; midnight at frame 15,960.",
   "weather": {
     "season": "Winter",
     "location": "West Bengal, India",
@@ -99,5 +107,9 @@
       "No snow, frost, heavy fog, visible breath clouds or severe-cold cues",
       "Avoid summer-like heat, monsoon rain and humid haze"
     ]
-  }
+  },
+  "internal_shot_beats": 50,
+  "internal_shot_beat_duration_seconds": 6,
+  "internal_shots_are_separate_clips": false,
+  "deliverable": "one continuous master video"
 }
