@@ -39,7 +39,7 @@ The source of truth is [the complete story treatment](Production/Story/CompleteS
 
 - Animation/HybridWeb/ — browser studio, timeline, preview and one-file export.
 - Production/Story/ — canonical story and 50 internal six-second beats.
-- Production/CharacterDesign/ — character identity, wardrobe and continuity.
+- Production/CharacterDesign/ — character identity, wardrobe and continuity.\n- Production/AssetPool/ — canonical character, costume, prop, environment and effect registry; every scene resolves from this pool.
 - Production/CharacterDesign/References/ — supplied visual references.
 - Production/FilmSpecification.json — machine-readable production lock.
 - Audio/Cues/ — original soundtrack and sound cue plan.
