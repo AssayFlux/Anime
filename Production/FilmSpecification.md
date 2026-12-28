@@ -1,66 +1,82 @@
 # Film Production Specification
 
-## Canonical film specification
+## Canonical film
 
-| Property | Value |
-|---|---:|
-| Working title | The Queen of Her Own Quiet Little World |
+| Property | Locked value |
+|---|---|
+| Title | The Queen of Her Own Quiet Little World |
 | Protagonist | Sabnam |
-| Character ID | SABNAM |
-| Runtime | 3 minutes 30 seconds (210 seconds) |
-| Frame rate | 60 FPS |
-| Total frames | 12,600 |
-| Resolution | 1920 × 1080 |
-| Story structure | One continuous story |
+| Runtime | 5 minutes exactly (300 seconds) |
+| Frame rate | 60 fps |
+| Total frames | 18,000 (0–17,999) |
+| Resolution | 1920 × 1080, 16:9 |
+| Story structure | One continuous narrative and one master video |
+| Internal organization | 50 six-second shot beats; not separate clips or deliverables |
 | Setting | West Bengal, India |
-| Story period | Mild West Bengal winter afternoon/evening, December 31, 2026 through midnight into January 1, 2027 |
-| Animation format | Editable, reusable 2D animation |
-| Engine/tooling direction | Godot 4 / GDScript, Python automation and FFmpeg |
+| Story period | 31 Dec 2026 through midnight into 1 Jan 2027 |
+| Production stack | HTML, CSS, vanilla JavaScript and browser-native APIs only |
 
-## Main story and cinematic treatment
+## Canonical story
 
-The sole canonical story and its detailed production treatment are documented in [CompleteStoryTreatment.md](Story/CompleteStoryTreatment.md).
+The complete narrative and 50-beat continuous-film timing map are in [CompleteStoryTreatment.md](Story/CompleteStoryTreatment.md). The 50 timing entries are internal camera/animation beats within one film timeline. They must never be exported as 50 individual videos.
 
-The document now includes:
-- The complete canonical narrative with the staff-room watch-removal action and the separate New Year's Eve balcony dressing sequence.
-- A 20-part continuous 210-second camera and lighting pass, with frame ranges.
-- Lens-equivalent choices, camera height, movement, composition and focus guidance.
-- A colour script with palette references for hospital, sunset, home, bedroom, balcony and fireworks.
-- The midnight email beat: immediately after 12:00 AM, a readable new email from **founder@assayflux.com**, subject **“Happy New Year, Sabnam!”**, body: “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
-- Lighting direction for every major environment and emotional transition.
-- Wardrobe, accessory, prop, character and drawing continuity: duty watch removed on reaching the staff room; bangles remain on both wrists throughout; jhumkas, heart-locket chain and bindi appear only for the balcony look; night outfit is light-maroon patterned silk with a distinct blouse design.
-- 2D animation, compositing and quality-control requirements.
+## Timing invariant
 
-The timed units are coverage/timing beats, not scenes. Do not divide the film into nine scenes.
+- 50 internal beats × 6 seconds = 300 seconds.
+- 300 seconds × 60 fps = 18,000 frames.
+- Frame indices are 0 through 17,999 inclusive.
+- Midnight occurs at film time 04:36, at frame 15,960.
+- The final title and reflective line resolve during the final six seconds.
+- Any editorial adjustment must preserve the five-minute total and midnight sequence order.
 
-## Locked technical constraints
+## Story continuity locks
 
-- Exactly 210 seconds at 60 FPS: 12,600 frames, indexed 0–12,599.
-- Final master resolution: 1920 × 1080.
-- Preserve the canonical progression from afternoon to sunset, evening, night and midnight.
-- Weather continuity: West Bengal winter, approximately 16°C from evening through night; clear, crisp air and a gentle breeze, never severe cold.
-- Build editable, reusable 2D animation; not a slideshow or one-shot AI video.
-- Use motivated camera movement, controlled parallax and continuous narrative flow.
-- Maintain Sabnam's character identity and all wardrobe/prop continuity.
-- Preserve the founder's email address, subject and exact approved message across story, shot, UI and sound documents.
-- Any future timing revision must still total exactly 12,600 frames.
+- Sabnam is 24, Bengali, approximately 160 cm, fair with a warm light-brown undertone, soft oval face, rounded cheeks, delicate jaw and nose, deep dark-brown eyes, rounded transparent glasses and long thick slightly wavy jet-black hair to mid-back.
+- Both wrists carry beautiful bangles in every part of the film; never remove them.
+- Duty: white Bengali saree with red patterned border, matching red blouse, white nursing apron, small ladies' watch and glasses. No bindi, earrings or necklace.
+- Staff room: fold the apron; remove the watch and put it into the handbag. Bangles remain.
+- Home: modest comfortable clothes; no bindi, earrings or necklace.
+- Glasses are removed only for face-washing and sleep. Restore them immediately after washing and immediately after sitting up after sleep.
+- Balcony preparation: light-maroon silk saree with intricate design and a distinctly different blouse; jhumka earrings, delicate chain with small heart locket and small red bindi are introduced only here.
+- Balcony jewellery and outfit persist through the final frame.
+- West Bengal winter around 16°C; clear crisp air and gentle breeze. No snow, frost, rain, heavy fog or visible breath clouds.
+- The balcony sky and drawing show a half-illuminated moon, never a full moon.
+- Balcony props: comfortable sofa, plants, warm lamp, wooden table, sketchbook, pencils, phone and *পথের পাঁচালী*.
 
-## Critical wardrobe and accessory continuity
+## Midnight email — exact approved copy
 
-- During nursing duty: white Bengali saree with red patterned border, matching red blouse and white nursing apron; a small ladies' watch; bangles on both wrists. No earrings, necklace or bindi.
-- On reaching the staff room after duty: remove the ladies' watch and put it away in her handbag. Keep both bangles on. Do not add jewellery or bindi after the shift; she leaves the hospital without them.
-- At home she changes into comfortable home clothing and keeps both bangles on.
-- Before the New Year's Eve balcony: show Sabnam getting herself ready, simply arranging her hair and changing into a light-maroon silk saree with intricate design and a blouse with a distinct design. Only for this balcony look does she wear jhumka earrings, a delicate thin chain with a small heart-shaped locket and a small red bindi.
-- Her glasses remain on except briefly while washing her face.
+Triggered immediately after the phone changes to 12:00 AM on 1 January 2027.
 
-## New Year's Eve weather and atmosphere
+**From:** founder@assayflux.com  
+**Subject:** Happy New Year, Sabnam!  
+**Body:** Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.
 
-- Location and season: West Bengal, India, winter, December 31, 2026.
-- Evening-to-night ambient temperature: approximately **16°C**.
-- Portray a mild, comfortable winter: clear crisp air, a gentle occasional breeze, subtle plant-leaf and saree-pallu movement, and a cozy warm balcony lamp.
-- Do not depict snow, frost, heavy fog, visible breath clouds or severe cold. Avoid summer-like heat, humidity haze or monsoon rain.
-- Preserve the contrast between cool moonlight and warm practical lighting.
+Show one incoming email notification and one subtle, original two-note chime. Do not alter the sender, subject or body.
 
-## Production quality
+## Ending
 
-Use the story document's colour script, lighting diagrams, camera plan, animation quality bar and continuity checklist as the current production direction. Shot timing, staging and visual details remain open to refinement with the creator; do not add unapproved story events.
+- THE QUEEN OF HER OWN QUIET LITTLE WORLD
+- HAPPY NEW YEAR 2027
+- “Some people don't need to conquer the world to be extraordinary. They only need to make their little corner of it beautiful.”
+
+## Browser-only production
+
+The film is authored and played as one deterministic browser timeline using HTML, CSS, vanilla JavaScript, Canvas 2D/SVG and browser-native APIs. No Godot, Python, Colab, FFmpeg, external video-generation service or server-side render pipeline is part of the production plan.
+
+The single master recording is exported as one browser-supported video file. WebM is the dependable browser target; MP4 is used only if the active browser explicitly supports the required MediaRecorder MIME type. Do not label one format as another.
+
+## Visual quality target
+
+Premium Japanese 2D anime feature-film aesthetic: consistent reusable Sabnam model, expressive restrained acting, detailed saree and hair, painted environments, coherent props, cinematic camera, gentle parallax, warm/cool lighting contrast and subtle original sound. The current procedural canvas is only an animatic placeholder and must not be called finished artwork.
+
+## Acceptance checklist
+
+- [ ] One continuous five-minute film and one final master file.
+- [ ] Exactly 18,000 frames at target 60 fps.
+- [ ] 50 internal six-second beats; no separate clip export.
+- [ ] Sabnam's face, glasses, hair, body proportions and bangles remain consistent.
+- [ ] Correct watch/apron and jewellery timing.
+- [ ] Half moon throughout relevant balcony shots.
+- [ ] Exact 11:59 to 12:00 date transition and email copy.
+- [ ] Fireworks, smile, title and final quote appear in the correct order.
+- [ ] Browser export format is accurately identified and verified.
