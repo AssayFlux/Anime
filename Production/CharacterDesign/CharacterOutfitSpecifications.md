@@ -26,7 +26,7 @@
 
 ## Fabric and animation
 
-The saree should behave like lightweight woven fabric with believable weight. Pleats remain anchored to the waist and drape; the pallu responds subtly to body turns, walking and outdoor breeze. Avoid stiff paper-like folds, rubbery motion or excessive flutter. Keep the red nursing-saree border continuous and correctly attached to the fabric through motion. For the balcony outfit, preserve the maroon silk's intricate woven pattern and its distinct blouse design consistently from shot to shot.
+The saree should behave like lightweight woven fabric with believable weight. Pleats remain anchored to the waist and drape; the pallu responds subtly to body turns, walking and the gentle breeze of a mild 16°C West Bengal winter evening. Avoid stiff paper-like folds, rubbery motion or excessive flutter. Keep the red nursing-saree border continuous and correctly attached to the fabric through motion. For the balcony outfit, preserve the maroon silk's intricate woven pattern and its distinct blouse design consistently from shot to shot.
 
 ## Scene continuity
 
@@ -39,3 +39,8 @@ Costume changes are explicit and timed: nursing outfit during duty; comfortable 
 - Jhumkas, chain and heart locket: delicate warm metal finish; bangles remain consistent across every costume.
 
 Exact shades and pattern scale should be approved against the character reference artwork. Keep intricate motifs coherent between shots.
+
+
+## Seasonal setting
+
+The balcony sequence takes place in West Bengal on New Year's Eve during mild winter weather, around 16°C. Keep the atmosphere clear and crisp with a gentle breeze. Sabnam's light-maroon silk saree is appropriate for this comfortable cool evening; do not add heavy coats or winter accessories. The warm balcony lamp provides a cozy contrast to the moonlit air.
