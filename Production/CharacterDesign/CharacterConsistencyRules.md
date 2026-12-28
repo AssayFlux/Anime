@@ -8,7 +8,7 @@
 4. Scene-specific pose, lighting and costume instructions.
 5. Individual animated frames.
 
-The reference folder contains six supplied image files. The current character-sheet filename is Sabnam-Character-Sheet.png; the image contents still require a full visual audit. Written constraints override inconsistent reference details.
+The character sheet and two environment images have been visually inspected; three additional images remain pending. See References/VISUAL_REFERENCE_AUDIT.md for exact observations. Written constraints override inconsistent reference details.
 
 ## Asset-pool lock — every shot
 
