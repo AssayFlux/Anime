@@ -20,6 +20,6 @@ All expressions must preserve the same facial identity, eye shape, glasses fit, 
 - Eyelids and brows move without changing the underlying eye shape.
 - Mouth shapes remain compatible with the naturally shaped lips.
 - Glasses remain aligned to the head; lens reflections never permanently hide the eyes.
-- Bindi remains centered in its established position.
+- When the balcony look is active, the small red bindi remains centered on the forehead; it is absent before the getting-ready sequence.
 - Do not use a single exaggerated smile shape for every positive emotion.
 - Build transitions through small intermediate poses for smooth acting.
