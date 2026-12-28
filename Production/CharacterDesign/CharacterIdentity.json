@@ -1,10 +1,11 @@
 {
   "character_id": "AF_CHARACTER_001",
-  "status": "permanent_identity_specification",
+  "status": "permanent_identity_specification_visual_reference_received",
   "source_of_truth": {
-    "type": "user_provided_real_photograph",
-    "visual_reference_available_in_workspace": false,
-    "rule": "Use the photograph as the primary identity reference when supplied; do not invent photographic details."
+    "type": "user_written_permanent_prompt_plus_uploaded_illustrated_reference_sheet",
+    "visual_reference_path": "Production/CharacterDesign/References/file_000000002edc9211b4126dd4381d0375.png",
+    "visual_reference_available_in_repository": true,
+    "rule": "Use the uploaded anime reference sheet for visual design guidance. The latest written permanent prompt controls mandatory identity features and overrides inconsistent panels."
   },
   "identity": {
     "name": "AF_CHARACTER_001",
@@ -21,7 +22,7 @@
     "nose": "small and delicate",
     "lips": "naturally shaped",
     "eyes": {
-      "shape": "preserve source-photo eye shape",
+      "shape": "preserve the written master specification and approved visual model",
       "colour": "deep dark brown",
       "expression": "expressive and natural"
     },
@@ -32,7 +33,8 @@
       "shape": "large softly rounded rectangle",
       "lenses": "clear",
       "fit": "naturally positioned on the nose",
-      "identity_critical": true
+      "identity_critical": true,
+      "reference_sheet_correction_required": "Some uploaded panels omit glasses; all derivative model views must include them."
     },
     "bindi": {
       "required": true,
@@ -102,6 +104,7 @@
     "always retain small red bindi and characteristic dangling earrings",
     "no excessive makeup",
     "no fantasy-princess or fashion-model redesign",
+    "headphones are not a canonical accessory",
     "expressions, poses, lighting and environment may vary without changing identity"
   ]
 }
