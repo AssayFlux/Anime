@@ -115,11 +115,20 @@ And then the screen changes.
 
 A new year has begun.
 
+At that very moment, Sabnam's smartphone gives a gentle email notification. She glances down, surprised to see a new message arriving just as the year changes. The camera moves close enough for the email to be clearly readable:
+
+**From:** founder@assayflux.com  
+**Subject:** Happy New Year, Sabnam!
+
+“Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
+
+She reads the short wish, and a touched, quiet smile appears on her face. The message feels like a small, unexpected blessing at the beginning of a new year.
+
 Suddenly, beautiful golden and soft pink fireworks illuminate the distant night sky. Their colourful reflections shimmer in her dark-brown eyes behind her transparent glasses. She looks up in quiet surprise, followed by a beautiful, genuine smile.
 
 She watches the fireworks with a hopeful expression. The full moon remains visible above the celebration, surrounded by the glowing night sky.
 
-She gently places her smartphone on the table and looks at her unfinished drawing. Then she looks towards the moon again.
+She holds the phone for one more moment, letting the kind words settle in, then gently places it on the table beside her unfinished drawing. She looks towards the moon again.
 
 Perhaps she is making a wish. Perhaps she is simply grateful for another beginning.
 
@@ -201,7 +210,7 @@ This section translates the canonical story into a practical animation direction
 | 01:59–02:07 / 7140–7619 | Medium dressing composition as she changes back into the white-and-red saree, puts on earrings and bindi, and checks her glasses. Use respectful, non-voyeuristic framing: medium and detail shots of fabric, earring clasp and bindi, never intrusive body framing. | Warm room practical as soft key; moonlight as cool back/rim from window. White saree must retain fold detail; red border stays rich and controlled. |
 | 02:07–02:14 / 7620–8039 | Balcony reveal: begin over her shoulder as she enters, then gently arc to a wide three-quarter composition showing sofa, table, lamp, plants, sketchbook, pencils and *পথের পাঁচালী*. End with her sitting and looking at the moon. | Warm lamp practical camera-right/front lights table and hands; moonlight from camera-left/back edges her hair and saree. Deep indigo sky, silver moon, restrained golden pool. |
 | 02:14–02:22 / 8040–8519 | Drawing passage: close insert of pencil and paper, over-shoulder view of the moon sketch, then a medium close-up alternating her gaze between drawing and real moon. Slow, subtle push; plants move gently in foreground parallax. | Lamp is the warm motivated key over sketchbook and fingers; moon is cool soft fill on face and saree. Glasses get a tiny moon reflection offset from pupils. |
-| 02:22–02:30 / 8520–8999 | Countdown, midnight, fireworks and ending. Use a clear readable phone insert for 11:59 PM, return to her face, hold the final seconds, show 12:00 AM, then tilt/pan with her eyeline to fireworks. Finish with a slow pullback to the complete balcony tableau and title/fade. | Keep the moonlit indigo base. Fireworks create brief gold and blush-pink moving accents on her eyes, glasses and saree; never replace the moon key. Title in warm gold with soft restrained glow; fade to black. |
+| 02:22–02:30 / 8520–8999 | Countdown, midnight, founder's email, fireworks and ending. Use a clear readable phone insert for 11:59 PM, return to her face, hold the final seconds, show 12:00 AM, then immediately reveal a new-email notification and a readable close insert of the message from founder@assayflux.com. Hold on her touched smile before tilting/panning with her eyeline to fireworks. Finish with a slow pullback to the complete balcony tableau and title/fade. | Keep the moonlit indigo base. The phone briefly gives a soft, neutral screen glow on her face; the email card is clean, warm-white and legible without looking like an advertisement. Fireworks create brief gold and blush-pink moving accents on her eyes, glasses and saree; never replace the moon key. Title in warm gold with soft restrained glow; fade to black. |
 
 ### Lighting diagrams in words
 
@@ -266,7 +275,8 @@ This section translates the canonical story into a practical animation direction
 - She removes her glasses briefly while washing her face, then puts them back on.
 - After waking, she freshens up, drinks water, ties her hair with a simple clip, and changes back into her Bengali saree with earrings and bindi before going to the balcony.
 - Her balcony contains a cozy sofa, small wooden table, warm night lamp, green plants, sketchbook, drawing pencils and *পথের পাঁচালী*.
-- The countdown, full moon, fireworks, closing title and final reflective line are canonical story elements.
+- At the exact New Year transition, an incoming email from founder@assayflux.com appears on Sabnam's phone, with the subject “Happy New Year, Sabnam!” and the short personal wish documented in the story. This is a canonical story event.
+- The countdown, founder's email, full moon, fireworks, closing title and final reflective line are canonical story elements.
 - Do not invent additional story events while expanding the treatment. New story details will be added with the creator.
 
 ## Production master
