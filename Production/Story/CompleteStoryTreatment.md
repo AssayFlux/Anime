@@ -6,10 +6,10 @@
 **Protagonist:** Sabnam  
 **Setting:** West Bengal, India  
 **Story period:** Winter afternoon on December 31, 2026, continuing through the night into January 1, 2027  
-**Runtime:** 2 minutes 30 seconds (150 seconds)  
+**Runtime:** 3 minutes 30 seconds (210 seconds)  
 **Frame rate:** 60 FPS  
 **Resolution:** 1920 × 1080  
-**Total frames:** 9,000 (0–8,999)  
+**Total frames:** 12,600 (0–12,599)  
 **Story structure:** One continuous story, not divided into scenes  
 **Status:** Canonical main story with proposed professional camera, lighting, colour and continuity direction.
 
@@ -162,7 +162,7 @@ The screen slowly fades to black.
 
 ## Cinematic production treatment
 
-This section translates the canonical story into a practical animation direction. It is a continuous film with motivated shot changes, not a nine-scene structure. Time ranges below are a proposed first editorial timing pass and add up to exactly 150 seconds. The creator may refine pacing later without changing story events.
+This section translates the canonical story into a practical animation direction. It is a continuous film with motivated shot changes, not a nine-scene structure. Time ranges below are a revised editorial timing pass and add up to exactly 210 seconds. The creator may refine pacing later without changing story events.
 
 ### Visual language and colour script
 
@@ -187,30 +187,30 @@ This section translates the canonical story into a practical animation direction
 - Protect her transparent glasses from large white glare. Use small, controlled reflections that never obscure her eyes.
 - Use soft-edged shadows and restrained bloom. Keep highlights detailed, especially on the saree, phone screen, moon and fireworks.
 
-### Continuous 150-second camera / lighting / colour pass
+### Continuous 210-second camera / lighting / colour pass
 
 | Time / frames | Story action and camera design | Light direction and colour |
 |---|---|---|
-| 00:00–00:07 / 0–419 | Open on a wide hospital corridor, 24 mm equivalent, camera about 150 cm high. Slow, almost imperceptible push toward Sabnam by the window. Layer corridor foreground, Sabnam and far wall for subtle parallax. | Soft neutral ceiling practicals; cool daylight from the window camera-left as the broad key; gentle warm bounce from corridor walls camera-right. Ivory and blue-grey, low contrast. |
-| 00:07–00:14 / 420–839 | Medium rear three-quarter view, 50 mm equivalent. Slow track as she unties the apron. Cut closer to her hands only on the natural action of folding it; preserve saree pallu and pleat continuity. | Window daylight gives a soft side edge; overhead fill stays neutral. Keep apron folds readable against the saree. |
-| 00:14–00:22 / 840–1319 | Follow the folded apron into the staff room. Medium shot as she removes her small ladies' watch, places it safely in her handbag and checks that both bangles remain on her wrists. She leaves the room without earrings, necklace or bindi. | Staff-room warm practical from camera-right/back; soft daylight from camera-left. Warm ivory skin bounce. Keep the wristwatch removal and the continuing bangles clearly readable. |
-| 00:22–00:29 / 1320–1739 | Medium-wide exit approach, 35 mm equivalent. She gathers handbag and smartphone, checks glasses, then walks toward the exit. Camera tracks backward smoothly, maintaining her eye line and full saree silhouette. | Corridor remains cool-neutral; exterior sunset creates a warm doorway rim ahead. Gradual transition from blue-grey to amber. |
-| 00:29–00:37 / 1740–2219 | Exterior wide, 28 mm equivalent, slightly low horizon with Sabnam entering frame. Slow lateral track that settles as she stops to look at the sky. Hold enough negative space for the sunset. | Low setting sun camera-front/three-quarter, warm backlight along hair and saree edge; sky provides warm fill. Long soft shadows stretch away from the sun. |
-| 00:37–00:44 / 2220–2639 | Medium close-up, 70 mm equivalent, her eyeline toward the horizon. Slow push to her expression, then cut to an over-shoulder phone framing insert. | Warm sunset key from camera-left/front; subtle sky fill from camera-right. A narrow golden eye catchlight; preserve detail in glasses. |
-| 00:44–00:52 / 2640–3119 | Phone insert to photograph capture, then a close view of her pleased reaction. Use a short rack-focus simulation from screen image to her face; avoid making phone UI text too small to read. | Sunset remains warm and soft; phone screen is a restrained neutral fill, not a bright face light. |
-| 00:52–00:59 / 3120–3539 | Continuous-feeling homeward travel montage: wide street view into a medium side track of Sabnam walking. Use passing foreground trees/buildings for parallax and a gentle time transition as daylight falls. | Sky shifts from gold/rose to dusky mauve and blue. Street practicals begin as small warm points; no abrupt jump to full night. |
-| 00:59–01:07 / 3540–4019 | Home entrance, 35 mm equivalent from inside the room facing the door. She enters; camera eases back as she places her belongings in their usual places. Use a brief close insert of bag/phone placement only if it fits the action. | Warm interior practical from camera-right; remaining dusk enters from the doorway behind her. Soft amber pool, muted walnut shadows. |
-| 01:07–01:14 / 4020–4439 | Freshening-up transition told through a calm medium shot and mirror-side close-up. She removes glasses only to wash her face and puts them back on. Keep this action clear and brief; no prolonged unglassed close-up. | Soft diffused bathroom/room light from above-front, neutral-warm. Mirror reflection must match her movements exactly; avoid hard specular glare. |
-| 01:14–01:22 / 4440–4919 | Home clothing and meal preparation: medium-wide kitchen/dining composition with a slow lateral move. Cut to close inserts of hands preparing food and placing the plate; then settle into a medium seated view. | Warm practical overhead and a soft side key from the room window. Honey amber highlights, warm ivory walls, gentle olive accents. |
-| 01:22–01:29 / 4920–5339 | Calm dining close-up, 50–70 mm equivalent. Slow push as she eats without hurry, glances out the window and drinks water. Let pauses and small eye movements carry emotion. | Warm side key from camera-left; low-level bounce from table. Window outside is now dusky blue, contrasting with interior amber. |
-| 01:29–01:37 / 5340–5819 | She tidies the table and moves toward the bedroom. Use a medium follow from behind, then a quiet wide bedroom composition as she puts on headphones and lies down. Keep the action legible in one flowing move where possible. | Bedroom practical is warm and dim; soft lamp key from bedside camera-right, gentle neutral fill. Avoid dramatic darkness. |
-| 01:37–01:44 / 5820–6239 | Intimate 70 mm equivalent close-up as her head settles on the pillow; slow push and gradual stillness as she falls asleep. A gentle dissolve/time-lapse-like lighting transition marks time passing without changing the room layout. | Warm bedside amber fades gradually; cool moonlight grows from the window side. Transition from warm `#D6A66B` to moon silver/blue, never a sudden flash. |
-| 01:44–01:52 / 6240–6719 | Moonlit awakening. Start with a moon/window establishing insert, then a close-up of moonlight on her face and a medium shot as she sits up, brushes hair away and adjusts glasses. | Moon is the cool key from window camera-left; very low warm room bounce from camera-right preserves skin tone. Blue-silver highlights; eyes stay visible. |
-| 01:52–01:59 / 6720–7139 | Follow her to the kitchen for water and back. Use a quiet side-tracking medium shot; transition to a mirror/three-quarter view as she gathers hair and secures the simple clip. | Cool moonlight remains the ambient base; a small warm practical motivates the kitchen and hallway. Keep shadow direction consistent across connected spaces. |
-| 01:59–02:07 / 7140–7619 | A dedicated self-preparation passage: medium and close inserts as she changes into the light-maroon silk saree with intricate design and its distinctively designed blouse, simply arranges her hair, fastens her jhumka earrings, puts on the thin chain with its small heart locket, applies her small red bindi and checks herself in the mirror. Her bangles stay on both wrists. | Warm room practical as soft key; moonlight as cool back/rim from window. Let the silk catch restrained highlights; preserve the intricate weave, blouse design and small jewellery details without over-gloss. |
-| 02:07–02:14 / 7620–8039 | Balcony reveal: begin over her shoulder as she enters, then gently arc to a wide three-quarter composition showing sofa, table, lamp, plants, sketchbook, pencils and *পথের পাঁচালী*. End with her sitting and looking at the moon. | Warm lamp practical camera-right/front lights table and hands; moonlight from camera-left/back edges her hair and saree. Deep indigo sky, silver moon, restrained golden pool. |
-| 02:14–02:22 / 8040–8519 | Drawing passage: close insert of pencil and paper, over-shoulder view of the moon sketch, then a medium close-up alternating her gaze between drawing and real moon. Slow, subtle push; plants move gently in foreground parallax. | Lamp is the warm motivated key over sketchbook and fingers; moon is cool soft fill on face and saree. Glasses get a tiny moon reflection offset from pupils. |
-| 02:22–02:30 / 8520–8999 | Countdown, midnight, founder's email, fireworks and ending. Use a clear readable phone insert for 11:59 PM, return to her face, hold the final seconds, show 12:00 AM, then immediately reveal a new-email notification and a readable close insert of the message from founder@assayflux.com. Hold on her touched smile before tilting/panning with her eyeline to fireworks. Finish with a slow pullback to the complete balcony tableau and title/fade. | Keep the moonlit indigo base. The phone briefly gives a soft, neutral screen glow on her face; the email card is clean, warm-white and legible without looking like an advertisement. Fireworks create brief gold and blush-pink moving accents on her eyes, glasses and saree; never replace the moon key. Title in warm gold with soft restrained glow; fade to black. |
+| 00:00–00:12 / 0–719 | Wide 24 mm-equivalent establishing view. Find Sabnam by the window; let her finish the last small duty task and take a quiet look down the corridor. A slow push introduces her before the shift ends. | Cool-neutral hospital practicals; soft late-afternoon window light camera-left; humane ivory and sage palette. |
+| 00:12–00:22 / 720–1319 | Follow her as she unties and folds the apron. In the staff room she removes the small ladies' watch and puts it into her handbag; make both bangles visible and continuous. | Soft window edge light with a warm staff-room practical. Close inserts must clearly show watch removal and safe placement. |
+| 00:22–00:30 / 1320–1799 | Medium-wide tracking shot as she collects handbag and phone, adjusts her glasses and walks out without earrings, necklace or bindi. | Cool corridor falls behind her; sunset warmth waits at the exit. Maintain full-saree silhouette. |
+| 00:30–00:42 / 1800–2519 | Exterior wide with West Bengal street detail. Sabnam stops, looks at the horizon and allows the sunset to hold the frame before she raises her phone. | Amber, burnt orange, rose and pale gold; low sun gives a soft rim without clipping. |
+| 00:42–00:52 / 2520–3119 | Over-shoulder phone framing insert, capture the photograph, then return to her face as she admires the image for a beat. | Warm side key and restrained phone-screen fill; keep the screen image readable. |
+| 00:52–01:02 / 3120–3719 | A calm travel montage with one wide street view and a side-tracking medium shot. Passing trees and buildings create gentle parallax as the sky moves from sunset to dusk. | Gold and rose transition gradually into mauve and blue; street practicals appear naturally. |
+| 01:02–01:12 / 3720–4319 | Interior-facing-door composition. She enters, places her handbag and belongings in their usual places and lets the door close softly behind her. | Warm amber practicals inside; the last dusk light remains visible through the doorway. |
+| 01:12–01:22 / 4320–4919 | Mirror-side medium shot. She briefly removes her glasses to wash her face, puts them back on and changes into comfortable home clothes. Bangles remain on; no balcony jewellery yet. | Soft diffused neutral-warm light; mirror movement must match exactly. |
+| 01:22–01:36 / 4920–5759 | Give the simple meal room to breathe: close inserts of preparing and serving food, then a calm seated view as she eats, glances outside and drinks water. | Honey-amber practical light, natural skin tones and a dusky blue window beyond. |
+| 01:36–01:46 / 5760–6359 | She clears the table, moves to the bedroom, puts on headphones, settles on the pillow and starts a gentle song. Let the camera movement slow with her. | Warm bedside practical, quiet shadows; the score becomes sparse and intimate. |
+| 01:46–01:56 / 6360–6959 | Hold on her peaceful sleeping expression. Use a gradual lighting transition and a subtle time-passage dissolve; keep room layout and pillow/hair continuity intact. | Bedside amber slowly recedes as cool moonlight grows from the window; no abrupt flash. |
+| 01:56–02:08 / 6960–7679 | Establish the full moon outside, then return to Sabnam as she wakes, sits up, brushes hair away and adjusts her glasses. | Cool silver-blue moon key with a faint warm room bounce so her face remains readable. |
+| 02:08–02:18 / 7680–8279 | Follow her quietly to drink water and back. She gathers and simply arranges her long black hair, leaving a few soft strands; bangles catch a restrained highlight. | Moonlit ambient base; a small warm practical motivates the kitchen and hallway. |
+| 02:18–02:36 / 8280–9359 | Give the change its own graceful sequence: light-maroon silk saree with intricate woven design and a distinctly different blouse; she arranges her hair, puts on jhumkas, thin chain with heart locket and small red bindi, then checks the mirror. Bangles and glasses remain. | Warm room practical as soft key; cool moonlight as rim. Show fabric and jewellery details without fashion-ad excess. |
+| 02:36–02:48 / 9360–10079 | Follow her into the balcony and reveal the sofa, wooden table, warm lamp, plants, sketchbook, pencils and *পথের পাঁচালী*. She settles comfortably and looks at the moon. | Clear 16°C winter night; deep indigo sky, cool moonlight and a cozy golden lamp pool. Gentle leaf and pallu movement only. |
+| 02:48–03:00 / 10080–10799 | Medium three-quarter view. She rests, takes in the moon and the city lights, then opens the sketchbook to a fresh page. Let the ambience and her expression carry the pause. | Moonlight softly edges her hair and saree; lamp gives the table a warm practical pool. |
+| 03:00–03:12 / 10800–11519 | Use pencil-and-paper inserts, an over-shoulder view and her alternating gaze between the sketch and real moon. The drawing progresses from outline to shading and a few stars. | Warm lamp on hands and paper, cool moon fill on her face; preserve page and pencil continuity. |
+| 03:12–03:18 / 11520–11879 | She pauses, remembers the date and reaches for her phone. Show the readable lock-screen time: 11:59 PM, 31 December 2026. Hold her anticipation without rushing. | Keep the balcony composition quiet; phone glow is soft and never obscures her eyes. |
+| 03:18–03:22 / 11880–12119 | Return to her face and phone. Let the final seconds pass in a measured, intimate countdown; the display changes precisely to 12:00 AM, 1 January 2027. | The music gently suspends at midnight. No fireworks before the clock changes. |
+| 03:22–03:30 / 12120–12599 | Immediately after midnight, show the incoming email from founder@assayflux.com with the exact approved subject and message. Hold long enough to read; Sabnam smiles, looks up as gold and soft-pink fireworks bloom, then the camera pulls back to the full balcony tableau and closing title. | Email card stays legible and understated. Fireworks add brief gold/blush reflections without overwhelming the moon. Hold the final title and reflective line before fading to black. |
 
 ### Lighting diagrams in words
 
@@ -283,9 +283,9 @@ This section translates the canonical story into a practical animation direction
 
 ## Production master
 
-- Runtime: exactly 150 seconds.
+- Runtime: exactly 210 seconds.
 - Frame rate: 60 FPS.
-- Total frames: 9,000.
-- Frame indices: 0–8,999 inclusive.
+- Total frames: 12,600.
+- Frame indices: 0–12,599 inclusive.
 - Resolution: 1920 × 1080.
 - The 20 timed camera beats above are continuous coverage/timing units, not scenes.
