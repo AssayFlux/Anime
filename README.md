@@ -6,7 +6,7 @@
 
 ▶ **[Open the latest film player](https://assayflux.github.io/Anime/)** · [Build history and downloadable artifacts](https://github.com/AssayFlux/Anime/actions/workflows/build-film.yml)
 
-The player is updated after a successful GitHub Actions render and Pages deployment. If it is not available yet, download the **sabnam-film** artifact from the latest successful workflow run.
+The player is updated after a successful GitHub Actions render and Pages deployment. One-time setup: open **Settings → Pages** and set the build/deployment source to **GitHub Actions**. If the player is not available yet, download the **sabnam-film** artifact from the latest successful workflow run.
 
 ## Locked film specification
 
