@@ -1,66 +1,78 @@
-# Sabnam — Sabnam — Character Consistency Rules
+# Sabnam — Character Consistency Rules
 
 ## Authority order
 
-1. Latest user-written permanent character prompt (mandatory identity constraints).
-2. User-supplied illustrated visual reference: `References/file_000000002edc9211b4126dd4381d0375.png`.
-3. Approved production model sheet derived from the written prompt and visual reference.
+1. Latest user-written permanent character specification.
+2. User-supplied illustrated reference: `References/file_000000002edc9211b4126dd4381d0375.png`.
+3. Approved production model sheet derived from the written specification and reference.
 4. Scene-specific pose, lighting and costume instructions.
-5. Individual generated or animated frames.
+5. Individual animated frames.
 
-The uploaded image is an illustrated anime reference sheet, not a real photograph. It guides the visual design, but the written master prompt overrides any inconsistent panel. A lower-level asset must never override a higher-level identity source.
+The uploaded image is an illustrated anime reference, not a real photograph. Written constraints override inconsistent reference panels.
 
-## Identity lock — non-negotiable
+## Identity lock — every shot
 
-- Same soft oval facial structure and recognizable facial landmarks.
-- Same deep dark-brown eye shape and natural expression.
-- Large rounded transparent-frame eyeglasses in every applicable depiction.
+- Same soft oval face, cheek shape, jawline and facial landmarks.
+- Same deep dark-brown eye shape and spacing.
 - Same naturally proportioned nose and lips.
-- Stable fair complexion with subtle warm light-brown undertone.
+- Stable fair complexion with warm light-brown undertone.
 - Same jet-black hairline, length, volume and slightly wavy texture.
-- Small red bindi.
-- Delicate traditional dangling earrings.
-- Same natural adult body proportions and approximate 160 cm stature.
-- No headphones as a permanent character accessory.
+- Same large rounded transparent-frame glasses whenever the story says she is wearing them.
+- Same natural adult proportions and approximate 160 cm stature.
+- Beautiful bangles remain on both wrists throughout the entire film.
 
-## Reference-sheet reconciliation
+## Time-dependent accessory rules
 
-The uploaded PNG provides front, side and rear full-body views, expressions, hair styling examples and the white saree/red blouse design. Several panels omit the required transparent eyeglasses, while one panel includes them. This inconsistency must be corrected in all derivative assets: glasses are always present. Headphones appearing in a panel are not part of the character's canonical design.
+These are continuity states, not interchangeable design options:
 
-## Allowed variation
+| Story passage | Glasses | Bangles | Watch | Bindi / earrings / necklace |
+|---|---|---|---|---|
+| Hospital duty | On | Both wrists | On | None |
+| Staff room / departure | On | Both wrists | Removed into handbag | None |
+| Sunset / journey home | On | Both wrists | In handbag | None |
+| Home / meal | On | Both wrists | In handbag | None |
+| Face-washing | Temporarily set aside | Both wrists | In handbag | None |
+| After washing | Put back on immediately | Both wrists | In handbag | None |
+| Bedtime / sleep | Set safely beside bed | Both wrists | In handbag | None |
+| Awakening | Put on immediately after sitting up | Both wrists | In handbag | None |
+| Getting ready for balcony | On | Both wrists | In handbag | Put on only in this passage |
+| Balcony / countdown / email / fireworks | On | Both wrists | In handbag | All three remain on |
 
-- Facial expression, gaze and blink.
-- Pose, gesture and camera angle.
-- Lighting, environment and time of day.
-- Natural hair movement and approved scene-specific gathering with a simple clip.
-- Fabric movement and folds.
-- Scene-approved costume treatment that does not contradict continuity.
+The red bindi, jhumka earrings and heart-locket chain are not permanent identifiers. They are worn only for the balcony appearance, after the dedicated dressing sequence. Headphones are a temporary sleep prop, never a signature accessory.
+
+## Reference reconciliation
+
+The supplied PNG omits glasses in some panels. Correct derivative assets so Sabnam's transparent glasses appear whenever required by the timeline. The reference sheet's accessory styling must not override the scene-specific rules above.
 
 ## Prohibited variation
 
-- Replacing her with a generic anime girl.
-- Removing or redesigning the glasses.
-- Changing eye shape, face shape, nose, lips, complexion or apparent age.
-- Changing hair colour, hairline, length or fundamental texture.
-- Removing the bindi or characteristic earrings.
-- Exaggerating body proportions.
-- Excessive makeup, fantasy-princess styling or fashion-model redesign.
-- Adding headphones as a signature accessory.
-- Inconsistent saree border, blouse or draping between adjacent shots without a continuity reason.
+- Replacing Sabnam with a generic anime girl.
+- Changing face shape, eye spacing, nose, lips, complexion or apparent age.
+- Changing glasses shape, scale or transparency.
+- Changing hair colour, hairline, length, volume or fundamental texture.
+- Removing either bangle or changing their design between shots.
+- Showing the duty watch after it has been placed in the handbag.
+- Showing apron after it has been folded and put away.
+- Adding bindi, earrings or necklace before the balcony dressing sequence.
+- Keeping balcony jewellery on during duty, home, sleep or waking-before-dressing.
+- Changing the balcony saree into the white-and-red nursing saree.
+- Depicting a full moon in the balcony sequence.
+- Exaggerated anatomy, excessive makeup or fantasy-princess styling.
+- Random costume or prop changes between adjacent shots.
 
 ## Review checklist
 
-For every new reference, scene keyframe or rendered shot, verify:
-- [ ] Facial silhouette and landmarks match the approved model.
-- [ ] Eyes and brows retain their canonical shape.
-- [ ] Transparent rounded glasses are present, correctly scaled and aligned.
-- [ ] Hairline, length, colour and volume remain consistent.
-- [ ] Complexion remains stable under the lighting.
-- [ ] Bindi and earrings are present.
-- [ ] Body proportions and apparent age remain consistent.
-- [ ] Costume and draping match the scene continuity.
-- [ ] Rendering style matches the feature-film anime look.
+- [ ] Face, eyes, glasses and hair match the same approved model.
+- [ ] Skin tone and body proportions remain stable.
+- [ ] Both bangles are present in every shot.
+- [ ] Watch appears only during duty and is put into the handbag in the staff room.
+- [ ] Apron is folded in the staff room and is not worn afterwards.
+- [ ] Glasses are removed only for washing and sleep, then restored immediately.
+- [ ] No bindi, earrings or necklace before the balcony preparation.
+- [ ] Balcony jewellery and maroon silk outfit persist through the final shot.
+- [ ] Half moon is consistent in the balcony sky and drawing.
+- [ ] Props, lighting, weather and screen direction remain continuous.
 
 ## Approval state
 
-The visual reference has been received, but the final model sheet, palette and proportions are not yet marked approved. If a mismatch is found, correct the model or frame; do not redefine the identity to fit the mismatch.
+The visual reference has been received. The final production model sheet, palette and proportions are still pending approval. Correct mismatched artwork rather than redefining Sabnam's identity.
