@@ -145,17 +145,20 @@ func _draw_home() -> void:
     draw_rect(Rect2(150, 610, 510, 190), Color("#7d8667"))
 
 func _draw_balcony() -> void:
+    # Mild West Bengal winter night, approximately 16°C: clear crisp air, not freezing.
     draw_rect(Rect2(0, 0, WIDTH, HEIGHT), Color("#17233d"))
     draw_circle(Vector2(1490, 235), 112, Color("#d6e2f0"))
+    # No snow, frost or heavy fog; the winter atmosphere stays clear.
     draw_rect(Rect2(0, 760, WIDTH, 320), Color("#26334a"))
     draw_rect(Rect2(0, 740, WIDTH, 20), Color("#536d55"))
-    # Balcony plants
+    # A gentle breeze moves the leaves and fine stems.
     for i in range(7):
         var px := 120.0 + i * 260.0
-        draw_line(Vector2(px, 780), Vector2(px - 25, 610), Color("#536d55"), 12)
-        draw_line(Vector2(px, 710), Vector2(px + 75, 650), Color("#6c8a67"), 9)
-        draw_line(Vector2(px - 8, 680), Vector2(px - 78, 635), Color("#6c8a67"), 9)
-    # Warm lamp pool and quiet sofa blockout
+        var sway := sin(film_time * 1.1 + float(i) * 0.8) * 5.0
+        draw_line(Vector2(px, 780), Vector2(px - 25 + sway, 610), Color("#536d55"), 12)
+        draw_line(Vector2(px, 710), Vector2(px + 75 + sway, 650), Color("#6c8a67"), 9)
+        draw_line(Vector2(px - 8, 680), Vector2(px - 78 + sway, 635), Color("#6c8a67"), 9)
+    # Warm lamp pool makes the balcony feel cozy against the cool night air.
     draw_circle(Vector2(470, 700), 160, Color(0.91, 0.73, 0.44, 0.12))
     draw_rect(Rect2(280, 690, 390, 150), Color("#7d6555"))
     draw_rect(Rect2(310, 650, 340, 85), Color("#9b7b65"))
