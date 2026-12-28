@@ -56,7 +56,7 @@ const C=document.querySelector("#stage"),X=C.getContext("2d"),$=id=>document.get
 const P={hospital:["#dce8e9","#a6c2c7","#617e8a"],staff:["#d9e4e2","#a6b9b8","#647b80"],street:["#e7c39b","#bd9580","#566177"],sunset:["#efb47b","#c57e7b","#414b69"],home:["#ead4bb","#c18e78","#5f5268"],bathroom:["#dce9e3","#a5c0b8","#526d70"],kitchen:["#e8cfad","#b98b68","#66544c"],dining:["#edcfaa","#a77b62","#564b50"],bedroom:["#d7bdba","#817c91","#30374f"],mirror:["#e5c6b8","#a16d7d","#3b344f"],balcony:["#d8a08c","#716b83","#17243b"],sky:["#263755","#182641","#0a1428"],drawing:["#293750","#17263d","#0a1428"],phone:["#202b45","#111a2d","#090f1c"],midnight:["#1b2945","#111c32","#070d19"],email:["#26334b","#18243b","#0c1424"],portrait:["#26334b","#17243a","#0b1324"],title:["#17233b","#0c1425","#060a13"]};
 function rect(x,y,w,h,r,c){X.fillStyle=c;X.beginPath();X.roundRect(x,y,w,h,r);X.fill()}function txt(t,x,y,z,c="#f7e8d7",a="left",f="Georgia"){X.fillStyle=c;X.font=z+"px "+f;X.textAlign=a;X.fillText(t,x,y)}
 function stars(){for(let i=0;i<110;i++){X.fillStyle="rgba(255,245,220,"+(.25+(i%7)/10)+")";X.beginPath();X.arc((i*197+146)%W,(i*83+31)%570,i%9===0?3:1.5,0,7);X.fill()}}
-function moon(){X.fillStyle="#f4e5bd";X.beginPath();X.arc(1490,220,83,0,7);X.fill();X.fillStyle="#172642";X.beginPath();X.arc(1450,190,78,0,7);X.fill()}
+function moon(){const cx=1490,cy=220,r=83;X.fillStyle="#172642";X.beginPath();X.arc(cx,cy,r,0,Math.PI*2);X.fill();X.save();X.beginPath();X.rect(cx-r,cy-r,r,2*r);X.clip();X.fillStyle="#f4e5bd";X.beginPath();X.arc(cx,cy,r,0,Math.PI*2);X.fill();X.restore()}
 function plant(x,y,k=1){X.save();X.translate(x,y);X.scale(k,k);X.strokeStyle="#58765f";X.lineWidth=9;X.beginPath();X.moveTo(0,0);X.lineTo(0,-180);X.stroke();for(let i=0;i<8;i++){X.fillStyle=i%2?"#527c62":"#789477";X.beginPath();X.ellipse(i%2?35:-35,-25-i*19,22,50,i%2?-.7:.7,0,7);X.fill()}X.fillStyle="#9d715d";X.fillRect(-43,0,86,70);X.restore()}
 function bg(k){let g=X.createLinearGradient(0,0,0,H),p=P[k]||P.balcony;g.addColorStop(0,p[0]);g.addColorStop(.58,p[1]);g.addColorStop(1,p[2]);X.fillStyle=g;X.fillRect(0,0,W,H);
 if(["sky","balcony","drawing","phone","midnight","email","portrait","title","bedroom"].includes(k)){stars();if(["sky","balcony","drawing","midnight","portrait"].includes(k))moon()}
@@ -80,12 +80,90 @@ if(k==="midnight"){txt(t<.6?"11:59:57":t<.75?"11:59:58":t<.9?"11:59:59":"12:00 A
 if(k==="email"){rect(520,180,880,700,24,"#f3eee7");txt("New message",590,250,35,"#4c5362","left","Arial");txt("From: founder@assayflux.com",590,330,28,"#273448","left","Arial");txt("Subject: Happy New Year, Sabnam!",590,390,28,"#273448","left","Arial");txt("Sabnam, Happy New Year!",590,500,32,"#28374a","left","Arial");txt("May this year bring you happiness,",590,560,27,"#28374a","left","Arial");txt("courage, and beautiful growth.",590,610,27,"#28374a","left","Arial");txt("Wishing you a wonderful year ahead.",590,660,27,"#28374a","left","Arial")}
 if(k==="drawing"){rect(1260,610,370,230,8,"#e8d7bb");X.strokeStyle="#514d57";X.lineWidth=6;X.beginPath();X.arc(1445,725,65,Math.PI*.55,Math.PI*1.48);X.stroke()}
 if(k==="title"){X.fillStyle="rgba(5,9,18,.48)";X.fillRect(0,0,W,H);txt("THE QUEEN OF HER OWN QUIET LITTLE WORLD",960,390,66,"#f6dfc1","center");txt("HAPPY NEW YEAR 2027",960,490,43,"#e8b7b6","center");txt("Some people don't need to conquer the world to be extraordinary.",960,650,27,"#f2e7da","center");txt("They only need to make their little corner of it beautiful.",960,695,27,"#f2e7da","center")}}
-function render(f){let s=S[idx],t=Math.max(0,Math.min(1,f/(s[1]*FPS)));bg(s[2]);if(!["sky","phone","midnight","email","title"].includes(s[2]))girl(s[2],t);overlay(s[2],t);X.fillStyle="rgba(8,12,20,.55)";X.fillRect(55,925,950,90);txt(String(idx+1).padStart(2,"0")+" / 50 · "+s[0],85,982,32,"#f5e8d8","left","Arial")}
-function tm(n){return String(Math.floor(n/60)).padStart(2,"0")+":"+String(Math.floor(n%60)).padStart(2,"0")}
-function select(i){idx=Math.max(0,Math.min(49,i));playing=false;cancelAnimationFrame(raf);render(0);ui()}
-function ui(){document.querySelectorAll(".shot").forEach((b,i)=>b.classList.toggle("active",i===idx));$("status").textContent="SHOT "+(idx+1)+" OF 50 · "+S[idx][1]+"s";$("clock").textContent=tm(starts[idx]/FPS)+" / 05:00"}
-function play(){if(playing)return;playing=true;let start=performance.now(),base=idx;function step(now){if(!playing)return;let elapsed=(now-start)/1000,offset=Math.floor(elapsed*FPS),j=base;while(j<49&&offset>=S[j][1]*FPS){offset-=S[j][1]*FPS;j++}if(j!==idx){idx=j;ui()}render(offset);$("clock").textContent=tm((starts[idx]+offset)/FPS)+" / 05:00";if(j===49&&offset>=S[49][1]*FPS){playing=false;return}raf=requestAnimationFrame(step)}raf=requestAnimationFrame(step)}
-function blobDownload(b,n){let a=document.createElement("a"),u=URL.createObjectURL(b);a.href=u;a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)}
-async function exportShot(i){select(i);let stream=C.captureStream(60),mime=MediaRecorder.isTypeSupported("video/webm;codecs=vp9")?"video/webm;codecs=vp9":"video/webm",rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:12000000}),chunks=[];rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};let done=new Promise(r=>rec.onstop=()=>r(new Blob(chunks,{type:"video/webm"})));rec.start();for(let f=0;f<S[i][1]*FPS;f++){render(f);await new Promise(r=>setTimeout(r,1000/FPS))}rec.stop();blobDownload(await done,"clip"+(i+1)+".webm");stream.getTracks().forEach(t=>t.stop())}
-$("play").onclick=play;$("pause").onclick=()=>{playing=false;cancelAnimationFrame(raf)};$("restart").onclick=()=>select(idx);$("exportOne").onclick=()=>exportShot(idx);$("exportAll").onclick=async()=>{playing=false;for(let i=0;i<50;i++){await exportShot(i);await new Promise(r=>setTimeout(r,400))}};
-S.forEach((s,i)=>{let b=document.createElement("button");b.className="shot";b.innerHTML="<strong>CLIP "+String(i+1).padStart(2,"0")+" · "+s[1]+" sec</strong><small>"+s[0]+"</small><em>"+tm(starts[i]/FPS)+" – "+tm((starts[i]+s[1]*FPS)/FPS)+"</em>";b.onclick=()=>select(i);$("shots").appendChild(b)});select(0);
+
+const TOTAL_FRAMES=18000,SHOT_FRAMES=360;
+let frameCursor=0,lastUiShot=-1,exporting=false;
+function timecode(frame){const seconds=Math.floor(frame/FPS);return String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0")}
+function drawFrame(globalFrame){
+  const frame=Math.max(0,Math.min(TOTAL_FRAMES-1,Math.floor(globalFrame)));
+  idx=Math.min(S.length-1,Math.floor(frame/SHOT_FRAMES));
+  const localFrame=frame-starts[idx],shot=S[idx],t=localFrame/SHOT_FRAMES;
+  bg(shot[2]);
+  if(!["sky","phone","midnight","email","title"].includes(shot[2]))girl(shot[2],t);
+  overlay(shot[2],t);
+  X.fillStyle="rgba(8,12,20,.55)";X.fillRect(55,925,950,90);
+  txt("SHOT "+String(idx+1).padStart(2,"0")+" / 50 · "+shot[0],85,982,32,"#f5e8d8","left","Arial");
+  frameCursor=frame;
+  if(idx!==lastUiShot){lastUiShot=idx;ui()}
+  $("clock").textContent=timecode(frame)+" / 05:00";
+}
+function ui(){
+  document.querySelectorAll(".shot").forEach((b,i)=>b.classList.toggle("active",i===idx));
+  $("status").textContent=exporting?"RECORDING ONE MASTER FILM":("SHOT "+String(idx+1).padStart(2,"0")+" OF 50 · ONE FILM");
+  $("clock").textContent=timecode(frameCursor)+" / 05:00";
+}
+function seekShot(i){
+  playing=false;cancelAnimationFrame(raf);
+  idx=Math.max(0,Math.min(49,i));lastUiShot=-1;
+  drawFrame(starts[idx]);
+}
+function play(){
+  if(playing||exporting)return;
+  if(frameCursor>=TOTAL_FRAMES-1){frameCursor=0}
+  playing=true;
+  const baseFrame=frameCursor,started=performance.now();
+  function step(now){
+    if(!playing)return;
+    const frame=baseFrame+Math.floor((now-started)*FPS/1000);
+    if(frame>=TOTAL_FRAMES){playing=false;drawFrame(TOTAL_FRAMES-1);$("status").textContent="FILM PREVIEW COMPLETE · 05:00";return}
+    drawFrame(frame);raf=requestAnimationFrame(step);
+  }
+  raf=requestAnimationFrame(step);
+}
+function blobDownload(blob,name){
+  const a=document.createElement("a"),url=URL.createObjectURL(blob);
+  a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),10000);
+}
+async function exportFilm(){
+  if(exporting)return;
+  if(!("MediaRecorder" in window)||!C.captureStream){alert("This browser does not support browser-native video recording.");return}
+  playing=false;cancelAnimationFrame(raf);exporting=true;frameCursor=0;lastUiShot=-1;drawFrame(0);ui();
+  const stream=C.captureStream(FPS);
+  const candidates=["video/webm;codecs=vp9","video/webm;codecs=vp8","video/webm","video/mp4"];
+  const mime=candidates.find(type=>MediaRecorder.isTypeSupported(type));
+  if(!mime){stream.getTracks().forEach(track=>track.stop());exporting=false;ui();alert("This browser does not expose a supported video recording format.");return}
+  const recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:12000000});
+  const chunks=[];
+  recorder.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
+  const finished=new Promise(resolve=>{recorder.onstop=()=>resolve(new Blob(chunks,{type:recorder.mimeType||mime}))});
+  recorder.start(1000);
+  const started=performance.now();
+  function recordTick(now){
+    const frame=Math.min(TOTAL_FRAMES-1,Math.floor((now-started)*FPS/1000));
+    drawFrame(frame);
+    if(frame>=TOTAL_FRAMES-1){setTimeout(()=>recorder.stop(),80);return}
+    raf=requestAnimationFrame(recordTick);
+  }
+  raf=requestAnimationFrame(recordTick);
+  const blob=await finished;
+  stream.getTracks().forEach(track=>track.stop());
+  exporting=false;drawFrame(TOTAL_FRAMES-1);
+  const isMp4=(blob.type||mime).includes("mp4");
+  const filename="The_Queen_of_Her_Own_Quiet_Little_World_5min."+(isMp4?"mp4":"webm");
+  blobDownload(blob,filename);
+  $("status").textContent="ONE MASTER FILM EXPORTED";
+  ui();
+}
+$("play").onclick=play;
+$("pause").onclick=()=>{playing=false;cancelAnimationFrame(raf)};
+$("restart").onclick=()=>{playing=false;cancelAnimationFrame(raf);lastUiShot=-1;drawFrame(0)};
+$("exportFilm").onclick=exportFilm;
+S.forEach((s,i)=>{
+  const b=document.createElement("button");
+  b.className="shot";
+  b.innerHTML="<strong>SHOT "+String(i+1).padStart(2,"0")+" · 6 sec</strong><small>"+s[0]+"</small><em>"+timecode(starts[i])+" – "+timecode(starts[i]+SHOT_FRAMES)+"</em>";
+  b.onclick=()=>seekShot(i);
+  $("shots").appendChild(b);
+});
+drawFrame(0);
