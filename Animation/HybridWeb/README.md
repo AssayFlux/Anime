@@ -1,74 +1,72 @@
-# Sabnam — Browser-Only Anime Production
+# Sabnam — Browser-Only Continuous Anime Film
 
 **Film:** The Queen of Her Own Quiet Little World  
-**Runtime:** 5:00 · 50 shots × 6 seconds · 18,000 frames at 60 fps  
+**Runtime:** 05:00 exactly · 300 seconds · 18,000 frames at target 60 fps  
 **Canvas:** 1920 × 1080 · 16:9  
 **Story dates:** 31 December 2026 → 1 January 2027  
-**Only production technology:** HTML, CSS and vanilla JavaScript in a modern browser.
+**Production technology:** HTML, CSS, vanilla JavaScript and browser-native APIs only.
 
-## The decision
+## One film, not 50 clips
 
-This repository now uses one production path: a browser-based 2D animation studio. No Godot, Python, Colab, FFmpeg, external video-generation model, server-side renderer or AI-art workflow is part of the production pipeline. The film is authored, previewed, animated and recorded in the browser.
+The deliverable is **one continuous five-minute video**. The 50 six-second entries in `film.js` are internal shot beats used to organize staging, camera framing, animation and continuity review. They are not separate scenes, clips, files or exports. The studio provides one playback timeline and one `Export one complete film` action.
 
-The story and approved character/wardrobe references remain the source of truth. The 50-shot order is not to be rewritten during technical refactoring.
+The story and character bible remain authoritative. The 50-beat order is an editorial aid inside one uninterrupted master timeline.
 
-## Story preserved
+## Canonical story
 
-The 50 shots follow Sabnam from the end of her nursing shift, through the winter journey home, her quiet domestic evening and rest, waking and dressing for the balcony, reading and sketching beneath a half moon, the final seconds of 2026, midnight fireworks, the email from founder@assayflux.com, her smile and the closing title.
+Sabnam finishes her nursing shift, folds her apron and puts her small watch in her handbag. She walks through the mild West Bengal winter sunset, photographs the sky and returns home. She changes into comfortable clothes, washes her face, immediately restores her glasses, prepares and eats a simple meal, then rests and sleeps. After waking, she immediately puts her glasses back on, arranges her hair and dresses for the balcony in her light-maroon silk saree, distinct blouse, jhumkas, heart locket and small red bindi. Both bangles remain on her wrists throughout. She settles in her balcony among plants, lamp, sofa, sketchbook, pencils and *পথের পাঁচালী*, sketches the **half-illuminated moon**, and watches the final seconds of 2026. At midnight she receives the exact email from `founder@assayflux.com`, reads it, smiles and watches soft fireworks. The title and final reflective line close the same film.
 
-The complete shot list and scene labels live in `film.js`.
+## Continuity canon
 
-## Character and world continuity
+- Sabnam is 24, Bengali, about 160 cm, fair with warm light-brown undertone, soft oval face, rounded cheeks, deep-brown eyes, rounded transparent glasses and long thick slightly wavy jet-black hair to mid-back.
+- Beautiful bangles on both wrists in every part of the film; never remove them.
+- Glasses are removed only for face-washing and sleep. Put them back immediately after washing and immediately after sitting up after sleep.
+- Duty: white Bengali saree with red patterned border, matching red blouse, white nursing apron, small ladies' watch and glasses. No earrings, necklace or bindi.
+- Staff room: fold apron; remove watch and put it in handbag. Bangles remain.
+- Home/rest: modest comfortable clothes, no bindi, earrings or necklace.
+- Balcony: light-maroon silk saree with intricate design and a distinct matching blouse, jhumka earrings, delicate thin chain with small heart locket, small red bindi, glasses and bangles.
+- West Bengal winter around 16°C; clear crisp air, gentle breeze; no snow, frost, rain, heavy fog or visible breath clouds.
+- Balcony sky and drawing show a half-illuminated moon, never a full moon.
+- Midnight email sender: `founder@assayflux.com`; subject: `Happy New Year, Sabnam!`; body: “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
 
-- Sabnam is 24, Bengali, about 160 cm, fair with a warm light-brown undertone, soft oval face, rounded cheeks, large deep-brown eyes, rounded translucent glasses and long thick slightly wavy jet-black hair to mid-back.
-- Both wrists always carry her beautiful bangles. Never remove them.
-- Glasses are removed only for face-washing and sleep. She puts them back on immediately after washing and immediately after sitting up.
-- Duty: white Bengali saree with elegant red patterned border, matching red blouse, white nursing apron, small ladies' watch. No earrings, necklace or bindi.
-- Staff room: she folds the apron and puts the watch in her handbag. Bangles remain.
-- Home: modest comfortable clothes; bangles remain; no extra jewellery.
-- Balcony: light-maroon silk saree with intricate traditional design and a distinct matching blouse, jhumka earrings, delicate chain with small heart locket, small red bindi, glasses and bangles.
-- West Bengal winter: approximately 16°C, clear crisp air and gentle breeze. No snow, frost, rain, heavy fog or visible breath clouds.
-- The balcony moon is half illuminated, never full.
-- Balcony set: small comfortable sofa, plants, warm decorative lamp, side table, sketchbook, pencils, phone and Bengali book *পথের পাঁচালী*.
-- Midnight email: sender `founder@assayflux.com`; subject `Happy New Year, Sabnam!`; exact body: “Sabnam, Happy New Year! May this year bring you happiness, courage, and beautiful growth. Wishing you a wonderful year ahead.”
-- End cards: `THE QUEEN OF HER OWN QUIET LITTLE WORLD`, `HAPPY NEW YEAR 2027`, and “Some people don't need to conquer the world to be extraordinary. They only need to make their little corner of it beautiful.”
+## Visual design
 
-## Visual design system
+The target is a premium, hand-crafted 2D anime look—not a slideshow and not unrelated generated shots.
 
-The target is a premium, hand-crafted 2D anime look—not a flat slideshow and not a collection of unrelated generated clips.
+1. **One reusable Sabnam model:** layered face, eyes, eyelids, brows, mouth, glasses, hair, torso, arms, hands, costume and jewellery. Face geometry, eye spacing, hair silhouette, skin tone and proportions are locked.
+2. **Costume states:** duty, home/rest and balcony are explicit timeline states. Watch/apron are duty-only; balcony jewellery begins only during getting-ready. Bangles are permanent.
+3. **Expression library:** attentive, caring smile, tired-but-peaceful, sleepy, awakening, focused sketching, quiet wonder and warm New Year smile.
+4. **Environment library:** hospital, staff room, winter street/sunset, home, washbasin, kitchen/dining, bedroom, dressing mirror and balcony.
+5. **Reusable props:** handbag, apron, watch, phone/email UI, meal/utensils, glasses, Bengali book, sofa, plants, lamp, sketchbook and pencil.
+6. **Motion:** natural blinking, breathing, eye movement, head turns, careful hand contact, page/pencil action, hair/pallu sway and subtle bangle glints.
+7. **Camera and light:** composed wides, medium action shots, close inserts, slow pans and gentle push-ins. Warm practical light contrasts with cool dusk/moonlight. The half moon stays consistent.
+8. **Compositing:** layered backgrounds, restrained parallax, soft shadows, subtle bloom and controlled distant fireworks.
 
-1. **Character model:** create one reusable Sabnam model sheet and a layered character rig. Keep head/face, eyes, eyelids, brows, mouth, glasses, front/back hair, torso, upper/lower arms, hands, saree, blouse, apron and jewellery as independently controllable layers. The face proportions and hair silhouette are locked.
-2. **Wardrobe variants:** duty, home/rest and balcony are separate controlled costume states. The watch and apron exist only during duty; balcony jewellery appears only in the getting-ready sequence. Bangles are permanent.
-3. **Expression library:** neutral, attentive, caring smile, tired-but-peaceful, sleepy, awakening, focused sketching, quiet wonder and warm New Year smile. Use restrained transitions, eye darts and natural blinking.
-4. **Environment library:** hospital corridor/ward, staff room, winter street and sunset, home interior, washbasin, kitchen/dining area, bedroom, mirror/dressing area and balcony/night sky. Build backgrounds from layered illustrated planes for subtle parallax.
-5. **Props:** handbag, apron, ladies' watch, phone/email screen, meal and utensils, glasses, Bengali book, sofa, plants, lamp, sketchbook, pencil and half-moon drawing. Reuse the same prop design wherever it reappears.
-6. **Motion:** pose-to-pose animation with easing, subtle breathing, blinking, eye movement, hair sway, saree-pallu movement, bangle glints, hand contact and carefully timed gestures. Avoid random motion and exaggerated acting.
-7. **Camera and light:** slow pans, gentle push-ins, composed wide shots and intimate close-ups. Warm hospital/home practical light contrasts with cool winter dusk and moonlight; the balcony lamp provides a warm foreground pool.
-8. **Compositing:** depth layers, restrained bloom, soft shadows, subtle grain and controlled fireworks particles. Keep the half moon geometrically consistent across the sky and sketch shots.
+## Browser project
 
-## Browser implementation
+- `index.html`: one-film studio UI, preview canvas and timeline controls.
+- `style.css`: responsive studio presentation.
+- `film.js`: canonical internal shot timeline, deterministic frame clock, drawing/compositing, continuous playback and one-master recording.
+- Future plain-JavaScript modules may separate `character.js`, `expressions.js`, `wardrobe.js`, `backgrounds.js`, `props.js`, `camera.js`, `audio.js` and `export.js`. No framework or build step is required.
+- Canvas 2D is the main compositor; SVG/DOM layers may be used for crisp reusable art. CSS styles the studio and optional DOM effects.
+- Web Audio API is the browser sound layer; audio begins only after a user gesture.
 
-- `index.html`: the studio interface, preview stage, shot browser, playback controls and export controls.
-- `style.css`: responsive production UI and stage presentation.
-- `film.js`: canonical 50-shot timeline, scene state, drawing/compositing, playback and browser recording.
-- Future vanilla-JS modules should be split by responsibility: `timeline.js`, `character.js`, `expressions.js`, `wardrobe.js`, `backgrounds.js`, `props.js`, `camera.js`, `audio.js` and `export.js`. No framework or build step is required.
-- Use a deterministic frame clock: frame number, not wall-clock time, drives animation. Every shot is 360 frames; the complete film is 18,000 frames.
-- Use Canvas 2D for compositing and drawing, with SVG/HTML layers where crisp reusable artwork is more appropriate. CSS handles the studio interface and optional DOM-based effects.
-- Use the Web Audio API for original, subtle piano-like tones, warm pads and environmental/foley cues. Audio must be generated or recorded as original/licensed material; no borrowed melodies.
-- Browser recording uses `canvas.captureStream(60)` and `MediaRecorder`. WebM is the dependable browser output. MP4 is offered only if the current browser explicitly supports an MP4 MediaRecorder MIME type; never silently label WebM as MP4.
+## Deterministic single timeline
 
-## Export workflow
+- 50 internal beats × 360 frames = 18,000 frames.
+- The master timeline starts at frame 0 and ends at frame 17,999.
+- Midnight transition: film time 04:36, frame 15,960.
+- Selecting a shot seeks the playhead within the same master film.
+- Playback and export never create a per-shot video file.
 
-1. Open `Animation/HybridWeb/index.html` in a modern desktop browser (a local static server is recommended).
-2. Preview all 50 shots and approve the continuity and timing.
-3. Export each six-second shot as `clip1.webm` … `clip50.webm`. Keep the browser tab active during real-time recording.
-4. Review clips, then use the browser's native download interface to save them.
-5. The final assembly/export feature must remain in JavaScript and browser APIs. Do not introduce a Python, Colab, FFmpeg or external encoder dependency. Where the browser cannot produce a requested container/codec, state that limitation instead of pretending it can.
+## One-file export
+
+Use `canvas.captureStream(60)` and browser-native `MediaRecorder` to record the complete five-minute timeline as one continuous video. WebM is the dependable browser output. MP4 is selected only if the active browser explicitly supports the requested MP4 MIME type. Never relabel WebM as MP4.
+
+Recording is real-time: keep the tab active and the computer awake for the full five minutes. Browser load can affect capture cadence, so inspect the resulting file's duration, dimensions, frame rate and playback before calling it final. The current export is a video-only browser recording until the Web Audio mix is connected to the recorded MediaStream.
 
 ## Quality status
 
-The current canvas is an early procedural animatic: its geometric character and backgrounds are placeholders, not finished anime artwork. The 50-shot story timeline exists, but the final layered character model, painted environments, expressive animation and complete sound design still need to be built. Do not call the film finished until those assets are implemented and every exported clip has been reviewed.
+The current canvas is still an early procedural animatic, not finished feature-quality anime artwork. Its geometric character and simplified backgrounds are placeholders. The detailed approved character model, painted environments, shot-specific acting, full audio mix and verified final master still need to be implemented. Never call the film finished until those stages are complete.
 
-## Production rule
-
-**Continuity before quantity.** Every shot must reuse the same Sabnam model, scene assets, palette and costume state. A beautiful isolated shot that changes her face, glasses, hair, bangles or outfit is a failed shot.
+**Production rule: one story, one Sabnam model, one continuous five-minute timeline, one final video.**
