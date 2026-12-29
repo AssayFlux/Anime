@@ -18,7 +18,7 @@ const S=[
 ["A peaceful walk through familiar lanes",6,"sunset"],
 ["Home: a familiar light in the window",6,"home"],
 ["She sets down her handbag",6,"home"],
-["Changing into comfortable home clothes",6,"home"],
+["She settles at home without changing her white-and-red saree",6,"home"],
 ["A quiet moment at the washbasin",6,"bathroom"],
 ["Glasses safely set aside for washing",6,"bathroom"],
 ["She puts her glasses back on",6,"bathroom"],
@@ -33,9 +33,9 @@ const S=[
 ["A gentle awakening",6,"bedroom"],
 ["She sits up and immediately wears her glasses",6,"bedroom"],
 ["She smooths her long black hair",6,"mirror"],
-["The maroon silk saree, ready for the evening",6,"mirror"],
-["Jhumkas and the little heart locket",6,"mirror"],
-["A small red bindi; one last mirror glance",6,"mirror"],
+["She checks the same white-and-red saree in the mirror",6,"mirror"],
+["She adds New Year accessories without changing clothes",6,"mirror"],
+["A small red bindi; the same saree and blouse remain",6,"mirror"],
 ["The balcony door opens to the winter night",6,"balcony"],
 ["Her little world: plants, lamp, sofa and books",6,"balcony"],
 ["A clear sky and a half-illuminated moon",6,"sky"],
@@ -60,7 +60,11 @@ function moon(){const cx=1490,cy=220,r=83;X.fillStyle="#172642";X.beginPath();X.
 function plant(x,y,k=1){X.save();X.translate(x,y);X.scale(k,k);X.strokeStyle="#58765f";X.lineWidth=9;X.beginPath();X.moveTo(0,0);X.lineTo(0,-180);X.stroke();for(let i=0;i<8;i++){X.fillStyle=i%2?"#527c62":"#789477";X.beginPath();X.ellipse(i%2?35:-35,-25-i*19,22,50,i%2?-.7:.7,0,7);X.fill()}X.fillStyle="#9d715d";X.fillRect(-43,0,86,70);X.restore()}
 const REF_IMAGES={
  hospital:"../../Production/CharacterDesign/References/Hospital-Corridor.jpg",
+ staff:"../../Production/CharacterDesign/References/Hospital Staff Room.png",
+ hospitalExterior:"../../Production/CharacterDesign/References/hospital outside.png",
  sunset:"../../Production/CharacterDesign/References/Sunset-Homecoming.jpg",
+ homeLane:"../../Production/CharacterDesign/References/Home-Approaching-Lane.png",
+ bathroom:"../../Production/CharacterDesign/References/home bathroom.png",
  dining:"../../Production/CharacterDesign/References/Dining-Kitchen.png",
  bedroom:"../../Production/CharacterDesign/References/Sabnam-Bedroom.png",
  balcony:"../../Production/CharacterDesign/References/Balcony-Night.jpg"
@@ -79,8 +83,9 @@ function paintReference(key){
  X.fillRect(0,0,W,H);return true;
 }
 function bg(k){let g=X.createLinearGradient(0,0,0,H),p=P[k]||P.balcony;g.addColorStop(0,p[0]);g.addColorStop(.58,p[1]);g.addColorStop(1,p[2]);X.fillStyle=g;X.fillRect(0,0,W,H);
-const refKey=({hospital:"hospital",sunset:"sunset",dining:"dining",bedroom:"bedroom",balcony:"balcony",drawing:"balcony",sky:"balcony",phone:"balcony",midnight:"balcony",email:"balcony"}[k]);
-if(refKey)paintReference(refKey);
+const refKey=({hospital:"hospital",staff:"staff",sunset:"sunset",street:"homeLane",home:"dining",bathroom:"bathroom",kitchen:"dining",dining:"dining",bedroom:"bedroom",balcony:"balcony",drawing:"balcony",sky:"balcony",phone:"balcony",midnight:"balcony",email:"balcony"}[k]);
+if(k==="street"&&idx===9)paintReference("hospitalExterior");else if(refKey)paintReference(refKey);
+if(k==="sunset"&&idx>=15)paintReference("homeLane");
 if(["sky","balcony","drawing","phone","midnight","email","portrait","title","bedroom"].includes(k)){stars();if(["sky","balcony","drawing","midnight","portrait"].includes(k))moon()}
 if(["hospital","staff"].includes(k)){for(let i=0;i<7;i++){let x=i*300;rect(x+25,120,220,550,8,"#eaf1ee");rect(x+45,145,180,500,5,"#c6d9dc");X.fillStyle="#a9c5ca";X.fillRect(x+135,0,12,H)}X.fillStyle="#f8f4e8";X.fillRect(0,770,W,310);txt("HOSPITAL",70,90,28,"#66808a","left","Arial")}
 if(["street","sunset"].includes(k)){for(let i=0;i<8;i++){let x=i*270-30,h=230+(i%3)*90;X.fillStyle="#465365";X.fillRect(x,690-h,210,h);for(let j=0;j<6;j++){X.fillStyle="#eacb9c";X.fillRect(x+25+j%3*58,720-h+Math.floor(j/3)*65,25,34)}}X.fillStyle="#343d4a";X.fillRect(0,810,W,270)}
