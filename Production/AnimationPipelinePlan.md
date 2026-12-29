@@ -43,7 +43,7 @@ Do not redraw or regenerate a new identity for every shot. All animation beats r
 - Washing: glasses placed aside only for washing and restored immediately afterwards.
 - Sleep: glasses safely beside bed; bangles remain.
 - Awakening: she sits up and immediately puts glasses back on.
-- Balcony preparation: light-maroon silk saree with intricate design and distinct blouse; jhumkas, heart-locket chain and small red bindi are introduced here.
+- All scenes: the same white Bengali saree with red patterned border and matching red blouse from the model sheet; no costume changes. New Year's jewellery/bindi are accessories only.
 - Balcony through ending: this look remains unchanged.
 
 ### Environments and props
