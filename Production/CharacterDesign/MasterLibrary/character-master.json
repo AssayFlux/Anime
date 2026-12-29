@@ -4,8 +4,8 @@
   "display_name": "Sabnam",
   "source_of_truth": "Production/CharacterDesign/References/Sabnam-Model-Sheet.png",
   "source_sha": "a869d78229d180529acb9bfa386e8390e8fd832f",
-  "asset_method": "svg_viewports_over_original_png",
-  "status": "reference_library_created_new_artwork_not_yet_created",
+  "asset_method": "canvas_source_image_panels",
+  "status": "source_art_integrated_in_film_renderer",
   "identity": {
     "age": 24,
     "origin": "Bengali, West Bengal, India",
@@ -30,102 +30,25 @@
   },
   "assets": [
     {
-      "id": "CHR-SABNAM-REF-01",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/01-front-full-body.svg",
-      "kind": "body reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-02",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/02-side-full-body.svg",
-      "kind": "body reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-03",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/03-rear-full-body.svg",
-      "kind": "body reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-04",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/04-neutral-face.svg",
-      "kind": "face/expression reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-05",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/05-smiling-face.svg",
-      "kind": "face/expression reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-06",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/06-thoughtful-face.svg",
-      "kind": "face/expression reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-07",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/07-surprised-face.svg",
-      "kind": "face/expression reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-08",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/08-eyes-closed.svg",
-      "kind": "face/expression reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-09",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/09-headphones.svg",
-      "kind": "face/expression reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-10",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/10-looking-up.svg",
-      "kind": "face/expression reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-11",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/11-writing-glasses.svg",
-      "kind": "face/expression reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
-    },
-    {
-      "id": "CHR-SABNAM-REF-12",
-      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/12-looking-upward.svg",
-      "kind": "face/expression reference crop",
-      "source": "Sabnam-Model-Sheet.png",
-      "status": "source_extraction"
+      "id": "CHR-SABNAM-SOURCE-001",
+      "path": "Production/CharacterDesign/References/Sabnam-Model-Sheet.png",
+      "kind": "original raster character model sheet",
+      "source": "user-supplied canonical PNG",
+      "status": "used_directly_by_canvas_renderer"
     }
   ],
   "removed_placeholders": [
     "01-model-turnaround.svg",
     "02-expression-atlas.svg",
-    "03-hands-accessories.svg"
+    "03-hands-accessories.svg",
+    "reference-crops/*.svg (removed; not raster artwork)"
   ],
   "approval": {
     "user_approved": false
   },
   "next_required_artwork": [
-    "glasses-on neutral front head master",
-    "accurate multi-angle character turnaround",
-    "duty/home/balcony costume sheets",
-    "separated transparent rig layers"
+    "separated transparent rig layers for head, torso, arms and saree pallu",
+    "additional approved costume-specific character poses",
+    "glasses-on and glasses-off face expression crops"
   ]
 }
