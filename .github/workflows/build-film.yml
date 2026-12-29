@@ -1,4 +1,4 @@
-name: Build Sabnam Film
+name: Build Sabnam Animatic Preview
 
 on:
   workflow_dispatch:
@@ -6,7 +6,6 @@ on:
     branches: [main]
     paths:
       - "Animation/HybridWeb/**"
-      - "Production/**"
       - "Audio/**"
       - ".github/workflows/build-film.yml"
 
@@ -19,7 +18,7 @@ concurrency:
 
 jobs:
   render:
-    name: Render one continuous five-minute master
+    name: Render five-minute timing animatic preview
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -85,9 +84,9 @@ jobs:
       - name: Upload the single master video
         uses: actions/upload-artifact@v4
         with:
-          name: sabnam-film
+          name: sabnam-animatic-preview
           path: dist/*
           if-no-files-found: error
           retention-days: 30
       - name: Build summary
-        run: echo "The single continuous five-minute master video is available in the sabnam-film workflow artifact."
+        run: echo "The five-minute timing animatic preview is available in the sabnam-animatic-preview workflow artifact. It is not the final traditionally animated film."

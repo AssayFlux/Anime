@@ -1,58 +1,102 @@
-# High-Detail Anime Production — Sabnam
+# Traditional 2D Anime Production — Sabnam
 
-## Goal
+## Production decision
+The final film will be made as a traditional 2D anime production: storyboard, model sheets, painted backgrounds, key poses, breakdowns, in-betweens, clean-up, colour, compositing, sound and final mastering. It will not be presented as finished merely because a browser canvas can export a five-minute file.
 
-Create one continuous five-minute illustrated 2D anime film in the browser. The 50 six-second entries are internal shot beats within one master timeline, not separate clips. The current procedural canvas is an animatic placeholder, not final anime artwork.
+The current HybridWeb project is retained as a timing animatic and continuity preview only. Its cropped model-sheet artwork and procedural backgrounds are not final animation assets.
 
-## Delivery lock
+## Locked delivery
+- Film: The Queen of Her Own Quiet Little World
+- Runtime: exactly 300 seconds.
+- Delivery: one continuous film, not 50 separate clips.
+- Output: 1920 × 1080, 16:9, 60 fps, 18,000 output frames.
+- Editorial structure: 50 internal six-second beats on one timeline.
+- Character: Sabnam.
+- Permanent costume: the exact white Bengali sari with red border and matching red blouse from the approved reference sheet in every scene. No costume changes.
+- Permanent bangles on both wrists.
+- Duty-only props: white nursing apron and small ladies' watch. These are removed/stowed after duty; they are not costume changes.
+- Glasses are removed only for washing and sleep, then restored immediately.
+- New Year jewellery and bindi are accessories only; they never replace or alter the sari/blouse.
+- Setting: West Bengal winter, approximately 16°C in the evening/night. No snow, frost, heavy fog or visible breath clouds.
+- Balcony sky and drawing: half-illuminated moon, never a full moon.
 
-- One master film, exactly 300 seconds.
-- Target 60 fps, 18,000 frames (0–17,999).
-- 1920 × 1080, 16:9.
-- HTML, CSS, vanilla JavaScript, Canvas 2D/SVG, Web Audio API and browser-native recording only.
-- Premium Japanese 2D feature-film language: delicate controlled linework, painted environments, restrained facial acting, carefully observed hands, layered hair, detailed saree folds and motivated cinematic lighting.
+## Free production tools
+| Task | Primary tool | Free alternative / supporting tool |
+|---|---|---|
+| Traditional 2D animation, X-sheet, levels, key poses and in-betweens | Tahoma2D | OpenToonz |
+| Character drawing, clean-up and painted backgrounds | Krita | GIMP |
+| Vector props, signs and crisp graphic elements | Inkscape | Krita |
+| Optional local AI concept generation | ComfyUI with locally installed compatible open-weight models | Manual painting in Krita |
+| 2D multiplane camera or optional 2.5D elements | Blender | Tahoma2D camera and compositing |
+| Sound editing and mixing | Audacity | Tahoma2D audio track for sync checks |
+| Final encoding and technical verification | FFmpeg / ffprobe | Tahoma2D image-sequence export |
 
-## Required art assets
+All tools above are free to install and use. Local AI generation is optional and depends on the computer's hardware and model licence. It must not be a dependency for completing the film. Do not upload private character references to an external service without permission. Generated AI concepts must be manually checked and painted over; they are not automatically approved final assets.
 
-1. One reusable Sabnam master model: front, three-quarter, profile and rear views; stable face/body proportions, glasses, hair and bangles.
-2. Expression atlas: attentive, caring smile, tired-but-peaceful, sleepy, awakening, thoughtful, focused sketching, quiet wonder and warm New Year smile.
-3. Costume/pose library: duty saree + apron, home outfit, balcony light-maroon silk saree with distinctly different blouse.
-4. Painted environments: hospital corridor/ward and staff room, West Bengal winter sunset street, home/kitchen/dining, bedroom and balcony.
-5. Reusable props: handbag/watch/apron, phone and exact email UI, glass of water, meal, sofa, plants, lamp, sketchbook, pencils and Bengali book.
-6. Reusable hand poses for apron, handbag, phone, glass, food, glasses, book and pencil.
+## Production stages and approval gates
 
-## Single-model animation approach
+### 1. Reference and design lock
+- Keep the supplied Sabnam model sheet as the identity source.
+- Produce a clean turnaround: front, three-quarter, profile and rear.
+- Produce expression, mouth, eye/blink, hand and full-body pose sheets.
+- Match face shape, eye spacing, glasses, skin tone, hair silhouette, body proportions, bangles and the permanent sari.
+- Do not invent a new face or costume for a new camera angle.
+- Approval gate: compare every model sheet to the supplied reference before animation begins.
 
-Use one layered character rig across all 50 internal shot beats. Animate with key poses and controlled in-betweens. Use hand-drawn replacement poses for facial close-ups, hand interactions and saree contact where needed. Keep output cadence at 60 fps; do not confuse output frame rate with the number of unique drawings.
+### 2. Environment and prop artwork
+Paint reusable, layered 1920 × 1080 backgrounds for the hospital corridor/ward, staff room, West Bengal street at dusk, home approach, home interior, washbasin, kitchen/dining area, bedroom, mirror area and balcony.
+- Separate foreground, midground and background for camera moves.
+- Match the user's supplied environment references.
+- Create reusable props: handbag, apron, watch, phone, meal and utensils, glasses, book, sofa, plants, lamp, sketchbook and pencil.
+- Approval gate: review all locations at full resolution before scene animation.
 
-Required actions include apron removal/folding, watch placed into handbag, sunset photography, home change, glasses off/on at washbasin, meal handling, glasses placed beside bed, sleeping, waking and immediate glasses restoration, hair arrangement, balcony dressing, jewellery placement, sketching, phone countdown and email reading.
+### 3. Storyboard and animatic
+- Preserve the complete story and its 50 internal beats.
+- Draw shot thumbnails and specify shot size, screen direction, character action, prop contact, camera move and transition.
+- Use the existing browser preview only to check timing and continuity.
+- Approval gate: every beat must read clearly without relying on explanatory text.
 
-Secondary motion is motivated only: hair, saree pallu, bangles, plant leaves and subtle lamp/fabric response to the mild winter breeze.
+### 4. Key animation
+- Animate pose-to-pose: keys first, then breakdowns, then in-betweens.
+- Use frame-by-frame replacement drawings for important expressions, hands, fabric contact and close-ups.
+- Use restrained cut-out/rigged movement for reusable body parts only when it preserves anatomy and the hand-drawn look.
+- Keep both bangles visible and attached to the wrists; props must be visibly grasped, placed and released.
+- Secondary motion: hair, sari pallu, plants and lamp response to a gentle breeze.
+- Quiet moments may hold drawings; movement and camera timing must still feel intentional.
 
-## Continuity and lighting
+### 5. Clean-up, ink and paint
+- Clean all final linework in Krita or Tahoma2D.
+- Use a fixed colour palette sampled from the approved character art.
+- Preserve the same sari white, red border pattern and red blouse in all shots.
+- Check hands, fingers, glasses, bangles, hair intersections and sari folds frame by frame on close-ups.
+- No melting faces, changing eye spacing, floating jewellery, sliding props or flickering patterns.
 
-- Both bangles remain on both wrists in every frame.
-- Duty: white saree/red border, matching red blouse, white apron, small ladies' watch; no bindi, earrings or necklace.
-- Staff room: fold apron; remove watch and place in handbag.
-- Home/rest: comfortable clothes; no balcony jewellery.
-- Glasses removed only for face-washing and sleep; restored immediately afterwards.
-- Balcony preparation only: light-maroon silk saree with intricate design, distinct blouse, jhumkas, thin heart-locket chain and small red bindi.
-- West Bengal winter around 16°C, clear air and gentle breeze; no snow, frost, heavy fog or visible breath clouds.
-- Half-illuminated moon in every relevant balcony/sky/drawing/fireworks view; never a full moon.
-- Balcony lighting balances cool moonlight and a warm lamp. Protect the eyes behind transparent glasses from large glare.
+### 6. Backgrounds, camera and compositing
+- Paint background plates with foreground/midground/background layers.
+- Use subtle parallax only when it improves depth; do not turn static art into a substitute for acting.
+- Use motivated pans, slow push-ins, close inserts and clean cuts/dissolves.
+- Hospital lighting is soft and practical; the winter street moves from warm dusk to cool evening; the balcony balances cool moonlight with a warm lamp.
+- Keep the half moon consistent in every relevant shot.
 
-## Single master timeline
+### 7. Sound
+Create an original score and sound design. Use Audacity for editing/mixing. Include restrained hospital ambience, footsteps, fabric and bangle sounds, utensils, water, pencil on paper, night breeze, distant city ambience, a soft email chime and distant fireworks. Use only original or properly licensed audio.
 
-The authoritative timing map is in `Production/Story/CompleteStoryTreatment.md`: 50 internal beats × 6 seconds = 300 seconds = 18,000 frames. Midnight is at 04:36 (frame 15,960). All scene transitions, dissolves and cuts happen within this one timeline. The final renderer exports one continuous video file.
+### 8. Mastering and quality control
+- Assemble all scene image sequences in story order as one continuous 300-second master.
+- Export 1920 × 1080 at 60 fps with synchronized audio.
+- Verify duration, dimensions, frame rate, audio stream and successful playback with ffprobe and a full watch-through.
+- The 60 fps delivery rate does not require 60 unique drawings for every second: held drawings are acceptable in quiet anime timing, while important motion and camera moves receive enough drawings to look smooth.
+- Never label an animatic, still-image pan or placeholder export as the finished film.
 
-## Quality gates
-
-- Review model artwork against the user reference and character rules.
-- Approve face, glasses, hair, full-body proportions and costume states before animating all shots.
-- Review representative close-up, full-body, fabric interaction, prop contact and balcony lighting.
-- Watch the full five-minute playback for continuity and emotional pacing.
-- Verify one exported master file's duration, resolution, frame rate, audio and successful playback before calling it final.
+## Repository layout
+- Production/CharacterDesign/References/ — immutable user-supplied references.
+- Production/Traditional2D/Character/ — approved model, expression, mouth, hand and pose sheets.
+- Production/Traditional2D/Backgrounds/ — layered painted environment plates.
+- Production/Traditional2D/Props/ — reusable prop artwork.
+- Production/Traditional2D/Scenes/ — Tahoma2D/OpenToonz scene sources and shot notes.
+- Production/Traditional2D/Audio/ — original score, ambience and mix sources.
+- Production/Traditional2D/Exports/ — temporary image sequences and review renders; final master is a single file.
+- Animation/HybridWeb/ — timing animatic only.
 
 ## Honest status
-
-A functioning timeline or geometric placeholder does not equal a finished anime film. The layered Sabnam model, detailed backgrounds, shot-specific acting, complete sound mix and verified one-file export must all be completed and reviewed.
+The repository currently contains references and a browser animatic. It does not yet contain the complete approved layered character pack, painted environment pack, traditional animation scene files or final sound mix. Those are the production work still required. The film is not finished until the final master passes the quality checks above.

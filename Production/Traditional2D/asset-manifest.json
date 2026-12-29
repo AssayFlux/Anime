@@ -1,0 +1,177 @@
+{
+  "film": {
+    "title": "The Queen of Her Own Quiet Little World",
+    "character": "Sabnam",
+    "runtimeSeconds": 300,
+    "fps": 60,
+    "width": 1920,
+    "height": 1080,
+    "totalFrames": 18000,
+    "internalBeats": 50,
+    "delivery": "one continuous master"
+  },
+  "continuity": {
+    "costumeId": "CST-SABNAM-WHITE-RED-001",
+    "costume": "White Bengali sari with red border and matching red blouse from approved model sheet",
+    "sameCostumeEveryScene": true,
+    "costumeChangesAllowed": false,
+    "banglesBothWristsAlways": true,
+    "dutyOnlyProps": [
+      "white nursing apron",
+      "small ladies watch"
+    ],
+    "glassesRemovedOnlyFor": [
+      "face washing",
+      "sleep"
+    ],
+    "newYearAccessoriesOnly": [
+      "jhumkas",
+      "heart-locket chain",
+      "small red bindi"
+    ]
+  },
+  "tools": {
+    "animation": "Tahoma2D",
+    "animationAlternative": "OpenToonz",
+    "drawing": "Krita",
+    "raster": "GIMP",
+    "vector": "Inkscape",
+    "optionalLocalConceptAI": "ComfyUI",
+    "audio": "Audacity",
+    "mastering": "FFmpeg and ffprobe"
+  },
+  "assets": {
+    "character": [
+      {
+        "id": "SABNAM-MODEL",
+        "deliverable": "approved layered turnaround",
+        "status": "pending-production"
+      },
+      {
+        "id": "SABNAM-EXPRESSIONS",
+        "deliverable": "expression and mouth atlas",
+        "status": "pending-production"
+      },
+      {
+        "id": "SABNAM-HANDS",
+        "deliverable": "hand and prop-contact pose atlas",
+        "status": "pending-production"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "hospital",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      },
+      {
+        "id": "staff-room",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      },
+      {
+        "id": "west-bengal-dusk-street",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      },
+      {
+        "id": "home-approach",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      },
+      {
+        "id": "home-interior",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      },
+      {
+        "id": "bathroom",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      },
+      {
+        "id": "kitchen-dining",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      },
+      {
+        "id": "bedroom",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      },
+      {
+        "id": "mirror",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      },
+      {
+        "id": "balcony",
+        "deliverable": "painted layered 1920x1080 background",
+        "status": "reference-registered-art-pending"
+      }
+    ],
+    "props": [
+      {
+        "id": "handbag",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "nursing-apron",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "small-watch",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "phone",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "glasses",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "meal-utensils",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "bengali-book",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "sofa",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "plants",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "lamp",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "sketchbook",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      },
+      {
+        "id": "pencil",
+        "deliverable": "reusable transparent prop artwork",
+        "status": "pending-production"
+      }
+    ]
+  },
+  "status": "production-blueprint-created-artwork-and-animation-not-yet-complete"
+}
