@@ -1,82 +1,131 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "2.0.0",
   "character_id": "CHR-SABNAM-001",
   "display_name": "Sabnam",
-  "stage": 1,
-  "status": "source_reference_confirmed_replacement_art_required",
-  "primary_visual_reference": "Production/CharacterDesign/References/Sabnam-Model-Sheet.png",
-  "primary_visual_reference_blob_sha": "a869d78229d180529acb9bfa386e8390e8fd832f",
+  "source_of_truth": "Production/CharacterDesign/References/Sabnam-Model-Sheet.png",
+  "source_sha": "a869d78229d180529acb9bfa386e8390e8fd832f",
+  "asset_method": "svg_viewports_over_original_png",
+  "status": "reference_library_created_new_artwork_not_yet_created",
   "identity": {
     "age": 24,
     "origin": "Bengali, West Bengal, India",
     "height_cm_approx": 160,
-    "build": "slim, graceful, realistic adult proportions",
+    "build": "slim",
     "complexion": "warm brown",
-    "face": "soft oval face, rounded cheeks, delicate nose and chin",
-    "eyes": "large expressive dark-brown eyes",
-    "hair": "long, thick black hair with loose waves; softly swept and partly gathered crown; small floral ornament in rear-view reference",
-    "source_sheet_accessories": "red bindi and delicate dangling earrings in illustrated duty look",
-    "continuity": "preserve face, eye shape, hairline, complexion and proportions from the supplied PNG",
-    "glasses": "wear in applicable story scenes except face-washing and sleep; this is a film continuity instruction although the source sheet shows glasses in one panel",
-    "permanent": "one bangle on each wrist throughout the entire film"
+    "eyes": "large dark brown",
+    "face": "soft oval",
+    "hair": "long, thick, black, loose waves, softly gathered crown; small floral ornament visible in rear view",
+    "source_costume": "white/ivory Bengali saree with red patterned border and red blouse",
+    "source_accessories": [
+      "red bindi",
+      "delicate dangling earrings"
+    ]
   },
-  "costume_states": {
-    "duty": "White/ivory Bengali saree with red floral patterned border, red blouse, white apron and small ladies' watch; apply the film bible's jewellery restrictions.",
-    "staff_room_departure": "Apron folded away; watch stored in handbag; duty saree remains.",
-    "home_sleep_waking": "Modest home clothes; both bangles; glasses except face-washing and sleep.",
-    "balcony": "Light-maroon silk saree with intricate woven design and distinct matching blouse; jhumka earrings, thin heart-shaped locket chain, red bindi, glasses and both bangles."
+  "continuity": {
+    "glasses": "wear in applicable scenes except face-washing and sleep",
+    "bangles": "one on each wrist throughout",
+    "duty": "white saree with red patterned border, red blouse, white apron, small ladies' watch",
+    "post_duty": "apron folded away; watch stored in handbag",
+    "balcony": "light-maroon silk saree with detailed weave, distinct blouse, jhumkas, heart-shaped locket chain and red bindi"
   },
   "assets": [
     {
-      "id": "CHR-SABNAM-001-MODEL-TURNAROUND",
-      "path": "Production/CharacterDesign/MasterLibrary/01-model-turnaround.svg",
-      "kind": "rough vector placeholder",
-      "status": "deprecated_do_not_use"
+      "id": "CHR-SABNAM-REF-01",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/01-front-full-body.svg",
+      "kind": "body reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
     },
     {
-      "id": "CHR-SABNAM-001-EXPRESSIONS",
-      "path": "Production/CharacterDesign/MasterLibrary/02-expression-atlas.svg",
-      "kind": "rough vector placeholder",
-      "status": "deprecated_do_not_use"
+      "id": "CHR-SABNAM-REF-02",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/02-side-full-body.svg",
+      "kind": "body reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
     },
     {
-      "id": "CHR-SABNAM-001-HANDS",
-      "path": "Production/CharacterDesign/MasterLibrary/03-hands-accessories.svg",
-      "kind": "rough vector placeholder",
-      "status": "deprecated_do_not_use"
+      "id": "CHR-SABNAM-REF-03",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/03-rear-full-body.svg",
+      "kind": "body reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
     },
     {
-      "id": "CHR-SABNAM-001-HEAD-MASTER",
-      "path": "Production/CharacterDesign/MasterLibrary/08-head-master.png",
-      "kind": "source-matched high-detail head master",
-      "status": "required_not_created"
+      "id": "CHR-SABNAM-REF-04",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/04-neutral-face.svg",
+      "kind": "face/expression reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
     },
     {
-      "id": "CHR-SABNAM-001-TURNAROUND",
-      "path": "Production/CharacterDesign/MasterLibrary/09-character-turnaround.png",
-      "kind": "source-matched character turnaround",
-      "status": "required_not_created"
+      "id": "CHR-SABNAM-REF-05",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/05-smiling-face.svg",
+      "kind": "face/expression reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
     },
     {
-      "id": "CHR-SABNAM-001-COSTUME-SHEETS",
-      "path": "Production/CharacterDesign/MasterLibrary/10-costume-sheets.png",
-      "kind": "duty home and balcony costume sheets",
-      "status": "required_not_created"
+      "id": "CHR-SABNAM-REF-06",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/06-thoughtful-face.svg",
+      "kind": "face/expression reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
+    },
+    {
+      "id": "CHR-SABNAM-REF-07",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/07-surprised-face.svg",
+      "kind": "face/expression reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
+    },
+    {
+      "id": "CHR-SABNAM-REF-08",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/08-eyes-closed.svg",
+      "kind": "face/expression reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
+    },
+    {
+      "id": "CHR-SABNAM-REF-09",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/09-headphones.svg",
+      "kind": "face/expression reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
+    },
+    {
+      "id": "CHR-SABNAM-REF-10",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/10-looking-up.svg",
+      "kind": "face/expression reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
+    },
+    {
+      "id": "CHR-SABNAM-REF-11",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/11-writing-glasses.svg",
+      "kind": "face/expression reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
+    },
+    {
+      "id": "CHR-SABNAM-REF-12",
+      "path": "Production/CharacterDesign/MasterLibrary/reference-crops/12-looking-upward.svg",
+      "kind": "face/expression reference crop",
+      "source": "Sabnam-Model-Sheet.png",
+      "status": "source_extraction"
     }
   ],
+  "removed_placeholders": [
+    "01-model-turnaround.svg",
+    "02-expression-atlas.svg",
+    "03-hands-accessories.svg"
+  ],
   "approval": {
-    "model_sheet_reference_verified": true,
-    "face": false,
-    "proportions": false,
-    "palette": false,
-    "costumes": false,
-    "rig": false,
     "user_approved": false
   },
-  "notes": [
-    "The supplied PNG is the visual source of truth.",
-    "The existing SVG studies are rough placeholders and must not be used for final animation.",
-    "Do not claim replacement artwork exists until actual source-matched image assets have been created and checked.",
-    "Bangles remain on both wrists throughout the film."
+  "next_required_artwork": [
+    "glasses-on neutral front head master",
+    "accurate multi-angle character turnaround",
+    "duty/home/balcony costume sheets",
+    "separated transparent rig layers"
   ]
 }
