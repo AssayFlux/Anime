@@ -1,51 +1,51 @@
 # Sabnam Character Master Library — Stage 1
 
-**Art direction:** cinematic Japanese 2D anime  
-**Detail target:** high  
 **Character ID:** CHR-SABNAM-001  
-**Stage:** 1 — foundational model library  
-**Approval:** NOT APPROVED / visual prototype awaiting user review
+**Primary visual source:** `../References/Sabnam-Model-Sheet.png`  
+**Model status:** NOT APPROVED — proper source-matched production art still required.
 
-## What has been created
-- `01-model-turnaround.svg`: editable vector turnaround study with front, three-quarter, profile and rear views.
-- `02-expression-atlas.svg`: six expression studies using the same face/glasses identity.
-- `03-hands-accessories.svg`: hand and paired-bangle studies plus duty-watch reference.
-- `character-master.json`: canonical identity anchors, asset IDs, wardrobe states and review gates.
-- `README.md`: usage and revision rules.
+## Source-of-truth rule
 
-The SVG is a first-pass vector construction/prototype, not a finished hand-painted feature-film model sheet. It is intentionally stored as editable artwork so its identity features can be refined without regenerating unrelated scenes. Do not treat this prototype as final-approved art.
+`Production/CharacterDesign/References/Sabnam-Model-Sheet.png` is the primary visual authority for Sabnam's face, silhouette, hair, complexion, eyes, and original duty-saree design. It is the actual supplied model sheet and must be studied before producing any new character artwork. Do not replace it with generic vector approximations.
 
-## Canonical identity anchors
-- Bengali woman, age 24, from West Bengal; approximately 160 cm, naturally slim adult proportions.
-- Soft oval face, rounded cheeks, delicate jaw and nose.
-- Expressive deep dark-brown eyes.
-- Large rounded transparent-frame glasses; clear lenses. Glasses remain on except face-washing and sleep.
-- Long, thick, jet-black, slightly wavy hair reaching mid-back; front softly swept/partly gathered at crown.
-- One beautiful bangle on each wrist, never removed.
-- No generic redesign, exaggerated anatomy, excessive makeup or face drift.
+The sheet establishes these visible design features:
+- 24-year-old Bengali woman; approximately 5 ft 3 in / 160 cm; slim build.
+- Warm-brown complexion.
+- Soft oval face, rounded cheeks, delicate nose and chin; large expressive dark-brown eyes.
+- Long, thick, black hair with loose waves and a softly swept, partly gathered crown; small floral hair ornament appears in the rear-view reference.
+- Red bindi; delicate dangling earrings in the illustrated duty look.
+- White/ivory Bengali saree with a red floral/patterned border and red blouse.
+- Gentle, caring expression language; natural, graceful adult proportions.
 
-## Canonical costume states
-1. Duty: white Bengali saree, red patterned border, matching red blouse, white nursing apron, small ladies' watch, glasses and both bangles. No bindi, earrings or necklace.
-2. Staff room/departure: apron folded away; watch placed in handbag; duty saree remains; both bangles.
-3. Home/sleep/waking: modest home clothing; both bangles; glasses except face-washing/sleep.
-4. Balcony: light-maroon silk saree with intricate woven design and distinct matching blouse; jhumka earrings, thin heart locket chain, small red bindi, glasses and both bangles.
+## Continuity constraints from the film brief
 
-## Reference authority
-Read `Production/CharacterDesign/CharacterBible.md`, `CharacterIdentity.json`, `CharacterOutfitSpecifications.md`, and `CharacterConsistencyRules.md` before editing.
-Primary visual reference: `Production/CharacterDesign/References/Sabnam-Model-Sheet.png`.
-The written identity constraints override any inconsistent reference panel. In particular, glasses must be present in all applicable views.
+These user-specified story rules must also be applied when preparing scene-ready variants:
+- Keep the face, hairline, eye shape, complexion, and body proportions anchored to the supplied PNG.
+- Sabnam wears her glasses in applicable story scenes except face-washing and sleep; the glasses-on rule is a film continuity instruction even though the supplied sheet shows glasses in only one panel.
+- One bangle on each wrist remains throughout the film.
+- Duty: white Bengali saree with red patterned border, red blouse, white apron and small ladies' watch; no extra duty jewellery beyond what the story bible specifies.
+- The watch is removed/stored after duty.
+- Balcony/New Year's Eve: light-maroon silk saree with detailed weave, distinct matching blouse, jhumkas, thin heart-shaped locket chain and red bindi.
+- Do not carry balcony-only accessories into earlier scenes.
 
-## Production rules
-- Reuse `CHR-SABNAM-001`; never create a scene-specific alternate Sabnam.
-- Keep master art separate from costume overlays and scene lighting.
-- Build expression, hair, hand and costume sheets from the approved base model.
-- Record every approved revision in the manifest.
-- A generated/rendered file is not user-approved merely because it exists.
+## Files currently in this folder
 
-## Next work
-1. Compare the prototype to the supplied character sheet at full resolution.
-2. Correct facial proportions and silhouette against the source.
-3. Build clean front/side/back full-body sheets and 3/4 head views.
-4. Build expression atlas, hand atlas, glasses/hair details and costume overlays.
-5. Add separated transparent layers and rig anchors.
-6. Present a review sheet; only lock the model after user approval.
+The three SVGs below are rough construction experiments, **not approved character art and not faithful final assets**:
+- `01-model-turnaround.svg`
+- `02-expression-atlas.svg`
+- `03-hands-accessories.svg`
+
+They must be treated as deprecated placeholders. Do not use them as the character source for animation, compositing, or future generations. Do not extend their face design. Replace them with properly source-matched artwork.
+
+`character-master.json` records the canonical identity and review gates.
+
+## Required replacement work
+
+1. Create a high-detail head/face master directly matched to the PNG, including neutral, smile, laugh, thoughtful, surprised and sleepy expressions.
+2. Create accurate front, three-quarter, side and rear views with matching face and hair silhouette.
+3. Create full-body costume sheets for duty, home and balcony looks without changing the underlying model.
+4. Separate hair, face, glasses, saree, blouse, hands, bangles and accessories into reusable layers/overlays where practical.
+5. Review every sheet against the original PNG before approving it.
+6. Keep the model unapproved until the user explicitly approves the actual visual result.
+
+**Quality gate:** no more placeholder vectors presented as finished anime artwork. The supplied PNG must visibly guide the result.
