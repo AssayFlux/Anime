@@ -82,7 +82,7 @@ All modules remain plain JavaScript. Canvas 2D is the primary compositor; SVG/DO
 - The master playhead is a global frame number, never a separate clip-local export clock.
 - Clicking an internal beat seeks within the same master timeline.
 - Playback starts from the current playhead; Restart returns to frame 0.
-- Midnight occurs at 04:36 / frame 15,960. The phone changes to 12:00 AM, then the email notification follows immediately.
+- Midnight occurs at 04:36 / frame 16,560. The phone changes to 12:00 AM, then the email notification follows immediately.
 - Final title and quote resolve in the final six seconds.
 - The export action records the complete 18,000-frame timeline into one file. No clip1…clip50 files are produced.
 
