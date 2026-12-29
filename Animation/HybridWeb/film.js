@@ -66,7 +66,10 @@ const REF_IMAGES={
  balcony:"../../Production/CharacterDesign/References/Balcony-Night.jpg"
 };
 const referenceArt={};
-Object.entries(REF_IMAGES).forEach(([key,src])=>{const img=new Image();img.onload=()=>{referenceArt[key]=img;if(frameCursor===0)drawFrame(frameCursor)};img.src=src});
+window.SABNAM_REFERENCES_READY=Promise.all(Object.entries(REF_IMAGES).map(([key,src])=>new Promise(resolve=>{
+ const img=new Image();img.onload=()=>{referenceArt[key]=img;if(frameCursor===0)drawFrame(frameCursor);resolve(key)};
+ img.onerror=()=>resolve(null);img.src=src;
+})));
 function paintReference(key){
  const img=referenceArt[key];if(!img)return false;
  const scale=Math.max(W/img.width,H/img.height),sw=W/scale,sh=H/scale;
