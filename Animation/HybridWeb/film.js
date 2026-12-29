@@ -86,26 +86,36 @@ if(["hospital","staff"].includes(k)){for(let i=0;i<7;i++){let x=i*300;rect(x+25,
 if(["street","sunset"].includes(k)){for(let i=0;i<8;i++){let x=i*270-30,h=230+(i%3)*90;X.fillStyle="#465365";X.fillRect(x,690-h,210,h);for(let j=0;j<6;j++){X.fillStyle="#eacb9c";X.fillRect(x+25+j%3*58,720-h+Math.floor(j/3)*65,25,34)}}X.fillStyle="#343d4a";X.fillRect(0,810,W,270)}
 if(["home","bathroom","kitchen","dining","bedroom","mirror"].includes(k)){X.fillStyle="#b78f78";X.fillRect(0,800,W,280);rect(100,110,510,500,8,"#ead9c3");rect(120,130,470,450,5,"#8c6c65");if(k==="bedroom"){rect(850,650,800,250,40,"#8d7082");rect(920,600,330,130,35,"#e7d3c9")}if(k==="kitchen")rect(900,550,760,240,18,"#806653");if(k==="mirror")rect(1270,100,360,600,170,"#caa995")}
 if(["balcony","drawing"].includes(k)){X.fillStyle="#253448";X.fillRect(0,690,W,390);for(let i=0;i<8;i++){X.fillStyle="#344b56";X.fillRect(i*260,580+i%3*35,170,330)}X.fillStyle="#c18c69";X.fillRect(0,880,W,200);plant(250,800,.9);plant(1660,790,1.1);rect(640,700,600,190,36,"#806477");rect(700,650,470,90,25,"#a88991");rect(1280,800,280,35,10,"#986d59")}}
-function girl(k,t){let home=["home","bathroom","kitchen","dining","bedroom"].includes(k),duty=["hospital","staff","street","sunset"].includes(k),saree=home?"#b9a18e":duty?"#eee8df":"#873f61",border=duty?"#a92f42":"#d5a0ad";X.save();X.translate(k==="sunset"?980:960,875+Math.sin(t*2)*5);
-X.fillStyle="#10111b";X.beginPath();X.ellipse(0,-530,160,220,0,0,7);X.fill();X.fillRect(-115,-500,230,330);
-X.fillStyle=saree;X.beginPath();X.moveTo(-105,-390);X.quadraticCurveTo(-190,-270,-175,0);X.lineTo(180,0);X.quadraticCurveTo(180,-250,95,-390);X.closePath();X.fill();
-X.fillStyle=border;X.beginPath();X.moveTo(55,-390);X.quadraticCurveTo(175,-260,125,-10);X.lineTo(65,-10);X.quadraticCurveTo(110,-250,5,-350);X.closePath();X.fill();
-X.fillStyle=home?"#796b68":duty?"#a52f43":"#73384f";X.fillRect(-95,-405,190,95);rect(-43,-460,86,100,28,"#e9b89e");
-X.fillStyle="#edc2a9";X.beginPath();X.ellipse(0,-565,111,139,0,0,7);X.fill();X.fillStyle="#10111a";X.beginPath();X.ellipse(0,-650,122,82,0,Math.PI,7);X.fill();X.fillRect(-112,-645,27,165);X.fillRect(85,-650,30,170);
-X.fillStyle="#38262a";X.beginPath();X.ellipse(-43,-565,13,19,0,0,7);X.ellipse(43,-565,13,19,0,0,7);X.fill();X.fillStyle="#fff";X.beginPath();X.arc(-47,-572,4,0,7);X.arc(39,-572,4,0,7);X.fill();X.strokeStyle="#b87970";X.lineWidth=4;X.beginPath();X.moveTo(0,-550);X.lineTo(-4,-530);X.stroke();X.beginPath();X.arc(0,-515,22,.15,Math.PI-.15);X.stroke();
-// Consistent layered arm silhouettes and visible wrists/hands.
-X.strokeStyle=home?"#edc2a9":"#e8bda6";X.lineCap="round";X.lineWidth=43;
-X.beginPath();X.moveTo(-88,-385);X.quadraticCurveTo(-190,-300,-145,-135);X.stroke();
-X.beginPath();X.moveTo(88,-385);X.quadraticCurveTo(190,-300,145,-135);X.stroke();
-X.fillStyle="#edc2a9";X.beginPath();X.ellipse(-145,-112,27,42,-.2,0,7);X.ellipse(145,-112,27,42,.2,0,7);X.fill();
-// The same gold bangle pair remains on both wrists in every shot.
-for(const side of [-1,1]){X.strokeStyle="#e5bd70";X.lineWidth=10;X.beginPath();X.ellipse(side*145,-145,25,11,0,0,7);X.stroke();X.strokeStyle="#fff0c5";X.lineWidth=3;X.beginPath();X.ellipse(side*145,-145,25,11,0,0,7);X.stroke()}
-if(duty&&idx<=7){X.fillStyle="#e8d5ae";X.beginPath();X.roundRect(-177,-173,34,27,7);X.fill();X.strokeStyle="#887a68";X.lineWidth=3;X.strokeRect(-177,-173,34,27)}
-if(duty&&idx<=4){X.fillStyle="#f7f5ec";X.beginPath();X.moveTo(-92,-395);X.lineTo(92,-395);X.lineTo(78,-180);X.lineTo(-78,-180);X.closePath();X.fill();X.strokeStyle="#c8b9a6";X.lineWidth=4;X.stroke()}
-X.strokeStyle="#dce7e8";X.lineWidth=6;X.beginPath();X.roundRect(-91,-590,83,61,22);X.roundRect(8,-590,83,61,22);X.moveTo(-8,-562);X.lineTo(8,-562);X.stroke();
-for(let side of [-1,1])for(let j=0;j<3;j++){X.fillStyle="#d7a94f";X.beginPath();X.ellipse(side*145,-90+j*13,23,9,0,0,7);X.fill()}
-if(!home&&!duty){X.fillStyle="#d6a0a0";X.beginPath();X.arc(0,-690,13,0,7);X.fill();X.strokeStyle="#e9d5ba";X.lineWidth=5;X.beginPath();X.arc(0,-390,28,0,7);X.stroke();X.fillStyle="#e6c5a0";X.beginPath();X.arc(0,-360,9,0,7);X.fill()}
-if((k==="hospital"&&idx<=4)||(k==="staff"&&idx===6)){X.fillStyle="#f5f5ed";X.fillRect(-100,-330,200,170);X.strokeStyle="#b12e40";X.lineWidth=13;X.strokeRect(-100,-330,200,170)}X.restore()}
+// Sabnam is rendered from the actual approved model-sheet pixels, not a substitute vector avatar.
+const sabnamSheet=new Image();
+sabnamSheet.src="../../Production/CharacterDesign/References/Sabnam-Model-Sheet.png";
+sabnamSheet.onload=()=>drawFrame(frameCursor);
+function girl(k,t){
+  if(!sabnamSheet.complete||!sabnamSheet.naturalWidth)return;
+  const isDuty=["hospital","staff","street","sunset"].includes(k);
+  const isHome=["home","bathroom","kitchen","dining","bedroom"].includes(k);
+  // Front, side and rear turnaround panels are all taken directly from the same source PNG.
+  const views={front:{x:0,y:38,w:235,h:978},side:{x:235,y:38,w:185,h:978},rear:{x:420,y:38,w:165,h:978}};
+  const view=(k==="staff"||k==="sunset")?views.side:(k==="bedroom"?views.rear:views.front);
+  const targetH=875, targetW=targetH*view.w/view.h;
+  const sway=Math.sin(t*Math.PI*2)*7;
+  const x=(W-targetW)/2+sway, y=108+Math.sin(t*Math.PI*2)*3;
+  X.save();
+  X.shadowColor="rgba(0,0,0,.28)";X.shadowBlur=22;X.shadowOffsetY=12;
+  X.drawImage(sabnamSheet,view.x,view.y,view.w,view.h,x,y,targetW,targetH);
+  X.restore();
+  // Continuity overlays: glasses outside washing/sleep; bangles are already visible in source art.
+  if(!["bathroom","bedroom"].includes(k)){
+    const gx=W/2, gy=y+targetH*.135;
+    X.save();X.strokeStyle="rgba(74,63,61,.92)";X.lineWidth=5;
+    X.beginPath();X.roundRect(gx-42,gy-9,36,27,9);X.roundRect(gx+6,gy-9,36,27,9);X.moveTo(gx-6,gy+3);X.lineTo(gx+6,gy+3);X.stroke();X.restore();
+  }
+  // Gentle secondary motion gives the source drawing life without changing her identity.
+  if(!isDuty&&!isHome){
+    X.save();X.globalAlpha=.22;X.strokeStyle="#f2d7a4";X.lineWidth=3;
+    X.beginPath();X.moveTo(x+targetW*.82,y+targetH*.48);X.quadraticCurveTo(x+targetW*.96,y+targetH*.56+Math.sin(t*8)*12,x+targetW*.9,y+targetH*.72);X.stroke();X.restore();
+  }
+}
 function overlay(k,t){if(k==="phone"){
 rect(710,170,500,740,55,"#10131b");rect(735,200,450,680,35,"#dbe4e7");
 if(idx===44){txt("11:59 PM",960,440,65,"#1c2937","center","Arial");txt("31 December 2026",960,510,30,"#394b5b","center","Arial")}
