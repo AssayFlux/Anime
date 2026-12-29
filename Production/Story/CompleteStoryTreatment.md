@@ -22,7 +22,7 @@ Before leaving, she gives the hospital corridor one last quiet look. She unties 
 
 Outside, the last light of the afternoon paints the familiar West Bengal street in amber, burnt orange, rose and soft gold. The air is clear and crisp, around 16°C, with a gentle breeze. Sabnam pauses to admire the sunset. She takes out her smartphone, frames the horizon and photographs it, then smiles at the image she has captured. She walks home through familiar lanes as the sky deepens and street lights begin to glow.
 
-At home, she places her handbag and belongings in their usual place and changes into modest, comfortable home clothes. At the washbasin she briefly sets her glasses aside, washes her face, and puts the glasses back on immediately. Her bangles remain on; the duty watch is already in her handbag. She wears no earrings, necklace or bindi.
+At home, she places her handbag and belongings in their usual place and continues wearing the same white saree with red patterned border and matching red blouse; she does not change clothes. At the washbasin she briefly sets her glasses aside, washes her face, and puts the glasses back on immediately. Her bangles remain on; the duty watch is already in her handbag. She wears no earrings, necklace or bindi.
 
 She prepares a simple Bengali meal. Warm indoor light, quiet kitchen sounds and the steam rising from the food make the home feel welcoming. She eats slowly, takes a glass of water and looks out of the window for a moment. There is no loneliness in the quiet: after a day spent caring for others, she is content to enjoy her own company.
 
@@ -30,7 +30,7 @@ When dinner is finished, she tidies the table and goes to her bedroom. She place
 
 Time passes through a soft, gradual transition. The night sky is clear. A **half-illuminated moon** hangs above the rooftops—not a full moon. Cool moonlight enters her bedroom. Sabnam wakes, sits up and immediately puts her glasses back on. She gently smooths her long black hair, leaving a few soft strands around her face. The mood is calm and quietly expectant.
 
-She takes time to get ready for the balcony. She changes into a beautiful light-maroon silk saree with intricate traditional woven details and a richly patterned border. Its matching blouse has a distinct design of its own and is clearly different from her red nursing blouse. She keeps her bangles on both wrists, puts on traditional jhumka earrings and a delicate thin chain with a small heart-shaped locket, and places a small red bindi on her forehead. She checks her appearance in the mirror. Her look is elegant, natural and personal—not overly ornate. Her transparent glasses remain on.
+She takes time to get ready for the balcony. She continues wearing the same white Bengali saree with red patterned border and matching red blouse; there is no costume change. The same red blouse remains unchanged. She keeps her bangles on both wrists, puts on traditional jhumka earrings and a delicate thin chain with a small heart-shaped locket, and places a small red bindi on her forehead. She checks her appearance in the mirror. Her look is elegant, natural and personal—not overly ornate. Her transparent glasses remain on.
 
 She opens the balcony door and steps into her own little world. The balcony has a comfortable small sofa, a wooden side table, a warm decorative lamp, green plants, a sketchbook, pencils, her phone and a Bengali book titled *পথের পাঁচালী*. Leaves and the edge of her saree pallu move gently in the clear 16°C winter breeze. The warm lamp creates a cozy pool of light against the cool night. The half moon and a few stars remain visible beyond the balcony, with distant city lights below.
 
@@ -84,7 +84,7 @@ Every row is six seconds of the same master film. Cuts are motivated by action, 
 | 16 | 01:30–01:36 | A peaceful walk home as daylight gives way to dusk. |
 | 17 | 01:36–01:42 | Warm light in her home window; she arrives and enters. |
 | 18 | 01:42–01:48 | She sets down her handbag and phone in their usual place. |
-| 19 | 01:48–01:54 | She changes into modest, comfortable home clothes; bangles remain. |
+| 19 | 01:48–01:54 | She continues wearing the same white saree with red patterned border and matching red blouse; she does not change clothes; bangles remain. |
 | 20 | 01:54–02:00 | At the washbasin she sets her glasses aside and washes her face. |
 | 21 | 02:00–02:06 | Close detail: she puts her glasses back on immediately. |
 | 22 | 02:06–02:12 | She prepares a simple Bengali meal in the warm kitchen. |
@@ -99,7 +99,7 @@ Every row is six seconds of the same master film. Cuts are motivated by action, 
 | 31 | 03:00–03:06 | Cool moonlight enters; she gently awakens. |
 | 32 | 03:06–03:12 | She sits up and immediately puts her glasses back on. |
 | 33 | 03:12–03:18 | She smooths and simply arranges her long black hair. |
-| 34 | 03:18–03:24 | The light-maroon silk saree and its distinct blouse are ready; she changes. |
+| 34 | 03:18–03:24 | The same white Bengali saree with red patterned border and its distinct blouse are ready; she changes. |
 | 35 | 03:24–03:30 | She puts on the jhumkas and delicate heart-locket chain. |
 | 36 | 03:30–03:36 | She places the small red bindi and checks her natural balcony look in the mirror. |
 | 37 | 03:36–03:42 | She opens the balcony door and steps into the mild winter night. |
@@ -127,7 +127,7 @@ Every row is six seconds of the same master film. Cuts are motivated by action, 
 - **Duty look:** white Bengali saree with red patterned border, matching red blouse, white nursing apron, small ladies' watch and glasses. No bindi, earrings or necklace.
 - **Staff room:** fold the apron; remove the watch and put it in the handbag. Bangles remain.
 - **Home/rest:** modest comfortable clothing; no bindi, earrings or necklace. Glasses follow the washing/sleep exceptions.
-- **Balcony look:** light-maroon silk saree with intricate design, distinctly different matching blouse, jhumka earrings, delicate chain with small heart locket, small red bindi, glasses and bangles.
+- **Balcony look:** same white Bengali saree with red patterned border with intricate design, distinctly different matching blouse, jhumka earrings, delicate chain with small heart locket, small red bindi, glasses and bangles.
 - **Weather:** West Bengal winter, approximately 16°C in the evening and at night; clear crisp air, gentle breeze. No snow, frost, rain, heavy fog or visible breath clouds.
 - **Moon:** half illuminated in every balcony/sky/drawing/fireworks shot. Never depict a full moon.
 - **Balcony props:** small comfortable sofa, plants, warm decorative lamp, wooden table, sketchbook, pencils, phone and Bengali book *পথের পাঁচালী*.
@@ -147,3 +147,7 @@ The animation is a single continuous master timeline. Use cuts, dissolves and ca
 `Valid frame indices: 0–17,999`
 
 The midnight transition is fixed at film time 04:36 (frame 15,960), immediately after the 11:59 countdown beat. The final frame is frame 17,999 at 05:00.
+
+
+## Permanent wardrobe lock
+Sabnam wears the same white Bengali saree with red patterned border and matching red blouse from the model sheet for all 18,000 frames. No costume changes occur. The apron and watch are duty-only items; New Year's jewellery and bindi are accessories only.
