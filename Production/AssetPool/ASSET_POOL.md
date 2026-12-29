@@ -36,10 +36,7 @@ One specific 24-year-old Bengali woman from West Bengal, approximately 160 cm, n
 
 | ID | Costume | Time window | Fixed details |
 |---|---|---|---|
-| `CST-DUTY-001` | Nursing duty | Hospital duty | White Bengali saree, red patterned border, matching red blouse, white apron, duty watch, glasses, both bangles; no bindi/earrings/necklace |
-| `CST-STAFF-001` | Staff-room transition | Staff room/departure | Apron folded away; watch put in handbag; duty saree remains; both bangles; no extra jewellery |
-| `CST-HOME-001` | Home comfort | Home, meal, sleep, waking | Modest home clothes; both bangles; glasses except washing/sleep; no watch on wrist or balcony jewellery |
-| `CST-BALCONY-001` | New Year's Eve | Balcony dressing through end | Light-maroon silk saree with intricate woven details; distinct matching blouse; jhumkas; thin chain with heart locket; small red bindi; glasses; both bangles |
+| `CST-SABNAM-WHITE-RED-001` | Permanent white-and-red saree | All 18,000 frames | Same white Bengali saree with red patterned border and matching red blouse in every scene; no costume changes. Apron/watch are duty-only; New Year's jewellery/bindi are accessories only. |
 
 The balcony blouse must not resemble or reuse the red nursing blouse. No bindi, earrings or necklace before the balcony dressing passage.
 
