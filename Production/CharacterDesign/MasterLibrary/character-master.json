@@ -29,7 +29,7 @@
     "duty": "White Bengali saree with red patterned border, matching red blouse, white nursing apron, small ladies' watch, glasses and both bangles; no bindi, earrings or necklace.",
     "staff_room_departure": "Apron folded away; watch put in handbag; duty saree remains; both bangles; no extra jewellery.",
     "home_sleep_waking": "Modest home clothes; both bangles; glasses except face-washing and sleep.",
-    "balcony": "Light-maroon silk saree with intricate woven design and distinct matching blouse; jhumka earrings, thin heart-l कुcket chain, small red bindi, glasses and both bangles."
+    "balcony": "Light-maroon silk saree with intricate woven design and distinct matching blouse; jhumka earrings, thin heart-shaped locket chain, small red bindi, glasses and both bangles."
   },
   "assets": [
     {
@@ -42,13 +42,13 @@
       "id": "CHR-SABNAM-001-EXPRESSIONS",
       "path": "Production/CharacterDesign/MasterLibrary/02-expression-atlas.svg",
       "kind": "expression atlas",
-      "status": "planned"
+      "status": "created_review_pending"
     },
     {
       "id": "CHR-SABNAM-001-HANDS",
       "path": "Production/CharacterDesign/MasterLibrary/03-hand-accessory-atlas.svg",
       "kind": "hands and accessories",
-      "status": "planned"
+      "status": "created_review_pending"
     },
     {
       "id": "CHR-SABNAM-001-HAIR",
