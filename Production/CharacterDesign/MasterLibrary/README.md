@@ -8,6 +8,8 @@
 
 ## What has been created
 - `01-model-turnaround.svg`: editable vector turnaround study with front, three-quarter, profile and rear views.
+- `02-expression-atlas.svg`: six expression studies using the same face/glasses identity.
+- `03-hands-accessories.svg`: hand and paired-bangle studies plus duty-watch reference.
 - `character-master.json`: canonical identity anchors, asset IDs, wardrobe states and review gates.
 - `README.md`: usage and revision rules.
 
