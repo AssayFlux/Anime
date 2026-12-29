@@ -25,7 +25,7 @@ The complete narrative and 50-beat continuous-film timing map are in [CompleteSt
 - 50 internal beats × 6 seconds = 300 seconds.
 - 300 seconds × 60 fps = 18,000 frames.
 - Frame indices are 0 through 17,999 inclusive.
-- Midnight occurs at film time 04:36, at frame 15,960.
+- Midnight occurs at film time 04:36, at frame 16,560.
 - The final title and reflective line resolve during the final six seconds.
 - Any editorial adjustment must preserve the five-minute total and midnight sequence order.
 
