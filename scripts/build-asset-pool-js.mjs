@@ -6,8 +6,7 @@ window.SABNAM_ASSET_POOL = Object.assign(${JSON.stringify(pool)}, {
     const entry = this.shot_asset_map[sceneKey];
     if (!entry) throw new Error('No canonical asset mapping for scene: ' + sceneKey);
     const find = (items,id) => (items || []).find(item => item.id === id) || null;
-    const costumeId = sceneKey === 'mirror' && Number.isInteger(shotIndex) && shotIndex < 34
-      ? 'CST-HOME-001' : entry.costume;
+    const costumeId = entry.costume;
     return {
       ...entry,
       costume: costumeId,
