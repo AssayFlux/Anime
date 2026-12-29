@@ -159,7 +159,7 @@ function play(){
     if(!playing)return;
     const frame=baseFrame+Math.floor((now-started)*FPS/1000);
     if(frame>=TOTAL_FRAMES){playing=false;drawFrame(TOTAL_FRAMES-1);$("status").textContent="FILM PREVIEW COMPLETE · 05:00";return}
-    drawFrame(frame);raf=requestAnimationFrame(step);
+    drawFrame(frame);if(frame>=16560&&!emailChimePlayed){playEmailChime();emailChimePlayed=true}raf=requestAnimationFrame(step);
   }
   raf=requestAnimationFrame(step);
 }
