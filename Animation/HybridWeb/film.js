@@ -58,7 +58,26 @@ function rect(x,y,w,h,r,c){X.fillStyle=c;X.beginPath();X.roundRect(x,y,w,h,r);X.
 function stars(){for(let i=0;i<110;i++){X.fillStyle="rgba(255,245,220,"+(.25+(i%7)/10)+")";X.beginPath();X.arc((i*197+146)%W,(i*83+31)%570,i%9===0?3:1.5,0,7);X.fill()}}
 function moon(){const cx=1490,cy=220,r=83;X.fillStyle="#172642";X.beginPath();X.arc(cx,cy,r,0,Math.PI*2);X.fill();X.save();X.beginPath();X.rect(cx-r,cy-r,r,2*r);X.clip();X.fillStyle="#f4e5bd";X.beginPath();X.arc(cx,cy,r,0,Math.PI*2);X.fill();X.restore()}
 function plant(x,y,k=1){X.save();X.translate(x,y);X.scale(k,k);X.strokeStyle="#58765f";X.lineWidth=9;X.beginPath();X.moveTo(0,0);X.lineTo(0,-180);X.stroke();for(let i=0;i<8;i++){X.fillStyle=i%2?"#527c62":"#789477";X.beginPath();X.ellipse(i%2?35:-35,-25-i*19,22,50,i%2?-.7:.7,0,7);X.fill()}X.fillStyle="#9d715d";X.fillRect(-43,0,86,70);X.restore()}
+const REF_IMAGES={
+ hospital:"../../Production/CharacterDesign/References/Hospital-Corridor.jpg",
+ sunset:"../../Production/CharacterDesign/References/Sunset-Homecoming.jpg",
+ dining:"../../Production/CharacterDesign/References/Dining-Kitchen.png",
+ bedroom:"../../Production/CharacterDesign/References/Sabnam-Bedroom.png",
+ balcony:"../../Production/CharacterDesign/References/Balcony-Night.jpg"
+};
+const referenceArt={};
+Object.entries(REF_IMAGES).forEach(([key,src])=>{const img=new Image();img.onload=()=>{referenceArt[key]=img;if(frameCursor===0)drawFrame(frameCursor)};img.src=src});
+function paintReference(key){
+ const img=referenceArt[key];if(!img)return false;
+ const scale=Math.max(W/img.width,H/img.height),sw=W/scale,sh=H/scale;
+ const sx=(img.width-sw)/2,sy=(img.height-sh)/2;
+ X.drawImage(img,sx,sy,sw,sh,0,0,W,H);
+ X.fillStyle=key==="balcony"?"rgba(9,18,39,.28)":key==="sunset"?"rgba(174,87,65,.12)":"rgba(18,28,39,.12)";
+ X.fillRect(0,0,W,H);return true;
+}
 function bg(k){let g=X.createLinearGradient(0,0,0,H),p=P[k]||P.balcony;g.addColorStop(0,p[0]);g.addColorStop(.58,p[1]);g.addColorStop(1,p[2]);X.fillStyle=g;X.fillRect(0,0,W,H);
+const refKey=({hospital:"hospital",sunset:"sunset",dining:"dining",bedroom:"bedroom",balcony:"balcony",drawing:"balcony",sky:"balcony",phone:"balcony",midnight:"balcony",email:"balcony"}[k]);
+if(refKey)paintReference(refKey);
 if(["sky","balcony","drawing","phone","midnight","email","portrait","title","bedroom"].includes(k)){stars();if(["sky","balcony","drawing","midnight","portrait"].includes(k))moon()}
 if(["hospital","staff"].includes(k)){for(let i=0;i<7;i++){let x=i*300;rect(x+25,120,220,550,8,"#eaf1ee");rect(x+45,145,180,500,5,"#c6d9dc");X.fillStyle="#a9c5ca";X.fillRect(x+135,0,12,H)}X.fillStyle="#f8f4e8";X.fillRect(0,770,W,310);txt("HOSPITAL",70,90,28,"#66808a","left","Arial")}
 if(["street","sunset"].includes(k)){for(let i=0;i<8;i++){let x=i*270-30,h=230+(i%3)*90;X.fillStyle="#465365";X.fillRect(x,690-h,210,h);for(let j=0;j<6;j++){X.fillStyle="#eacb9c";X.fillRect(x+25+j%3*58,720-h+Math.floor(j/3)*65,25,34)}}X.fillStyle="#343d4a";X.fillRect(0,810,W,270)}
@@ -71,6 +90,15 @@ X.fillStyle=border;X.beginPath();X.moveTo(55,-390);X.quadraticCurveTo(175,-260,1
 X.fillStyle=home?"#796b68":duty?"#a52f43":"#73384f";X.fillRect(-95,-405,190,95);rect(-43,-460,86,100,28,"#e9b89e");
 X.fillStyle="#edc2a9";X.beginPath();X.ellipse(0,-565,111,139,0,0,7);X.fill();X.fillStyle="#10111a";X.beginPath();X.ellipse(0,-650,122,82,0,Math.PI,7);X.fill();X.fillRect(-112,-645,27,165);X.fillRect(85,-650,30,170);
 X.fillStyle="#38262a";X.beginPath();X.ellipse(-43,-565,13,19,0,0,7);X.ellipse(43,-565,13,19,0,0,7);X.fill();X.fillStyle="#fff";X.beginPath();X.arc(-47,-572,4,0,7);X.arc(39,-572,4,0,7);X.fill();X.strokeStyle="#b87970";X.lineWidth=4;X.beginPath();X.moveTo(0,-550);X.lineTo(-4,-530);X.stroke();X.beginPath();X.arc(0,-515,22,.15,Math.PI-.15);X.stroke();
+// Consistent layered arm silhouettes and visible wrists/hands.
+X.strokeStyle=home?"#edc2a9":"#e8bda6";X.lineCap="round";X.lineWidth=43;
+X.beginPath();X.moveTo(-88,-385);X.quadraticCurveTo(-190,-300,-145,-135);X.stroke();
+X.beginPath();X.moveTo(88,-385);X.quadraticCurveTo(190,-300,145,-135);X.stroke();
+X.fillStyle="#edc2a9";X.beginPath();X.ellipse(-145,-112,27,42,-.2,0,7);X.ellipse(145,-112,27,42,.2,0,7);X.fill();
+// The same gold bangle pair remains on both wrists in every shot.
+for(const side of [-1,1]){X.strokeStyle="#e5bd70";X.lineWidth=10;X.beginPath();X.ellipse(side*145,-145,25,11,0,0,7);X.stroke();X.strokeStyle="#fff0c5";X.lineWidth=3;X.beginPath();X.ellipse(side*145,-145,25,11,0,0,7);X.stroke()}
+if(duty&&idx<=7){X.fillStyle="#e8d5ae";X.beginPath();X.roundRect(-177,-173,34,27,7);X.fill();X.strokeStyle="#887a68";X.lineWidth=3;X.strokeRect(-177,-173,34,27)}
+if(duty&&idx<=4){X.fillStyle="#f7f5ec";X.beginPath();X.moveTo(-92,-395);X.lineTo(92,-395);X.lineTo(78,-180);X.lineTo(-78,-180);X.closePath();X.fill();X.strokeStyle="#c8b9a6";X.lineWidth=4;X.stroke()}
 X.strokeStyle="#dce7e8";X.lineWidth=6;X.beginPath();X.roundRect(-91,-590,83,61,22);X.roundRect(8,-590,83,61,22);X.moveTo(-8,-562);X.lineTo(8,-562);X.stroke();
 for(let side of [-1,1])for(let j=0;j<3;j++){X.fillStyle="#d7a94f";X.beginPath();X.ellipse(side*145,-90+j*13,23,9,0,0,7);X.fill()}
 if(!home&&!duty){X.fillStyle="#d6a0a0";X.beginPath();X.arc(0,-690,13,0,7);X.fill();X.strokeStyle="#e9d5ba";X.lineWidth=5;X.beginPath();X.arc(0,-390,28,0,7);X.stroke();X.fillStyle="#e6c5a0";X.beginPath();X.arc(0,-360,9,0,7);X.fill()}
@@ -140,6 +168,20 @@ function blobDownload(blob,name){
   a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),10000);
 }
+let audioContext=null,audioBus=null,audioTimer=null,audioStep=0,audioStarted=false;
+function startOriginalScore(streamDestination=null){
+ if(!audioContext){audioContext=new (window.AudioContext||window.webkitAudioContext)();audioBus=audioContext.createGain();audioBus.gain.value=.055;audioBus.connect(audioContext.destination)}
+ if(audioContext.state==="suspended")audioContext.resume();
+ if(streamDestination){const track=audioContext.createMediaStreamDestination();audioBus.connect(track);streamDestination.addTrack(track.stream.getAudioTracks()[0])}
+ if(audioTimer)clearInterval(audioTimer);
+ const chords=[[196,246.94,293.66],[174.61,220,261.63],[146.83,185,220],[164.81,207.65,246.94]];
+ audioStep=0;
+ const playTone=(freq,when,duration,volume=.12,wave="sine")=>{const osc=audioContext.createOscillator(),gain=audioContext.createGain();osc.type=wave;osc.frequency.setValueAtTime(freq,when);gain.gain.setValueAtTime(.0001,when);gain.gain.linearRampToValueAtTime(volume,when+.8);gain.gain.exponentialRampToValueAtTime(.0001,when+duration);osc.connect(gain);gain.connect(audioBus);osc.start(when);osc.stop(when+duration+.05)};
+ const tick=()=>{const now=audioContext.currentTime,chord=chords[Math.floor(audioStep/4)%chords.length],note=chord[audioStep%3];playTone(note,now,3.5,.055,"sine");if(audioStep%4===0)playTone(chord[0]/2,now,4,.035,"triangle");audioStep++};
+ tick();audioTimer=setInterval(tick,3000);audioStarted=true;
+}
+function stopOriginalScore(){if(audioTimer){clearInterval(audioTimer);audioTimer=null}audioStarted=false}
+function playEmailChime(){if(!audioContext)return;const now=audioContext.currentTime;[659.25,880].forEach((f,i)=>{const osc=audioContext.createOscillator(),gain=audioContext.createGain();osc.type="sine";osc.frequency.value=f;gain.gain.setValueAtTime(.0001,now+i*.19);gain.gain.linearRampToValueAtTime(.11,now+i*.19+.025);gain.gain.exponentialRampToValueAtTime(.0001,now+i*.19+.75);osc.connect(gain);gain.connect(audioBus);osc.start(now+i*.19);osc.stop(now+i*.19+.8)})}
 async function exportFilm(){
   if(exporting)return;
   if(!("MediaRecorder" in window)||!C.captureStream){alert("This browser does not support browser-native video recording.");return}
@@ -157,13 +199,13 @@ async function exportFilm(){
   function recordTick(now){
     const frame=Math.min(TOTAL_FRAMES-1,Math.floor((now-started)*FPS/1000));
     drawFrame(frame);
-    if(frame>=TOTAL_FRAMES-1){setTimeout(()=>recorder.stop(),80);return}
+    if(frame>=TOTAL_FRAMES-1){setTimeout(()=>{playEmailChime();setTimeout(()=>recorder.stop(),900)},80);return}
     raf=requestAnimationFrame(recordTick);
   }
   raf=requestAnimationFrame(recordTick);
   const blob=await finished;
   stream.getTracks().forEach(track=>track.stop());
-  exporting=false;drawFrame(TOTAL_FRAMES-1);
+  exporting=false;stopOriginalScore();drawFrame(TOTAL_FRAMES-1);
   const isMp4=(blob.type||mime).includes("mp4");
   const filename="The_Queen_of_Her_Own_Quiet_Little_World_5min."+(isMp4?"mp4":"webm");
   blobDownload(blob,filename);
