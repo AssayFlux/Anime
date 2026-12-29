@@ -13,99 +13,183 @@
       "scene-specific instructions",
       "individual rendered frames"
     ],
-    "mandatory_reference_check": "Before creating, editing, animating or rendering any character, costume, prop, environment or effect, consult this pool and open the linked reference image(s). If a reference has not been visually inspected, mark the asset pending and do not invent its exact design.",
+    "mandatory_reference_check": "Consult this pool and linked references before visual work. The same white Bengali saree with red patterned border and matching red blouse is invariant for every frame.",
     "no_drift": "Reuse the same canonical asset ID and approved source artwork in every shot. Do not independently regenerate the same asset for different shots.",
     "approval": "No asset is final-approved solely because a file exists. User approval is required for the canonical character model, palette, proportions and major redesigned props.",
     "reference_check_required_for_every_asset_change": true,
-    "reference_check_gate": "Every new or changed visual asset must list the reference IDs inspected. An asset depending on a pending reference remains pending and must not be described as visually verified. The preflight validator confirms all six source files exist and that pending visual reviews remain explicitly visible."
+    "reference_check_gate": "All ten visual references are registered. User-identified but not directly inspected images remain visual_review_pending."
   },
   "references": [
     {
       "id": "REF-SABNAM-SHEET-001",
       "path": "Production/CharacterDesign/References/Sabnam-Model-Sheet.png",
-      "type": "character model and expression sheet",
+      "type": "character model and permanent white-red saree",
       "visual_review": "inspected",
       "observations": [
-        "Full-body front, side and rear views in white saree with red patterned border and red blouse.",
-        "Multiple face/expression panels: calm, smiling, surprised, thoughtful, eyes closed and listening with headphones.",
-        "Hair is long, thick and black; rear view includes a small floral hair ornament.",
-        "A glasses-wearing drawing panel exists; glasses are absent in several other panels, so derivative assets must obey the written glasses continuity rule.",
-        "The sheet includes printed character facts: age 24, Bengali, West Bengal, approximately 160 cm, slim build, warm brown complexion, dark-brown eyes, long black hair."
-      ],
-      "limitations": [
-        "The sheet is a visual guide, not a final approved rig/model sheet.",
-        "The sheet does not depict every costume state in the film.",
-        "Some panels omit the required transparent glasses."
+        "User-assigned role: character model and permanent white-red saree; detailed visual QA pending unless recorded as inspected."
       ],
       "use_for": [
-        "CHR-SABNAM-001",
-        "CST-DUTY-001",
-        "EXP-*",
-        "HAIR-001"
+        "REF-SABNAM-SHEET-001"
       ]
     },
     {
       "id": "REF-ENV-HOSPITAL-CORRIDOR-001",
       "path": "Production/CharacterDesign/References/Hospital-Corridor.jpg",
-      "type": "hospital corridor environment",
+      "type": "hospital corridor",
       "visual_review": "inspected",
       "observations": [
-        "Long bright corridor with cream walls, muted sage-green lower wall panels, wood handrails, large left-side windows, waiting chairs and potted plants.",
-        "Soft warm late-afternoon daylight and long floor shadows.",
-        "Glass double doors and exit sign at far end."
-      ],
-      "limitations": [
-        "Generic reference artwork; use as design direction, not exact hospital signage or geography."
+        "User-assigned role: hospital corridor; detailed visual QA pending unless recorded as inspected."
       ],
       "use_for": [
-        "ENV-HOSPITAL-CORRIDOR-001",
-        "ENV-HOSPITAL-WAITING-001"
+        "REF-ENV-HOSPITAL-CORRIDOR-001"
       ]
     },
     {
       "id": "REF-ENV-BALCONY-NIGHT-001",
       "path": "Production/CharacterDesign/References/Balcony-Night.jpg",
-      "type": "balcony night environment",
+      "type": "balcony night",
       "visual_review": "inspected",
       "observations": [
-        "Open balcony with railing, low-rise city rooftops and warm lit windows.",
-        "Small cushioned sofa, wooden side table, warm lantern, potted green plants and cool blue night ambience.",
-        "Moon and star field visible beyond the balcony."
-      ],
-      "limitations": [
-        "Reference depicts a full moon; canonical story requires a half-illuminated moon. Preserve the balcony layout and lighting mood but replace the moon phase with a half moon."
+        "User-assigned role: balcony night; detailed visual QA pending unless recorded as inspected."
       ],
       "use_for": [
-        "ENV-BALCONY-001",
-        "PROP-SOFA-001",
-        "PROP-SIDE-TABLE-001",
-        "PROP-LANTERN-001",
-        "PROP-PLANT-*",
-        "ENV-NIGHT-SKY-001"
+        "REF-ENV-BALCONY-NIGHT-001"
+      ]
+    },
+    {
+      "id": "REF-ENV-SUNSET-001",
+      "path": "Production/CharacterDesign/References/Sunset-Homecoming.jpg",
+      "type": "sunset during journey home",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "observations": [
+        "User-assigned role: sunset during journey home; detailed visual QA pending unless recorded as inspected."
+      ],
+      "use_for": [
+        "REF-ENV-SUNSET-001"
+      ]
+    },
+    {
+      "id": "REF-ENV-DINING-KITCHEN-001",
+      "path": "Production/CharacterDesign/References/Dining-Kitchen.png",
+      "type": "dining area attached to kitchen",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "observations": [
+        "User-assigned role: dining area attached to kitchen; detailed visual QA pending unless recorded as inspected."
+      ],
+      "use_for": [
+        "REF-ENV-DINING-KITCHEN-001"
+      ]
+    },
+    {
+      "id": "REF-ENV-BEDROOM-001",
+      "path": "Production/CharacterDesign/References/Sabnam-Bedroom.png",
+      "type": "simple Indian bedroom",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "observations": [
+        "User-assigned role: simple Indian bedroom; detailed visual QA pending unless recorded as inspected."
+      ],
+      "use_for": [
+        "REF-ENV-BEDROOM-001"
+      ]
+    },
+    {
+      "id": "REF-ENV-STAFF-ROOM-001",
+      "path": "Production/CharacterDesign/References/Hospital Staff Room.png",
+      "type": "hospital staff room",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "observations": [
+        "User-assigned role: hospital staff room; detailed visual QA pending unless recorded as inspected."
+      ],
+      "use_for": [
+        "REF-ENV-STAFF-ROOM-001"
+      ]
+    },
+    {
+      "id": "REF-ENV-HOSPITAL-EXTERIOR-001",
+      "path": "Production/CharacterDesign/References/hospital outside.png",
+      "type": "hospital exterior",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "observations": [
+        "User-assigned role: hospital exterior; detailed visual QA pending unless recorded as inspected."
+      ],
+      "use_for": [
+        "REF-ENV-HOSPITAL-EXTERIOR-001"
+      ]
+    },
+    {
+      "id": "REF-ENV-HOME-LANE-001",
+      "path": "Production/CharacterDesign/References/Home-Approaching-Lane.png",
+      "type": "lane approaching Sabnam's home",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "observations": [
+        "This is the lane approaching Sabnam's home, not a land/landscape image."
+      ],
+      "use_for": [
+        "REF-ENV-HOME-LANE-001"
+      ]
+    },
+    {
+      "id": "REF-ENV-HOME-BATHROOM-001",
+      "path": "Production/CharacterDesign/References/home bathroom.png",
+      "type": "home bathroom",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "observations": [
+        "User-assigned role: home bathroom; detailed visual QA pending unless recorded as inspected."
+      ],
+      "use_for": [
+        "REF-ENV-HOME-BATHROOM-001"
       ]
     }
   ],
   "pending_references": [
     {
       "path": "Production/CharacterDesign/References/Sunset-Homecoming.jpg",
-      "type": "journey-home sunset environment",
-      "visual_review": "user_identified_role",
-      "role": "sunset during Sabnam’s journey home",
-      "reason": "User identified the image role; visual details remain subject to direct reference review."
+      "type": "sunset during journey home",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "role": "User-assigned role: sunset during journey home; detailed visual QA pending unless recorded as inspected.",
+      "reason": "Role registered; detailed visual inspection remains pending."
     },
     {
       "path": "Production/CharacterDesign/References/Dining-Kitchen.png",
       "type": "dining area attached to kitchen",
-      "visual_review": "user_identified_role",
-      "role": "Sabnam eats seated at the dining table",
-      "reason": "User identified the image role; visual details remain subject to direct reference review."
+      "visual_review": "user_identified_role_visual_review_pending",
+      "role": "User-assigned role: dining area attached to kitchen; detailed visual QA pending unless recorded as inspected.",
+      "reason": "Role registered; detailed visual inspection remains pending."
     },
     {
       "path": "Production/CharacterDesign/References/Sabnam-Bedroom.png",
-      "type": "bedroom environment",
-      "visual_review": "user_identified_role",
-      "role": "Sabnam’s simple Indian-style bedroom",
-      "reason": "User identified the image role; visual details remain subject to direct reference review."
+      "type": "simple Indian bedroom",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "role": "User-assigned role: simple Indian bedroom; detailed visual QA pending unless recorded as inspected.",
+      "reason": "Role registered; detailed visual inspection remains pending."
+    },
+    {
+      "path": "Production/CharacterDesign/References/Hospital Staff Room.png",
+      "type": "hospital staff room",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "role": "User-assigned role: hospital staff room; detailed visual QA pending unless recorded as inspected.",
+      "reason": "Role registered; detailed visual inspection remains pending."
+    },
+    {
+      "path": "Production/CharacterDesign/References/hospital outside.png",
+      "type": "hospital exterior",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "role": "User-assigned role: hospital exterior; detailed visual QA pending unless recorded as inspected.",
+      "reason": "Role registered; detailed visual inspection remains pending."
+    },
+    {
+      "path": "Production/CharacterDesign/References/Home-Approaching-Lane.png",
+      "type": "lane approaching Sabnam's home",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "role": "This is the lane approaching Sabnam's home, not a land/landscape image.",
+      "reason": "Role registered; detailed visual inspection remains pending."
+    },
+    {
+      "path": "Production/CharacterDesign/References/home bathroom.png",
+      "type": "home bathroom",
+      "visual_review": "user_identified_role_visual_review_pending",
+      "role": "User-assigned role: home bathroom; detailed visual QA pending unless recorded as inspected.",
+      "reason": "Role registered; detailed visual inspection remains pending."
     }
   ],
   "characters": [
@@ -148,86 +232,27 @@
   ],
   "costumes": [
     {
-      "id": "CST-DUTY-001",
-      "name": "Nursing duty saree",
+      "id": "CST-SABNAM-WHITE-RED-001",
+      "name": "Permanent white-and-red Bengali saree",
       "reference_ids": [
         "REF-SABNAM-SHEET-001"
       ],
-      "status": "story_locked_visual_details_pending_refinement",
+      "status": "user_locked_permanent_costume",
       "items": [
-        "traditional white Bengali saree",
-        "elegant red patterned border",
-        "matching red blouse",
-        "white nursing apron",
-        "small ladies wristwatch during duty only",
-        "transparent glasses",
-        "both bangles"
+        "same white Bengali saree with exact red patterned border from model sheet",
+        "same matching red blouse in every scene",
+        "transparent glasses except face washing and sleep",
+        "bangles on both wrists throughout",
+        "white nursing apron only during duty; removed and folded in staff room",
+        "small ladies wristwatch only during duty; removed in staff room and stored in handbag",
+        "optional New Year's accessories: jhumka earrings, delicate chain with heart locket, small red bindi"
       ],
       "exclusions": [
-        "bindi",
-        "earrings",
-        "necklace"
+        "any replacement or differently coloured saree",
+        "home clothes or nightwear",
+        "any blouse change"
       ],
-      "time_window": "hospital duty until staff-room watch removal"
-    },
-    {
-      "id": "CST-STAFF-001",
-      "name": "Staff-room transition",
-      "reference_ids": [
-        "REF-SABNAM-SHEET-001"
-      ],
-      "status": "story_locked",
-      "items": [
-        "duty saree remains on",
-        "apron removed and folded",
-        "watch removed and placed in handbag",
-        "both bangles",
-        "glasses"
-      ],
-      "exclusions": [
-        "bindi",
-        "earrings",
-        "necklace"
-      ],
-      "time_window": "staff room and departure"
-    },
-    {
-      "id": "CST-HOME-001",
-      "name": "Home comfort clothes",
-      "reference_ids": [
-        "REF-SABNAM-SHEET-001"
-      ],
-      "status": "story_locked_visual_design_pending",
-      "items": [
-        "modest comfortable home clothes",
-        "both bangles",
-        "glasses except washing and sleep"
-      ],
-      "exclusions": [
-        "watch on wrist",
-        "bindi",
-        "earrings",
-        "necklace"
-      ],
-      "time_window": "home arrival through sleep and waking before balcony dressing"
-    },
-    {
-      "id": "CST-BALCONY-001",
-      "name": "New Year's Eve balcony saree",
-      "reference_ids": [
-        "REF-SABNAM-SHEET-001"
-      ],
-      "status": "story_locked_visual_design_pending",
-      "items": [
-        "beautiful light-maroon silk saree with intricate woven details and rich border",
-        "distinct matching blouse design, not the red nursing blouse",
-        "jhumka earrings",
-        "delicate thin chain with small heart-shaped locket",
-        "small red bindi",
-        "transparent glasses",
-        "both bangles"
-      ],
-      "time_window": "balcony dressing through final frame"
+      "time_window": "all 18,000 frames"
     }
   ],
   "props": [
@@ -335,41 +360,73 @@
       "reference_ids": [
         "REF-ENV-HOSPITAL-CORRIDOR-001"
       ],
-      "status": "reference_guided",
-      "continuity": "cream and muted sage walls, wood handrails, left windows, chairs, potted plants, far glass doors, warm afternoon sun"
+      "status": "reference_registered"
     },
     {
       "id": "ENV-STAFF-ROOM-001",
       "name": "Hospital staff room",
       "reference_ids": [
-        "REF-ENV-HOSPITAL-CORRIDOR-001"
+        "REF-ENV-STAFF-ROOM-001"
       ],
-      "status": "design_pending",
-      "continuity": "quiet practical room where apron is folded and watch is placed into handbag"
+      "status": "reference_registered"
+    },
+    {
+      "id": "ENV-HOSPITAL-EXTERIOR-001",
+      "name": "Hospital exterior",
+      "reference_ids": [
+        "REF-ENV-HOSPITAL-EXTERIOR-001"
+      ],
+      "status": "reference_registered"
     },
     {
       "id": "ENV-WEST-BENGAL-STREET-001",
-      "name": "West Bengal lane at sunset",
-      "status": "design_pending",
-      "continuity": "familiar residential lane, amber/rose/gold sunset, grounded Bengali setting"
+      "name": "West Bengal street at sunset",
+      "reference_ids": [
+        "REF-ENV-SUNSET-001",
+        "REF-ENV-HOME-LANE-001"
+      ],
+      "status": "reference_registered"
+    },
+    {
+      "id": "ENV-HOME-APPROACH-LANE-001",
+      "name": "Lane approaching Sabnam's home",
+      "reference_ids": [
+        "REF-ENV-HOME-LANE-001"
+      ],
+      "status": "reference_registered"
     },
     {
       "id": "ENV-HOME-001",
       "name": "Sabnam's home interior",
-      "status": "design_pending",
-      "continuity": "warm, modest, familiar home; consistent room layout"
+      "reference_ids": [
+        "REF-ENV-DINING-KITCHEN-001",
+        "REF-ENV-HOME-BATHROOM-001"
+      ],
+      "status": "reference_registered"
+    },
+    {
+      "id": "ENV-HOME-BATHROOM-001",
+      "name": "Home bathroom",
+      "reference_ids": [
+        "REF-ENV-HOME-BATHROOM-001"
+      ],
+      "status": "reference_registered"
     },
     {
       "id": "ENV-KITCHEN-001",
       "name": "Home kitchen and dining",
-      "status": "design_pending",
-      "continuity": "simple Bengali meal, steam, warm indoor lighting"
+      "reference_ids": [
+        "REF-ENV-DINING-KITCHEN-001"
+      ],
+      "status": "reference_registered"
     },
     {
       "id": "ENV-BEDROOM-001",
-      "name": "Bedroom",
-      "status": "design_pending",
-      "continuity": "same bed, bedside surface and window; glasses rest beside bed before sleep"
+      "name": "Simple Indian bedroom",
+      "reference_ids": [
+        "REF-ENV-BEDROOM-001"
+      ],
+      "status": "reference_registered"
     },
     {
       "id": "ENV-BALCONY-001",
@@ -377,8 +434,7 @@
       "reference_ids": [
         "REF-ENV-BALCONY-NIGHT-001"
       ],
-      "status": "reference_guided_story_adjusted",
-      "continuity": "sofa, wood side table, warm lamp, green plants, balcony railing, rooftops, warm window lights; cool blue night atmosphere"
+      "status": "reference_registered"
     },
     {
       "id": "ENV-NIGHT-SKY-001",
@@ -386,8 +442,7 @@
       "reference_ids": [
         "REF-ENV-BALCONY-NIGHT-001"
       ],
-      "status": "reference_guided_story_adjusted",
-      "continuity": "clear sky, stars and half-illuminated moon only; no full moon; fireworks only at midnight"
+      "status": "reference_registered"
     }
   ],
   "effects": [
@@ -433,7 +488,7 @@
   },
   "shot_asset_map": {
     "hospital": {
-      "costume": "CST-DUTY-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-HOSPITAL-CORRIDOR-001",
       "props": [
         "PROP-BANGLES-001",
@@ -447,7 +502,7 @@
       ]
     },
     "staff": {
-      "costume": "CST-STAFF-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-STAFF-ROOM-001",
       "props": [
         "PROP-BANGLES-001",
@@ -458,11 +513,11 @@
       ],
       "reference_ids": [
         "REF-SABNAM-SHEET-001",
-        "REF-ENV-HOSPITAL-CORRIDOR-001"
+        "REF-ENV-STAFF-ROOM-001"
       ]
     },
     "street": {
-      "costume": "CST-STAFF-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-WEST-BENGAL-STREET-001",
       "props": [
         "PROP-BANGLES-001",
@@ -471,11 +526,13 @@
         "PROP-PHONE-001"
       ],
       "reference_ids": [
-        "REF-SABNAM-SHEET-001"
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-HOME-LANE-001",
+        "REF-ENV-SUNSET-001"
       ]
     },
     "sunset": {
-      "costume": "CST-STAFF-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-WEST-BENGAL-STREET-001",
       "props": [
         "PROP-BANGLES-001",
@@ -484,11 +541,13 @@
         "PROP-PHONE-001"
       ],
       "reference_ids": [
-        "REF-SABNAM-SHEET-001"
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-SUNSET-001",
+        "REF-ENV-HOME-LANE-001"
       ]
     },
     "home": {
-      "costume": "CST-HOME-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-HOME-001",
       "props": [
         "PROP-BANGLES-001",
@@ -496,44 +555,48 @@
         "PROP-HANDBAG-001"
       ],
       "reference_ids": [
-        "REF-SABNAM-SHEET-001"
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-DINING-KITCHEN-001"
       ]
     },
     "bathroom": {
-      "costume": "CST-HOME-001",
-      "environment": "ENV-HOME-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
+      "environment": "ENV-HOME-BATHROOM-001",
       "props": [
         "PROP-BANGLES-001",
         "PROP-GLASSES-001"
       ],
       "reference_ids": [
-        "REF-SABNAM-SHEET-001"
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-HOME-BATHROOM-001"
       ]
     },
     "kitchen": {
-      "costume": "CST-HOME-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-KITCHEN-001",
       "props": [
         "PROP-BANGLES-001",
         "PROP-GLASSES-001"
       ],
       "reference_ids": [
-        "REF-SABNAM-SHEET-001"
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-DINING-KITCHEN-001"
       ]
     },
     "dining": {
-      "costume": "CST-HOME-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-KITCHEN-001",
       "props": [
         "PROP-BANGLES-001",
         "PROP-GLASSES-001"
       ],
       "reference_ids": [
-        "REF-SABNAM-SHEET-001"
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-DINING-KITCHEN-001"
       ]
     },
     "bedroom": {
-      "costume": "CST-HOME-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-BEDROOM-001",
       "props": [
         "PROP-BANGLES-001",
@@ -541,11 +604,12 @@
         "PROP-HEADPHONES-001"
       ],
       "reference_ids": [
-        "REF-SABNAM-SHEET-001"
+        "REF-SABNAM-SHEET-001",
+        "REF-ENV-BEDROOM-001"
       ]
     },
     "mirror": {
-      "costume": "CST-BALCONY-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-HOME-001",
       "props": [
         "PROP-BANGLES-001",
@@ -556,7 +620,7 @@
       ]
     },
     "balcony": {
-      "costume": "CST-BALCONY-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-BALCONY-001",
       "props": [
         "PROP-BANGLES-001",
@@ -575,7 +639,7 @@
       ]
     },
     "sky": {
-      "costume": "CST-BALCONY-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-NIGHT-SKY-001",
       "props": [
         "PROP-BANGLES-001",
@@ -586,7 +650,7 @@
       ]
     },
     "drawing": {
-      "costume": "CST-BALCONY-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-BALCONY-001",
       "props": [
         "PROP-BANGLES-001",
@@ -597,11 +661,12 @@
         "PROP-LANTERN-001"
       ],
       "reference_ids": [
+        "REF-SABNAM-SHEET-001",
         "REF-ENV-BALCONY-NIGHT-001"
       ]
     },
     "phone": {
-      "costume": "CST-BALCONY-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-BALCONY-001",
       "props": [
         "PROP-BANGLES-001",
@@ -609,11 +674,12 @@
         "PROP-PHONE-001"
       ],
       "reference_ids": [
+        "REF-SABNAM-SHEET-001",
         "REF-ENV-BALCONY-NIGHT-001"
       ]
     },
     "midnight": {
-      "costume": "CST-BALCONY-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-BALCONY-001",
       "props": [
         "PROP-BANGLES-001",
@@ -623,11 +689,12 @@
         "FX-FIREWORKS-001"
       ],
       "reference_ids": [
+        "REF-SABNAM-SHEET-001",
         "REF-ENV-BALCONY-NIGHT-001"
       ]
     },
     "email": {
-      "costume": "CST-BALCONY-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-BALCONY-001",
       "props": [
         "PROP-BANGLES-001",
@@ -636,11 +703,12 @@
         "FX-EMAIL-NOTIFICATION-001"
       ],
       "reference_ids": [
+        "REF-SABNAM-SHEET-001",
         "REF-ENV-BALCONY-NIGHT-001"
       ]
     },
     "title": {
-      "costume": "CST-BALCONY-001",
+      "costume": "CST-SABNAM-WHITE-RED-001",
       "environment": "ENV-NIGHT-SKY-001",
       "props": [
         "FX-MOON-HALF-001",
