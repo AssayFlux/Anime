@@ -15,6 +15,6 @@ for(const [scene,bundle] of Object.entries(pool.shot_asset_map||{})){
 }
 console.log('PASS: '+pool.characters.length+' character(s), '+pool.costumes.length+' costumes, '+pool.props.length+' props, '+pool.environments.length+' environments, '+pool.effects.length+' effects.');
 console.log('Reference review: '+pool.references.length+' inspected; '+(pool.pending_references||[]).length+' pending.');
-for(const ref of pool.references)console.log('INSPECTED '+ref.id+' -> '+ref.path);
+for(const ref of pool.references)console.log((String(ref.visual_review).includes('pending')?'REGISTERED / PENDING QA ':'VISUALLY INSPECTED ')+ref.id+' -> '+ref.path);
 for(const ref of pool.pending_references||[])console.log('PENDING VISUAL REVIEW -> '+ref.path+' ('+ref.reason+')');
 console.log('A file-presence pass is not visual approval. Keep pending references pending until opened and recorded.');
