@@ -152,6 +152,7 @@ function seekShot(i){
 }
 function play(){
   if(playing||exporting)return;
+  emailChimePlayed=false;startOriginalScore();
   if(frameCursor>=TOTAL_FRAMES-1){frameCursor=0}
   playing=true;
   const baseFrame=frameCursor,started=performance.now();
@@ -187,6 +188,7 @@ async function exportFilm(){
   if(!("MediaRecorder" in window)||!C.captureStream){alert("This browser does not support browser-native video recording.");return}
   playing=false;cancelAnimationFrame(raf);exporting=true;frameCursor=0;lastUiShot=-1;drawFrame(0);ui();
   const stream=C.captureStream(FPS);
+  startOriginalScore(stream);
   const candidates=["video/webm;codecs=vp9","video/webm;codecs=vp8","video/webm","video/mp4"];
   const mime=candidates.find(type=>MediaRecorder.isTypeSupported(type));
   if(!mime){stream.getTracks().forEach(track=>track.stop());exporting=false;ui();alert("This browser does not expose a supported video recording format.");return}
@@ -195,11 +197,12 @@ async function exportFilm(){
   recorder.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
   const finished=new Promise(resolve=>{recorder.onstop=()=>resolve(new Blob(chunks,{type:recorder.mimeType||mime}))});
   recorder.start(1000);
-  const started=performance.now();
+  const started=performance.now();emailChimePlayed=false;
   function recordTick(now){
     const frame=Math.min(TOTAL_FRAMES-1,Math.floor((now-started)*FPS/1000));
     drawFrame(frame);
-    if(frame>=TOTAL_FRAMES-1){setTimeout(()=>{playEmailChime();setTimeout(()=>recorder.stop(),900)},80);return}
+    if(frame>=16560&&!emailChimePlayed){playEmailChime();emailChimePlayed=true}
+    if(frame>=TOTAL_FRAMES-1){setTimeout(()=>recorder.stop(),80);return}
     raf=requestAnimationFrame(recordTick);
   }
   raf=requestAnimationFrame(recordTick);
