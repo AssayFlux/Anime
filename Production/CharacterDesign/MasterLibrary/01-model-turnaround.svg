@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fffaf5"/><stop offset="1" stop-color="#f2e9e1"/></linearGradient>
+ <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#f4d2bd"/><stop offset="1" stop-color="#dba88f"/></linearGradient>
+ <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#17151a"/><stop offset=".5" stop-color="#29232a"/><stop offset="1" stop-color="#09090d"/></linearGradient>
+ <linearGradient id="sari" x2="1" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#e8dfd5"/></linearGradient>
+ <linearGradient id="red" x2="1" y2="0"><stop stop-color="#8d1f32"/><stop offset=".5" stop-color="#c44a54"/><stop offset="1" stop-color="#8d1f32"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1600" height="1100" fill="url(#bg)"/>
+<text x="800" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#392b2b" letter-spacing="5">SABNAM · CHARACTER MASTER 01</text>
+<text x="800" y="100" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#806c65" letter-spacing="3">CINEMATIC 2D ANIME · IDENTITY STUDY · PREVIEW / NOT YET APPROVED</text>
+<g stroke="#d9c9bd" stroke-width="2"><path d="M400 140V1000M800 140V1000M1200 140V1000"/></g>
+<!-- FRONT -->
+<g transform="translate(200 150)">
+ <ellipse cx="0" cy="785" rx="115" ry="18" fill="#b9a69b" opacity=".28" filter="url(#shadow)"/>
+ <!-- hair mass behind -->
+ <path d="M-105 190 Q-135 80 -70 25 Q0 -35 75 22 Q137 86 105 205 L120 555 Q90 625 58 580 L45 300 L-45 300 L-62 590 Q-105 630 -125 550Z" fill="url(#hair)" stroke="#100f13" stroke-width="5"/>
+ <!-- torso and saree -->
+ <path d="M-58 300 Q-105 315 -132 370 L-158 760 Q-80 800 0 785 Q88 805 158 760 L132 370 Q95 315 58 300Z" fill="url(#sari)" stroke="#b6a69a" stroke-width="3"/>
+ <path d="M-130 390 Q-65 430 0 410 Q80 435 132 390 L155 760 Q75 792 0 780 Q-70 795 -158 760Z" fill="url(#sari)" stroke="#d2c4b9" stroke-width="2"/>
+ <path d="M-130 385 Q-60 440 0 410 Q65 440 132 385 L150 420 Q70 475 0 445 Q-65 475 -145 420Z" fill="url(#red)"/>
+ <path d="M-100 450 Q-55 520 -25 760 L-70 770 Q-92 600 -132 475Z" fill="#c64b57" opacity=".85"/>
+ <path d="M-58 300 L-35 420 L0 455 L38 420 L58 300Z" fill="#a92e43" stroke="#792536" stroke-width="3"/>
+ <!-- neck -->
+ <path d="M-28 255 L-30 322 Q0 350 30 322 L28 255Z" fill="url(#skin)"/>
+ <!-- face -->
+ <path d="M-83 115 Q-88 42 0 35 Q88 42 83 125 L70 220 Q55 280 0 295 Q-55 280 -70 220Z" fill="url(#skin)" stroke="#9d6f60" stroke-width="3"/>
+ <!-- hair cap/fringe -->
+ <path d="M-91 155 Q-112 45 -20 12 Q70 -5 99 78 Q105 120 80 158 Q65 94 25 80 Q-20 120 -78 115Z" fill="url(#hair)" stroke="#100f13" stroke-width="4"/>
+ <path d="M-82 95 Q-45 55 -8 63 Q-35 95 -70 118M-5 58 Q35 42 70 80" fill="none" stroke="#4a3a43" stroke-width="7" stroke-linecap="round"/>
+ <!-- ears -->
+ <ellipse cx="-83" cy="180" rx="13" ry="23" fill="url(#skin)"/><ellipse cx="83" cy="180" rx="13" ry="23" fill="url(#skin)"/>
+ <!-- eyes brows -->
+ <path d="M-58 153 Q-34 137 -12 151M12 151 Q35 137 58 153" fill="none" stroke="#49302d" stroke-width="6" stroke-linecap="round"/>
+ <path d="M-58 178 Q-34 157 -10 178 Q-32 200 -58 178ZM10 178 Q34 157 58 178 Q32 200 10 178Z" fill="#fffaf4" stroke="#503b39" stroke-width="3"/>
+ <ellipse cx="-34" cy="178" rx="10" ry="15" fill="#38221f"/><ellipse cx="34" cy="178" rx="10" ry="15" fill="#38221f"/>
+ <circle cx="-31" cy="173" r="4" fill="white"/><circle cx="37" cy="173" r="4" fill="white"/>
+ <!-- glasses -->
+ <g fill="none" stroke="#a9aaa8" stroke-width="5"><rect x="-69" y="155" width="62" height="48" rx="17"/><rect x="7" y="155" width="62" height="48" rx="17"/><path d="M-7 176 Q0 170 7 176M-69 173L-83 168M69 173L83 168"/></g>
+ <path d="M0 184 Q-5 220 0 224" fill="none" stroke="#a87969" stroke-width="3"/>
+ <path d="M-18 250 Q0 260 18 250" fill="none" stroke="#9b514f" stroke-width="4" stroke-linecap="round"/>
+ <path d="M-13 270 Q0 276 13 270" fill="none" stroke="#c77a72" stroke-width="2"/>
+ <!-- hair lengths front framing -->
+ <path d="M-88 110 Q-118 210 -104 395 L-83 545 Q-58 570 -56 520 L-60 280M88 110 Q118 210 104 395 L83 545 Q58 570 56 520 L60 280" fill="none" stroke="#17151a" stroke-width="22" stroke-linecap="round"/>
+ <!-- arms/hands -->
+ <path d="M-120 390 Q-150 490 -118 590 L-105 655 Q-95 680 -75 662 L-88 570 Q-85 500 -65 445" fill="url(#skin)" stroke="#a87969" stroke-width="3"/>
+ <path d="M120 390 Q150 490 118 590 L105 655 Q95 680 75 662 L88 570 Q85 500 65 445" fill="url(#skin)" stroke="#a87969" stroke-width="3"/>
+ <g fill="none" stroke="#c59b42" stroke-width="7"><ellipse cx="-95" cy="650" rx="17" ry="8"/><ellipse cx="-95" cy="665" rx="17" ry="8"/><ellipse cx="95" cy="650" rx="17" ry="8"/><ellipse cx="95" cy="665" rx="17" ry="8"/></g>
+ <text x="0" y="855" text-anchor="middle" font-family="Arial" font-size="20" fill="#493b38">01 · FRONT</text>
+</g>
+<!-- THREE QUARTER -->
+<g transform="translate(600 150)">
+ <ellipse cx="0" cy="785" rx="115" ry="18" fill="#b9a69b" opacity=".28" filter="url(#shadow)"/>
+ <path d="M-80 160 Q-100 45 -20 20 Q75 -15 105 85 L115 530 Q85 610 45 570 L35 280 L-35 300 L-45 585 Q-95 620 -115 535Z" fill="url(#hair)" stroke="#100f13" stroke-width="5"/>
+ <path d="M-50 300 Q-100 320 -128 385 L-150 760 Q-60 800 35 785 Q100 790 145 750 L125 380 Q90 320 50 300Z" fill="url(#sari)" stroke="#b6a69a" stroke-width="3"/>
+ <path d="M-125 390 Q-55 445 35 420 Q100 435 125 390 L145 430 Q75 490 30 455 Q-60 480 -145 430Z" fill="url(#red)"/>
+ <path d="M-50 300 L-25 425 L30 455 L65 420 L50 300Z" fill="#a92e43"/>
+ <path d="M-18 250 L-12 325 Q15 350 40 320 L35 245Z" fill="url(#skin)"/>
+ <path d="M-77 120 Q-85 42 -10 32 Q75 38 80 120 L65 220 Q45 280 5 292 Q-42 278 -60 225Z" fill="url(#skin)" stroke="#9d6f60" stroke-width="3"/>
+ <path d="M-86 140 Q-100 48 -20 12 Q75 -10 98 78 Q95 120 62 150 Q35 88 -8 83 Q-42 115 -80 120Z" fill="url(#hair)" stroke="#100f13" stroke-width="4"/>
+ <path d="M-62 153 Q-38 137 -15 151" fill="none" stroke="#49302d" stroke-width="6"/>
+ <path d="M-62 180 Q-36 158 -10 180 Q-35 202 -62 180Z" fill="#fffaf4" stroke="#503b39" stroke-width="3"/>
+ <ellipse cx="-35" cy="180" rx="10" ry="15" fill="#38221f"/><circle cx="-32" cy="175" r="4" fill="white"/>
+ <g fill="none" stroke="#a9aaa8" stroke-width="5"><path d="M-75 157 Q-40 143 -5 158 L-8 201 Q-40 215 -69 198Z"/><path d="M-5 173 Q10 165 17 175"/></g>
+ <path d="M0 185 Q20 215 9 227" fill="none" stroke="#a87969" stroke-width="3"/>
+ <path d="M-2 253 Q18 260 31 248" fill="none" stroke="#9b514f" stroke-width="4" stroke-linecap="round"/>
+ <path d="M-85 105 Q-118 220 -100 390 L-78 540" fill="none" stroke="#17151a" stroke-width="25" stroke-linecap="round"/>
+ <path d="M-120 390 Q-150 490 -112 600 L-95 660" fill="none" stroke="url(#skin)" stroke-width="29" stroke-linecap="round"/>
+ <path d="M110 390 Q145 500 112 600 L95 660" fill="none" stroke="url(#skin)" stroke-width="29" stroke-linecap="round"/>
+ <g fill="none" stroke="#c59b42" stroke-width="7"><ellipse cx="-95" cy="650" rx="17" ry="8"/><ellipse cx="-95" cy="665" rx="17" ry="8"/><ellipse cx="95" cy="650" rx="17" ry="8"/><ellipse cx="95" cy="665" rx="17" ry="8"/></g>
+ <text x="0" y="855" text-anchor="middle" font-family="Arial" font-size="20" fill="#493b38">02 · THREE-QUARTER</text>
+</g>
+<!-- PROFILE -->
+<g transform="translate(1000 150)">
+ <ellipse cx="0" cy="785" rx="115" ry="18" fill="#b9a69b" opacity=".28" filter="url(#shadow)"/>
+ <path d="M-40 145 Q-70 35 10 15 Q100 10 115 115 L105 560 Q60 625 25 570 L20 285 L-25 290 L-30 580 Q-75 610 -100 545Z" fill="url(#hair)" stroke="#100f13" stroke-width="5"/>
+ <path d="M-20 300 Q-75 330 -95 390 L-120 760 Q-25 800 65 780 Q110 790 145 750 L110 380 Q75 320 40 300Z" fill="url(#sari)" stroke="#b6a69a" stroke-width="3"/>
+ <path d="M-95 390 Q-20 440 50 420 Q100 430 110 390 L130 430 Q70 480 45 455 Q-20 480 -115 430Z" fill="url(#red)"/>
+ <path d="M-5 250 L0 325 Q25 345 45 315 L40 245Z" fill="url(#skin)"/>
+ <path d="M-50 115 Q-55 45 15 35 Q80 45 75 120 L65 210 Q45 275 10 290 Q-28 270 -40 215Z" fill="url(#skin)" stroke="#9d6f60" stroke-width="3"/>
+ <path d="M-55 135 Q-70 50 8 12 Q95 -5 100 95 Q85 135 58 150 Q42 90 0 85 Q-20 110 -48 120Z" fill="url(#hair)" stroke="#100f13" stroke-width="4"/>
+ <path d="M-47 165 Q-25 150 -8 168 Q-26 188 -47 165Z" fill="#fffaf4" stroke="#503b39" stroke-width="3"/>
+ <ellipse cx="-27" cy="168" rx="8" ry="13" fill="#38221f"/>
+ <path d="M-50 150 Q-30 140 -8 153" fill="none" stroke="#49302d" stroke-width="5"/>
+ <path d="M-8 174 Q25 190 10 208 Q-5 214 -10 207" fill="none" stroke="#a87969" stroke-width="4"/>
+ <path d="M-2 250 Q18 255 28 246" fill="none" stroke="#9b514f" stroke-width="4"/>
+ <path d="M-48 110 Q-90 210 -72 420 L-60 540" fill="none" stroke="#17151a" stroke-width="27" stroke-linecap="round"/>
+ <path d="M-95 390 Q-120 500 -88 610 L-72 660" fill="none" stroke="url(#skin)" stroke-width="28" stroke-linecap="round"/>
+ <g fill="none" stroke="#c59b42" stroke-width="7"><ellipse cx="-72" cy="650" rx="17" ry="8"/><ellipse cx="-72" cy="665" rx="17" ry="8"/></g>
+ <text x="0" y="855" text-anchor="middle" font-family="Arial" font-size="20" fill="#493b38">03 · PROFILE</text>
+</g>
+<!-- BACK -->
+<g transform="translate(1400 150)">
+ <ellipse cx="0" cy="785" rx="115" ry="18" fill="#b9a69b" opacity=".28" filter="url(#shadow)"/>
+ <path d="M-100 120 Q-110 15 0 5 Q110 15 100 120 L120 580 Q90 635 55 585 L48 270 L-48 270 L-55 585 Q-90 635 -120 580Z" fill="url(#hair)" stroke="#100f13" stroke-width="5"/>
+ <path d="M-58 300 Q-105 315 -132 370 L-158 760 Q-80 800 0 785 Q88 805 158 760 L132 370 Q95 315 58 300Z" fill="url(#sari)" stroke="#b6a69a" stroke-width="3"/>
+ <path d="M-130 385 Q-60 440 0 410 Q80 435 132 385 L150 420 Q70 475 0 445 Q-65 475 -145 420Z" fill="url(#red)"/>
+ <path d="M-100 120 Q-60 180 0 185 Q65 180 100 120 L90 500 Q55 570 0 590 Q-55 570 -90 500Z" fill="url(#hair)" stroke="#100f13" stroke-width="4"/>
+ <path d="M-80 170 Q-30 210 0 210 Q40 210 80 170 M-75 230 Q-30 270 0 270 Q35 270 75 230 M-65 300 Q-25 335 0 335 Q30 335 65 300" fill="none" stroke="#4b3d45" stroke-width="5" opacity=".65"/>
+ <path d="M-125 390 Q-150 490 -118 590 L-105 655 M125 390 Q150 490 118 590 L105 655" fill="none" stroke="url(#skin)" stroke-width="27" stroke-linecap="round"/>
+ <g fill="none" stroke="#c59b42" stroke-width="7"><ellipse cx="-105" cy="650" rx="17" ry="8"/><ellipse cx="-105" cy="665" rx="17" ry="8"/><ellipse cx="105" cy="650" rx="17" ry="8"/><ellipse cx="105" cy="665" rx="17" ry="8"/></g>
+ <text x="0" y="855" text-anchor="middle" font-family="Arial" font-size="20" fill="#493b38">04 · REAR</text>
+</g>
+<text x="800" y="1040" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#76635d">IDENTITY ANCHORS: transparent rounded glasses · deep brown eyes · mid-back black hair · paired wrist bangles</text>
+</svg>
