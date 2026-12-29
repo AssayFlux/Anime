@@ -2,11 +2,12 @@
 
 **One continuous five-minute browser-made anime film.**
 
-<video controls playsinline width="100%" src="https://assayflux.github.io/Anime/Sabnam-Latest.webm">Your browser does not support HTML video. <a href="https://assayflux.github.io/Anime/">Open the latest film player</a>.</video>
+**[Open build history and download the latest master video](https://github.com/AssayFlux/Anime/actions/workflows/build-film.yml)** — open the latest successful run and download the `sabnam-film` artifact.
+
 
 ▶ **[Open the latest film player](https://assayflux.github.io/Anime/)** · [Build history and downloadable artifacts](https://github.com/AssayFlux/Anime/actions/workflows/build-film.yml)
 
-The player is updated after a successful GitHub Actions render and Pages deployment. One-time setup: open **Settings → Pages** and set the build/deployment source to **GitHub Actions**. If the player is not available yet, download the **sabnam-film** artifact from the latest successful workflow run.
+Each successful GitHub Actions run uploads one continuous master video as the **sabnam-film** artifact. Download it from the latest successful workflow run.
 
 ## Locked film specification
 
@@ -43,19 +44,19 @@ The source of truth is [the complete story treatment](Production/Story/CompleteS
 - Production/CharacterDesign/References/ — supplied visual references.
 - Production/FilmSpecification.json — machine-readable production lock.
 - Audio/Cues/ — original soundtrack and sound cue plan.
-- .github/workflows/build-film.yml — automated browser export and Pages deployment.
+- .github/workflows/build-film.yml — automated browser export and downloadable master-film artifact.
 
 ## Build
 
 1. Open Actions → Build Sabnam Film, then run the workflow manually (or push a relevant source change).
 2. Chromium opens the HTML/CSS/JavaScript studio and triggers its single-master export.
 3. The browser video is uploaded as the sabnam-film artifact.
-4. A player page and the latest video are deployed to GitHub Pages.
+4. Download the single `sabnam-film` artifact from the workflow run.
 
 The render takes approximately five minutes of real time. The workflow preserves the actual browser recording extension; it does not relabel WebM as MP4.
 
 ## Honest production status
 
-The current canvas is a **procedural animatic with geometric placeholder artwork**, not a finished anime film. The story, timeline and continuity are documented, but the detailed approved Sabnam model, painted environments, shot-specific acting and synchronized original soundtrack remain to be produced and reviewed. An automated placeholder export must not be described as the finished film.
+The current canvas uses the supplied environment reference artwork with a procedural character placeholder; it is an improved animatic, not a finished anime film. The story, timeline and continuity are documented, but the detailed approved Sabnam model, painted environments, shot-specific acting and synchronized original soundtrack remain to be produced and reviewed. An automated placeholder export must not be described as the finished film.
 
 See [the repository audit](Production/REPOSITORY_AUDIT.md) and [the production pipeline plan](Production/AnimationPipelinePlan.md).
