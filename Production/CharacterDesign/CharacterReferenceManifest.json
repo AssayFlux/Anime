@@ -1,7 +1,7 @@
 {
   "character_id": "SABNAM",
-  "manifest_version": "1.2.0",
-  "status": "six_reference_roles_assigned_three_environment_images_visually_inspected_three_user_identified",
+  "manifest_version": "2.0.0",
+  "status": "ten_visual_references_registered_permanent_white_red_saree_locked",
   "canonical_documents": [
     "CharacterBible.md",
     "CharacterIdentity.json",
@@ -26,23 +26,39 @@
     "additional_reference_images": [
       {
         "path": "Production/CharacterDesign/References/Hospital-Corridor.jpg",
-        "status": "visually_inspected_hospital_corridor"
+        "status": "inspected"
       },
       {
         "path": "Production/CharacterDesign/References/Balcony-Night.jpg",
-        "status": "visually_inspected_balcony_night_full_moon_conflicts_with_story"
+        "status": "inspected"
       },
       {
         "path": "Production/CharacterDesign/References/Sunset-Homecoming.jpg",
-        "status": "user_identified_journey_home_sunset_role_visual_detail_review_pending"
-      },
-      {
-        "path": "Production/CharacterDesign/References/Sabnam-Bedroom.png",
-        "status": "user_identified_simple_indian_bedroom_role_visual_detail_review_pending"
+        "status": "user_identified_role_visual_review_pending"
       },
       {
         "path": "Production/CharacterDesign/References/Dining-Kitchen.png",
-        "status": "user_identified_attached_kitchen_dining_area_role_visual_detail_review_pending"
+        "status": "user_identified_role_visual_review_pending"
+      },
+      {
+        "path": "Production/CharacterDesign/References/Sabnam-Bedroom.png",
+        "status": "user_identified_role_visual_review_pending"
+      },
+      {
+        "path": "Production/CharacterDesign/References/Hospital Staff Room.png",
+        "status": "user_identified_role_visual_review_pending"
+      },
+      {
+        "path": "Production/CharacterDesign/References/hospital outside.png",
+        "status": "user_identified_role_visual_review_pending"
+      },
+      {
+        "path": "Production/CharacterDesign/References/Home-Approaching-Lane.png",
+        "status": "user_identified_role_visual_review_pending"
+      },
+      {
+        "path": "Production/CharacterDesign/References/home bathroom.png",
+        "status": "user_identified_role_visual_review_pending"
       }
     ],
     "front_portrait": {
@@ -93,7 +109,7 @@
     "proportions_approved": false,
     "user_approval_recorded": false
   },
-  "continuity_policy": "Before every recurring asset design or render, inspect its reference image, check the canonical asset pool ID and apply written continuity rules. All six reference roles are assigned. Three were visually inspected directly; the remaining three have user-confirmed roles but still need direct visual-detail QA.",
+  "continuity_policy": "Ten visual references are registered. Seven environment images have user-confirmed roles but require direct full-resolution QA. Sabnam wears the exact same white Bengali saree with red patterned border and matching red blouse in every scene; no costume changes. Apron and watch are temporary duty items; New Year's jewellery/bindi are accessories only.",
   "display_name": "Sabnam",
   "character_display_name": "Sabnam",
   "asset_pool": "Production/AssetPool/asset-pool.json",
