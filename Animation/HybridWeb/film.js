@@ -214,7 +214,7 @@ async function exportFilm(){
 }
 $("play").onclick=play;
 $("pause").onclick=()=>{playing=false;cancelAnimationFrame(raf)};
-$("restart").onclick=()=>{playing=false;cancelAnimationFrame(raf);lastUiShot=-1;drawFrame(0)};
+$("restart").onclick=()=>{playing=false;emailChimePlayed=false;cancelAnimationFrame(raf);lastUiShot=-1;drawFrame(0)};
 $("exportFilm").onclick=exportFilm;
 S.forEach((s,i)=>{
   const b=document.createElement("button");
