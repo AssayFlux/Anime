@@ -37,7 +37,7 @@ The complete narrative and 50-beat continuous-film timing map are in [CompleteSt
 - Staff room: fold the apron; remove the watch and put it into the handbag. Bangles remain.
 - Home: modest comfortable clothes; no bindi, earrings or necklace.
 - Glasses are removed only for face-washing and sleep. Restore them immediately after washing and immediately after sitting up after sleep.
-- Balcony preparation: light-maroon silk saree with intricate design and a distinctly different blouse; jhumka earrings, delicate chain with small heart locket and small red bindi are introduced only here.
+- All scenes: the same white Bengali saree with red patterned border and matching red blouse from the model sheet; no costume changes. New Year's jewellery/bindi are accessories only.
 - Balcony jewellery and outfit persist through the final frame.
 - West Bengal winter around 16°C; clear crisp air and gentle breeze. No snow, frost, rain, heavy fog or visible breath clouds.
 - The balcony sky and drawing show a half-illuminated moon, never a full moon.
