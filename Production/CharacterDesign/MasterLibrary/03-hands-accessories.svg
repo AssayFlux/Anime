@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+<defs><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffaf5"/><stop offset="1" stop-color="#f1e6dc"/></linearGradient><linearGradient id="skin" x2="0" y2="1"><stop stop-color="#f4d2bd"/><stop offset="1" stop-color="#dba88f"/></linearGradient></defs>
+<rect width="1400" height="800" fill="url(#paper)"/><text x="700" y="55" text-anchor="middle" font-family="Georgia" font-size="32" fill="#392b2b" letter-spacing="4">SABNAM · HAND & ACCESSORY STUDY</text><text x="700" y="88" text-anchor="middle" font-family="Arial" font-size="15" fill="#806c65" letter-spacing="2">PERMANENT PAIRED BANGLES · NATURAL ANATOMY · WATCH IS DUTY-ONLY</text>
+<g transform="translate(280 170)" stroke="#a87969" stroke-width="4" fill="url(#skin)">
+<path d="M-65 330 Q-82 260 -72 170 Q-65 135 -43 145 Q-25 155 -30 205 L-18 85 Q-15 52 7 58 Q30 64 23 100 L18 195 L38 80 Q45 48 67 60 Q86 70 73 110 L55 205 L82 130 Q96 100 116 116 Q135 132 115 166 L78 255 Q62 310 48 355Z"/>
+<path d="M-60 320 Q-35 340 48 340" fill="none" stroke="#c58d77" stroke-width="3"/>
+<g fill="none" stroke="#bd9342" stroke-width="11"><path d="M-68 300 Q-5 330 62 300"/><path d="M-70 318 Q-5 348 60 318"/></g>
+<text x="10" y="420" text-anchor="middle" fill="#493b38" stroke="none" font-family="Arial" font-size="22">OPEN HAND · BANGLES</text></g>
+<g transform="translate(700 170)" stroke="#a87969" stroke-width="4" fill="url(#skin)">
+<path d="M-62 330 Q-82 260 -70 180 Q-62 145 -40 155 Q-22 165 -28 205 L-15 100 Q-12 65 10 70 Q32 76 25 112 L18 205 L40 95 Q48 62 70 76 Q88 88 74 125 L56 210 L83 150 Q98 122 117 138 Q132 155 112 185 L75 265 Q55 320 45 355Z"/>
+<g fill="none" stroke="#bd9342" stroke-width="11"><path d="M-68 300 Q-5 330 62 300"/><path d="M-70 318 Q-5 348 60 318"/></g>
+<text x="10" y="420" text-anchor="middle" fill="#493b38" stroke="none" font-family="Arial" font-size="22">RELAXED HAND · BANGLES</text></g>
+<g transform="translate(1110 245)">
+<rect x="-58" y="-5" width="116" height="72" rx="18" fill="#d8c7b7" stroke="#8d796a" stroke-width="4"/><rect x="-42" y="8" width="84" height="40" rx="6" fill="#35434a"/><path d="M0 12V28L16 35" stroke="#e9e1ce" stroke-width="3" fill="none"/><path d="M-58 30H-86M58 30H86" stroke="#8d796a" stroke-width="5"/>
+<text x="0" y="115" text-anchor="middle" font-family="Arial" font-size="20" fill="#493b38">SMALL LADIES' WATCH</text><text x="0" y="145" text-anchor="middle" font-family="Arial" font-size="15" fill="#806c65">DUTY SCENES ONLY</text></g>
+<text x="700" y="730" text-anchor="middle" font-family="Arial" font-size="17" fill="#76635d">Both bangles remain on both wrists in every story passage. Watch is removed in the staff room and stays in the handbag.</text>
+</svg>
