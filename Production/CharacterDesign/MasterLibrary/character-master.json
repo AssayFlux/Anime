@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "character_id": "CHR-SABNAM-001",
+  "display_name": "Sabnam",
+  "art_direction": "cinematic Japanese 2D anime",
+  "detail_target": "high",
+  "stage": 1,
+  "status": "prototype_created_user_review_pending",
+  "reference": "Production/CharacterDesign/References/Sabnam-Model-Sheet.png",
+  "source_documents": [
+    "Production/CharacterDesign/CharacterBible.md",
+    "Production/CharacterDesign/CharacterIdentity.json",
+    "Production/CharacterDesign/CharacterOutfitSpecifications.md",
+    "Production/CharacterDesign/CharacterConsistencyRules.md"
+  ],
+  "identity": {
+    "age": 24,
+    "origin": "Bengali, West Bengal, India",
+    "height_cm_approx": 160,
+    "complexion": "fair with subtle warm light-brown undertone",
+    "face": "soft oval, naturally rounded cheeks, delicate jaw and small delicate nose",
+    "eyes": "expressive deep dark-brown",
+    "glasses": "large rounded transparent/translucent thin frames with clear lenses",
+    "hair": "long, thick, jet-black, slightly wavy, mid-back length; front softly swept/partly gathered at crown",
+    "build": "naturally slim, graceful, realistic adult proportions",
+    "permanent": "one beautiful bangle on each wrist throughout the entire film"
+  },
+  "costume_states": {
+    "duty": "White Bengali saree with red patterned border, matching red blouse, white nursing apron, small ladies' watch, glasses and both bangles; no bindi, earrings or necklace.",
+    "staff_room_departure": "Apron folded away; watch put in handbag; duty saree remains; both bangles; no extra jewellery.",
+    "home_sleep_waking": "Modest home clothes; both bangles; glasses except face-washing and sleep.",
+    "balcony": "Light-maroon silk saree with intricate woven design and distinct matching blouse; jhumka earrings, thin heart-l कुcket chain, small red bindi, glasses and both bangles."
+  },
+  "assets": [
+    {
+      "id": "CHR-SABNAM-001-MODEL-TURNAROUND",
+      "path": "Production/CharacterDesign/MasterLibrary/01-model-turnaround.svg",
+      "kind": "editable vector turnaround",
+      "status": "prototype_review_pending"
+    },
+    {
+      "id": "CHR-SABNAM-001-EXPRESSIONS",
+      "path": "Production/CharacterDesign/MasterLibrary/02-expression-atlas.svg",
+      "kind": "expression atlas",
+      "status": "planned"
+    },
+    {
+      "id": "CHR-SABNAM-001-HANDS",
+      "path": "Production/CharacterDesign/MasterLibrary/03-hand-accessory-atlas.svg",
+      "kind": "hands and accessories",
+      "status": "planned"
+    },
+    {
+      "id": "CHR-SABNAM-001-HAIR",
+      "path": "Production/CharacterDesign/MasterLibrary/04-hair-detail-atlas.svg",
+      "kind": "hair and glasses detail",
+      "status": "planned"
+    },
+    {
+      "id": "CHR-SABNAM-001-DUTY-COSTUME",
+      "path": "Production/CharacterDesign/MasterLibrary/05-duty-costume.svg",
+      "kind": "duty costume turnaround",
+      "status": "planned"
+    },
+    {
+      "id": "CHR-SABNAM-001-HOME-COSTUME",
+      "path": "Production/CharacterDesign/MasterLibrary/06-home-costume.svg",
+      "kind": "home costume turnaround",
+      "status": "planned"
+    },
+    {
+      "id": "CHR-SABNAM-001-BALCONY-COSTUME",
+      "path": "Production/CharacterDesign/MasterLibrary/07-balcony-costume.svg",
+      "kind": "balcony costume turnaround",
+      "status": "planned"
+    }
+  ],
+  "approval": {
+    "model_sheet": false,
+    "face": false,
+    "proportions": false,
+    "palette": false,
+    "rig": false,
+    "user_approved": false
+  },
+  "notes": [
+    "Prototype artwork is editable SVG, not a finished hand-painted anime illustration.",
+    "Glasses must be present in every applicable view.",
+    "Bangles remain on both wrists throughout the film.",
+    "No balcony-only bindi, earrings or necklace before the dressing sequence."
+  ]
+}
