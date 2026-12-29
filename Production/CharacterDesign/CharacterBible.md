@@ -37,12 +37,17 @@ Sabnam is one specific adult Bengali woman, not a generic anime archetype. All s
 
 Preserve hairline, length, volume, colour and fundamental texture in every shot. For the balcony she simply arranges it neatly, leaving a few soft strands around her face. Natural, balanced adult feminine anatomy and believable posture; no fantasy-princess or fashion-model redesign.
 
-## Costume states
+## Permanent costume — no changes
 
-1. **Nursing duty:** traditional white Bengali saree with elegant red patterned border, matching red blouse, white nursing apron, small ladies' wristwatch, glasses and bangles. No bindi, earrings or necklace.
-2. **Staff room / departure:** apron folded and watch put into handbag; duty saree remains until she changes at home. Bangles stay on. No bindi, earrings or necklace.
-3. **Home / sleep / waking:** modest comfortable home clothes, bangles and glasses except for the defined washing/sleep intervals. No bindi, earrings or necklace.
-4. **Balcony:** light-maroon silk saree with intricate woven design and a distinctly different matching blouse; jhumka earrings, delicate thin chain with small heart-shaped locket, small red bindi, glasses and bangles.
+Sabnam wears the exact same traditional white Bengali saree with the red patterned border and matching red blouse shown in `Sabnam-Model-Sheet.png` from frame 0 through frame 17,999. This outfit is permanent across hospital duty, departure, journey home, bathroom, meal, sleep, waking, mirror, balcony, countdown, email and fireworks.
+
+**There are no costume changes.** No home clothes, nightwear, maroon saree, alternate blouse or replacement outfit.
+
+- The white nursing apron is worn only during hospital duty, then removed and folded in the staff room.
+- The small ladies wristwatch is worn only during duty, then removed in the staff room and stored in her handbag.
+- Both bangles remain on both wrists throughout.
+- Glasses are removed only briefly for face washing and sleep, then restored immediately.
+- Jhumka earrings, the delicate heart-locket chain and small red bindi may be added for New Year's Eve as accessories only; they do not change the saree or blouse.
 
 ## Personality and acting
 
