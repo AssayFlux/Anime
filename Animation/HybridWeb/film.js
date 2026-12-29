@@ -168,7 +168,7 @@ function blobDownload(blob,name){
   a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),10000);
 }
-let audioContext=null,audioBus=null,audioTimer=null,audioStep=0,audioStarted=false;
+let audioContext=null,audioBus=null,audioTimer=null,audioStep=0,audioStarted=false,emailChimePlayed=false;
 function startOriginalScore(streamDestination=null){
  if(!audioContext){audioContext=new (window.AudioContext||window.webkitAudioContext)();audioBus=audioContext.createGain();audioBus.gain.value=.055;audioBus.connect(audioContext.destination)}
  if(audioContext.state==="suspended")audioContext.resume();
