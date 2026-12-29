@@ -89,24 +89,5 @@ jobs:
           path: dist/*
           if-no-files-found: error
           retention-days: 30
-      - name: Prepare latest-film player
-        run: |
-          mkdir -p site
-          VIDEO_FILE="$(basename dist/*)"
-          case "$VIDEO_FILE" in
-            *.webm) cp "dist/$VIDEO_FILE" "site/Sabnam-Latest.webm" ;;
-            *) echo "README embeds WebM; Chromium did not produce WebM (got $VIDEO_FILE)." >&2; exit 1 ;;
-          esac
-          cat > site/index.html <<EOF
-          <!doctype html>
-          <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-          <title>Sabnam — The Queen of Her Own Quiet Little World</title>
-          <style>body{margin:0;padding:32px;background:#0c111b;color:#f4f0e9;font:16px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto}video{display:block;width:100%;height:auto;background:#000;border-radius:12px}a{color:#e8c58e}</style>
-          </head><body><main><h1>The Queen of Her Own Quiet Little World</h1>
-          <p>One continuous five-minute film · latest successful workflow build</p>
-          <video controls playsinline preload="metadata"><source src="./Sabnam-Latest.webm">Your browser does not support HTML video.</video>
-          <p><a href="./Sabnam-Latest.webm" download>Download the master video (Sabnam-Latest.webm)</a></p>
-          </main></body></html>
-          EOF
       - name: Build summary
         run: echo "The single continuous five-minute master video is available in the sabnam-film workflow artifact."
