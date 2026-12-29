@@ -1,51 +1,45 @@
-# Sabnam Character Master Library — Stage 1
+# Sabnam — Source-Derived Character Reference Library
 
-**Character ID:** CHR-SABNAM-001  
-**Primary visual source:** `../References/Sabnam-Model-Sheet.png`  
-**Model status:** NOT APPROVED — proper source-matched production art still required.
+**Character ID:** `CHR-SABNAM-001`  
+**Primary source:** `Production/CharacterDesign/References/Sabnam-Model-Sheet.png`  
+**Method:** exact image crops from the supplied PNG; no redraw or invented replacement face.
 
-## Source-of-truth rule
+## Assets
 
-`Production/CharacterDesign/References/Sabnam-Model-Sheet.png` is the primary visual authority for Sabnam's face, silhouette, hair, complexion, eyes, and original duty-saree design. It is the actual supplied model sheet and must be studied before producing any new character artwork. Do not replace it with generic vector approximations.
+The `reference-crops/` directory contains SVG viewports that display the original PNG panels at their original detail. Each crop links back to the source PNG, so the source art remains the single authority and the crops cannot drift into a different design.
 
-The sheet establishes these visible design features:
-- 24-year-old Bengali woman; approximately 5 ft 3 in / 160 cm; slim build.
-- Warm-brown complexion.
-- Soft oval face, rounded cheeks, delicate nose and chin; large expressive dark-brown eyes.
-- Long, thick, black hair with loose waves and a softly swept, partly gathered crown; small floral hair ornament appears in the rear-view reference.
-- Red bindi; delicate dangling earrings in the illustrated duty look.
-- White/ivory Bengali saree with a red floral/patterned border and red blouse.
-- Gentle, caring expression language; natural, graceful adult proportions.
+### Body reference
+- `01-front-full-body.svg` — front full-body view.
+- `02-side-full-body.svg` — side view.
+- `03-rear-full-body.svg` — rear view.
 
-## Continuity constraints from the film brief
+### Face and expression reference
+- `04-neutral-face.svg`
+- `05-smiling-face.svg`
+- `06-thoughtful-face.svg`
+- `07-surprised-face.svg`
+- `08-eyes-closed.svg`
+- `09-headphones.svg`
+- `10-looking-up.svg`
+- `11-writing-glasses.svg`
+- `12-looking-upward.svg`
 
-These user-specified story rules must also be applied when preparing scene-ready variants:
-- Keep the face, hairline, eye shape, complexion, and body proportions anchored to the supplied PNG.
-- Sabnam wears her glasses in applicable story scenes except face-washing and sleep; the glasses-on rule is a film continuity instruction even though the supplied sheet shows glasses in only one panel.
-- One bangle on each wrist remains throughout the film.
-- Duty: white Bengali saree with red patterned border, red blouse, white apron and small ladies' watch; no extra duty jewellery beyond what the story bible specifies.
-- The watch is removed/stored after duty.
-- Balcony/New Year's Eve: light-maroon silk saree with detailed weave, distinct matching blouse, jhumkas, thin heart-shaped locket chain and red bindi.
-- Do not carry balcony-only accessories into earlier scenes.
+## Identity anchors read from the source
 
-## Files currently in this folder
+Sabnam is shown as a 24-year-old Bengali woman from West Bengal, approximately 160 cm tall, slim, with warm-brown complexion, a soft oval face, large dark-brown eyes, long thick black wavy hair and a softly gathered crown. The source sheet includes a small floral hair ornament in the rear view, a red bindi, delicate earrings, and a white/ivory Bengali saree with a red patterned border and red blouse.
 
-The three SVGs below are rough construction experiments, **not approved character art and not faithful final assets**:
-- `01-model-turnaround.svg`
-- `02-expression-atlas.svg`
-- `03-hands-accessories.svg`
+## Film continuity rules
 
-They must be treated as deprecated placeholders. Do not use them as the character source for animation, compositing, or future generations. Do not extend their face design. Replace them with properly source-matched artwork.
+The film's established continuity instructions remain authoritative for scene variants:
+- Glasses are worn in applicable scenes except face-washing and sleep.
+- One bangle on each wrist throughout.
+- Duty look: white saree with red patterned border, red blouse, white apron and small ladies' watch; follow the story bible's restrictions on jewellery.
+- After duty, apron is folded away and watch is stored in handbag.
+- Balcony/New Year's Eve look: light-maroon silk saree with detailed weave, distinct matching blouse, jhumkas, heart-shaped locket chain and red bindi.
+- Do not introduce balcony-only accessories into earlier scenes.
 
-`character-master.json` records the canonical identity and review gates.
+## Important scope and limitations
 
-## Required replacement work
+These are **reference extractions**, not newly illustrated turnarounds. The supplied PNG only contains the views and expressions visible in its panels. It does not provide a clean glasses-on neutral front face, all-angle anatomy, costume turnaround for every outfit, or separated transparent rig layers. Those must be created as new artwork only when an image-generation/art-production route is available, with the PNG used as the visual reference.
 
-1. Create a high-detail head/face master directly matched to the PNG, including neutral, smile, laugh, thoughtful, surprised and sleepy expressions.
-2. Create accurate front, three-quarter, side and rear views with matching face and hair silhouette.
-3. Create full-body costume sheets for duty, home and balcony looks without changing the underlying model.
-4. Separate hair, face, glasses, saree, blouse, hands, bangles and accessories into reusable layers/overlays where practical.
-5. Review every sheet against the original PNG before approving it.
-6. Keep the model unapproved until the user explicitly approves the actual visual result.
-
-**Quality gate:** no more placeholder vectors presented as finished anime artwork. The supplied PNG must visibly guide the result.
+No rough vector character drawings are retained in this library. No asset is marked user-approved.
