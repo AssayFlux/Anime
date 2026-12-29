@@ -59,3 +59,8 @@ The uploaded reference provides front, side and rear full-body views plus expres
 ## Source and change control
 
 The latest user-written permanent character specification is authoritative. The uploaded illustrated sheet is the visual guide. Scene-specific wardrobe rules govern when jewellery is worn; they do not alter Sabnam's underlying identity. Any permanent identity change requires explicit user approval.
+
+
+## Stage 1 master visual library
+
+The editable cinematic character master prototype and reusable visual sheets are maintained in [`Production/CharacterDesign/MasterLibrary/README.md`](MasterLibrary/README.md). The current turnaround, expression atlas and hand/accessory atlas are review prototypes, not final-approved artwork. Use the canonical character identity and costume rules above; do not promote the master to locked status until the user approves the face, proportions and palette.
