@@ -12,11 +12,9 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: sabnam-film-pages
+  group: sabnam-film-build
   cancel-in-progress: true
 
 jobs:
@@ -95,14 +93,5 @@ jobs:
           <p><a href="./Sabnam-Latest.webm" download>Download the master video (Sabnam-Latest.webm)</a></p>
           </main></body></html>
           EOF
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-      - name: Upload Pages site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - name: Deploy latest player and video
-        id: deployment
-        uses: actions/deploy-pages@v4
-      - name: Report published player
-        run: echo "Latest film player deployed to ${{ steps.deployment.outputs.page_url }}"
+      - name: Build summary
+        run: echo "The single continuous five-minute master video is available in the sabnam-film workflow artifact."
