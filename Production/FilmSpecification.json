@@ -93,7 +93,7 @@
     "moon": "Half-illuminated moon in all balcony, sky, drawing and fireworks views; never full moon."
   },
   "supersession_rule": "This five-minute single-master-film specification supersedes all earlier runtime and production specifications. Fifty six-second entries are internal shot beats, not separate clips or files.",
-  "timeline_constraints": "Exactly 18,000 frames, indices 0 through 17,999 inclusive; 50 internal six-second shot beats; midnight at frame 15,960.",
+  "timeline_constraints": "Exactly 18,000 frames, indices 0 through 17,999 inclusive; 50 internal six-second shot beats; midnight at frame 16,560.",
   "weather": {
     "season": "Winter",
     "location": "West Bengal, India",
