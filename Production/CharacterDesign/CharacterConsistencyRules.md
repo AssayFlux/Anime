@@ -12,7 +12,7 @@ Every storyboard panel, prompt, frame and animation scene must resolve Sabnam, c
 4. Scene-specific pose, lighting and costume instructions.
 5. Individual animated frames.
 
-The character sheet and two environment images have been visually inspected; three additional images remain pending. See References/VISUAL_REFERENCE_AUDIT.md for exact observations. Written constraints override inconsistent reference details.
+The character sheet, corridor and balcony were previously recorded as visually inspected; seven environment images have user-identified roles but remain pending direct visual QA. See References/VISUAL_REFERENCE_AUDIT.md for exact observations. Written constraints override inconsistent reference details.
 
 ## Asset-pool lock — every shot
 
@@ -31,6 +31,8 @@ Before designing, drawing, animating or rendering any recurring character, costu
 
 ## Time-dependent accessory rules
 
+**Wardrobe invariant:** the white Bengali saree with red patterned border and matching red blouse never change at any point in the film. Only the duty apron/watch are removed; optional New Year's jewellery/bindi are accessories.
+
 These are continuity states, not interchangeable design options:
 
 | Story passage | Glasses | Bangles | Watch | Bindi / earrings / necklace |
@@ -46,7 +48,7 @@ These are continuity states, not interchangeable design options:
 | Getting ready for balcony | On | Both wrists | In handbag | Put on only in this passage |
 | Balcony / countdown / email / fireworks | On | Both wrists | In handbag | All three remain on |
 
-The red bindi, jhumka earrings and heart-locket chain are not permanent identifiers. They are worn only for the balcony appearance, after the dedicated dressing sequence. Headphones are a temporary sleep prop, never a signature accessory.
+The red bindi, jhumka earrings and heart-locket chain are accessories added for the balcony appearance; they do not change the permanent white-and-red saree or matching red blouse. Headphones are a temporary sleep prop, never a signature accessory.
 
 ## Reference reconciliation
 
@@ -63,7 +65,7 @@ The supplied PNG omits glasses in some panels. Correct derivative assets so Sabn
 - Showing apron after it has been folded and put away.
 - Adding bindi, earrings or necklace before the balcony dressing sequence.
 - Keeping balcony jewellery on during duty, home, sleep or waking-before-dressing.
-- Changing the balcony saree into the white-and-red nursing saree.
+- Changing the permanent white-and-red saree into a maroon or other-colour saree.
 - Depicting a full moon in the balcony sequence.
 - Exaggerated anatomy, excessive makeup or fantasy-princess styling.
 - Random costume or prop changes between adjacent shots.
@@ -77,7 +79,7 @@ The supplied PNG omits glasses in some panels. Correct derivative assets so Sabn
 - [ ] Apron is folded in the staff room and is not worn afterwards.
 - [ ] Glasses are removed only for washing and sleep, then restored immediately.
 - [ ] No bindi, earrings or necklace before the balcony preparation.
-- [ ] Balcony jewellery and maroon silk outfit persist through the final shot.
+- [ ] The same white-and-red saree and matching red blouse persist through the final shot; optional New Year's jewellery remains accessories only.
 - [ ] Half moon is consistent in the balcony sky and drawing.
 - [ ] Props, lighting, weather and screen direction remain continuous.
 
