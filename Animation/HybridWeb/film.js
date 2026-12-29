@@ -115,7 +115,7 @@ if(k==="midnight"){
 if(idx===45){txt(t<.34?"11:59:57":t<.67?"11:59:58":"11:59:59",960,450,82,"#ffe8c1","center","Arial");txt("31 DECEMBER 2026",960,520,30,"#e7d9c3","center","Arial")}
 else{txt("12:00 AM",960,420,82,"#ffe8c1","center","Arial");txt("1 JANUARY 2027",960,485,32,"#e7d9c3","center","Arial");
 for(let i=0;i<65;i++){X.fillStyle=i%2?"#f2b6a8":"#f5d58c";X.beginPath();X.arc((i*137+Math.floor(t*900))%W,(i*83+Math.floor(t*500))%620,5+i%7,0,7);X.fill()}
-if(t>.12){rect(570,650,780,90,16,"rgba(245,239,229,.94)");txt("New email · founder@assayflux.com",610,708,28,"#29384a","left","Arial")}
+if(t>=0){rect(570,650,780,90,16,"rgba(245,239,229,.94)");txt("New email · founder@assayflux.com",610,708,28,"#29384a","left","Arial")}
 }
 }
 if(k==="email"){rect(520,180,880,700,24,"#f3eee7");txt("New message",590,250,35,"#4c5362","left","Arial");txt("From: founder@assayflux.com",590,330,28,"#273448","left","Arial");txt("Subject: Happy New Year, Sabnam!",590,390,28,"#273448","left","Arial");txt("Sabnam, Happy New Year!",590,500,32,"#28374a","left","Arial");txt("May this year bring you happiness,",590,560,27,"#28374a","left","Arial");txt("courage, and beautiful growth.",590,610,27,"#28374a","left","Arial");txt("Wishing you a wonderful year ahead.",590,660,27,"#28374a","left","Arial")}
@@ -149,7 +149,7 @@ function ui(){
   $("clock").textContent=timecode(frameCursor)+" / 05:00";
 }
 function seekShot(i){
-  playing=false;cancelAnimationFrame(raf);
+  playing=false;cancelAnimationFrame(raf);stopOriginalScore();
   idx=Math.max(0,Math.min(49,i));lastUiShot=-1;
   drawFrame(starts[idx]);
 }
@@ -162,7 +162,7 @@ function play(){
   function step(now){
     if(!playing)return;
     const frame=baseFrame+Math.floor((now-started)*FPS/1000);
-    if(frame>=TOTAL_FRAMES){playing=false;drawFrame(TOTAL_FRAMES-1);$("status").textContent="FILM PREVIEW COMPLETE · 05:00";return}
+    if(frame>=TOTAL_FRAMES){playing=false;stopOriginalScore();drawFrame(TOTAL_FRAMES-1);$("status").textContent="FILM PREVIEW COMPLETE · 05:00";return}
     drawFrame(frame);if(frame>=16560&&!emailChimePlayed){playEmailChime();emailChimePlayed=true}raf=requestAnimationFrame(step);
   }
   raf=requestAnimationFrame(step);
@@ -219,7 +219,7 @@ async function exportFilm(){
   ui();
 }
 $("play").onclick=play;
-$("pause").onclick=()=>{playing=false;cancelAnimationFrame(raf)};
+$("pause").onclick=()=>{playing=false;cancelAnimationFrame(raf);stopOriginalScore()};
 $("restart").onclick=()=>{playing=false;emailChimePlayed=false;cancelAnimationFrame(raf);lastUiShot=-1;drawFrame(0)};
 $("exportFilm").onclick=exportFilm;
 S.forEach((s,i)=>{
